@@ -6,7 +6,15 @@
     <atom:link href="https://perfictus.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Shopify development, Shopify SEO, e-commerce growth and mobile app guides from the Perfictus team.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 18 Nov 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <item>
+      <title>How Much Does a Shopify Store Cost? A Complete Pricing Guide</title>
+      <link>https://perfictus.com/blog/shopify-store-development-cost</link>
+      <guid isPermaLink="true">https://perfictus.com/blog/shopify-store-development-cost</guid>
+      <description>What does it really cost to build a Shopify store? Plan fees, themes, apps, payments and development costs explained, with typical budgets for every stage.</description>
+      <category>Shopify Development</category>
+      <pubDate>Tue, 01 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Shopify Editions Fall ’26: The Updates Every Merchant Should Act On</title>
       <link>https://perfictus.com/blog/shopify-editions-fall-2026</link>
