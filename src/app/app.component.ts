@@ -5,10 +5,11 @@ import AOS from 'aos';
 import { SeoService } from './service/seo.service';
 import { ConsentService } from './service/consent.service';
 import { CookieBannerComponent } from './components/cookie-banner/cookie-banner.component';
+import { SnowfallComponent } from './components/snowfall/snowfall.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CookieBannerComponent],
+  imports: [RouterOutlet, CookieBannerComponent, SnowfallComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
 })

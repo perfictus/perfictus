@@ -254,7 +254,7 @@ const ALL_BLOG_POSTS: BlogPost[] = [
         '**Test in a development store** with real product and customer scenarios.',
         '**Monitor after launch**: compare discount usage and conversion rates with the old setup.',
       ] },
-      { tip: 'Seeing missing discounts or shipping rules since July? A Script that was never migrated is the most likely cause.' },
+      { tip: 'Seeing missing discounts or shipping rules since July? A Script that was never migrated is the most likely cause. We can [rebuild it with Shopify Functions](/shopify-scripts-to-functions-migration).' },
       { h2: 'Why this is a good change' },
       { h2: 'Common Script use cases and their replacements' },
       { ul: [
@@ -271,7 +271,7 @@ const ALL_BLOG_POSTS: BlogPost[] = [
       { p: 'Their Scripts stopped running after June 30, 2026, so the discounts, shipping rules or payment rules they controlled no longer apply. Rebuilding them with Functions or apps restores that behaviour.' },
       { h3: 'How long does a migration take?' },
       { p: 'Simple discount rules can often be replaced with an app in a day. Complex, business-specific logic may take a few weeks to rebuild and test properly.' },
-      { p: 'Functions are faster, work across checkout, cart and Shopify’s newer features, and are not limited to Plus in every case. Rebuilding is also a chance to clean up years of old rules. Perfictus builds custom Shopify Functions and can review your setup if anything isn’t behaving as expected.' },
+      { p: 'Functions are faster, work across checkout, cart and Shopify’s newer features, and are not limited to Plus in every case. Rebuilding is also a chance to clean up years of old rules. Perfictus builds custom Shopify Functions and offers a [free Shopify Scripts check](/shopify-scripts-to-functions-migration) if anything isn’t behaving as expected.' },
     ],
   },
   {

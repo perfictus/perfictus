@@ -19,6 +19,9 @@ export class BlogPostComponent {
   minutes = readMinutes(this.post);
   author = BLOG_AUTHOR;
 
+  // posts about Scripts/Functions point readers to the migration service; the rest to Shopify development
+  scriptsPost = ['shopify-scripts-to-shopify-functions', 'shopify-vs-shopify-plus-2026', 'shopify-b2b-wholesale-guide'].includes(this.post.slug);
+
   // three other posts: the next ones in the list, wrapping around
   related: BlogPost[] = (() => {
     const i = BLOG_POSTS.indexOf(this.post);

@@ -80,6 +80,12 @@ export const SEO = {
       'Shopify development agency for custom Shopify & Shopify Plus stores, themes, apps, migrations and Shopify SEO. Serving Kuwait, the GCC, India, the UK and the USA.',
     path: '/shopify-development',
   },
+  shopifyScripts: {
+    title: 'Shopify Scripts to Functions Migration | Perfictus',
+    description:
+      'Shopify Scripts stopped on June 30, 2026. We rebuild discounts, shipping and payment rules with Shopify Functions, tested before launch. Free Scripts check.',
+    path: '/shopify-scripts-to-functions-migration',
+  },
   mobileApp: {
     title: 'Mobile App Development – iOS & Android Apps | Perfictus',
     description:

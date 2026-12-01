@@ -2703,6 +2703,72 @@ a.pf-sp-work:hover { color: var(--pf-text); }
   .pf-sp-answer { padding: 0 20px 22px; }
 }
 
+// Packages ("Ways to work with us")
+.pf-sp-package {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  h3 { margin: 0; }
+  p { margin-top: 12px; }
+  .pf-checklist { margin: 18px 0 28px; flex-grow: 1; align-content: start; li { font-size: 15px; } i { width: 24px; height: 24px; font-size: 11px; } }
+  .pf-btn { align-self: flex-start; }
+
+  &.is-featured { border-color: rgba(34, 232, 142, 0.55); box-shadow: 0 20px 60px -30px var(--pf-glow); }
+}
+
+.pf-sp-package-tag {
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #04110a;
+  background: var(--pf-gradient);
+}
+
+.pf-sp-package-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--pf-green-bright);
+  font-weight: 600;
+}
+
+// Free audit box
+.pf-sp-audit h2 { font-size: clamp(30px, 4.2vw, 52px); }
+
+.pf-sp-audit-points {
+  list-style: none;
+  padding: 0;
+  margin: 28px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  max-width: 760px;
+
+  li { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+  i { color: var(--pf-green-bright); }
+}
+
+.pf-sp-audit .pf-hero-actions { margin-top: 34px; }
+
+// Helpful guides under the FAQ
+.pf-sp-guides {
+  margin-top: 48px;
+
+  h3 { font-size: 22px; margin-bottom: 14px; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  a { display: inline-flex; align-items: center; gap: 10px; color: var(--pf-text); font-weight: 500; }
+  a:hover { color: var(--pf-green-bright); }
+  i { font-size: 12px; color: var(--pf-green-bright); }
+}
+
 // ---------- Legal pages ----------
 .pf-legal { padding-top: 48px; }
 

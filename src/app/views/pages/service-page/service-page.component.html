@@ -1,7 +1,12 @@
 <app-breadcrumb [title]="page.title" [highlight]="page.highlight" [eyebrow]="page.eyebrow" [lead]="page.lead">
     <div class="pf-hero-actions pf-sp-actions">
+        @if (page.audit) {
+        <a [routerLink]="[]" fragment="free-audit" class="pf-btn">{{ page.audit.button }} <i class="fa-solid fa-arrow-right"></i></a>
+        <a [href]="whatsapp" target="_blank" rel="noopener noreferrer" class="pf-btn pf-btn--ghost"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+        } @else {
         <a routerLink="/contact" class="pf-btn">Get a Free Consultation <i class="fa-solid fa-arrow-right"></i></a>
         <a routerLink="/portfolio" class="pf-btn pf-btn--ghost">View Our Work</a>
+        }
     </div>
 </app-breadcrumb>
 
@@ -74,6 +79,37 @@
     </div>
 </section>
 
+@if (page.packages) {
+<!-- Ways to work with us -->
+<section class="pf-section">
+    <div class="container">
+        <div class="pf-section-head is-center">
+            <span class="pf-eyebrow" data-aos="fade-up">Ways to Work With Us</span>
+            <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">Pick the Right <span class="pf-gradient-text">Starting Point</span></h2>
+            <p class="pf-lead" data-aos="fade-up" data-aos-delay="150">Every project gets a fixed, written quote within 24 hours of a free 30-minute call.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+            @for (pkg of page.packages; track pkg.title) {
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" [attr.data-aos-delay]="$index * 120">
+                <div class="pf-card pf-sp-package" [class.is-featured]="pkg.featured" pfSpotlight>
+                    @if (pkg.featured) {<span class="pf-sp-package-tag">Most requested</span>}
+                    <h3>{{ pkg.title }}</h3>
+                    <span class="pf-sp-package-time"><i class="fa-regular fa-clock"></i> {{ pkg.time }}</span>
+                    <p>{{ pkg.desc }}</p>
+                    <ul class="pf-checklist">
+                        @for (point of pkg.points; track point) {
+                        <li><i class="fa-solid fa-check"></i> {{ point }}</li>
+                        }
+                    </ul>
+                    <a routerLink="/contact" class="pf-btn" [class.pf-btn--ghost]="!pkg.featured">Get a Fixed Quote <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+}
+
 <!-- Our work -->
 <section class="pf-section pf-section--alt">
     <div class="pf-grid-bg"></div>
@@ -133,6 +169,29 @@
     </div>
 </section>
 
+@if (page.audit; as audit) {
+<!-- Free audit -->
+<section class="pf-section" id="free-audit">
+    <div class="container">
+        <div class="pf-cta-box pf-sp-audit" data-aos="zoom-in">
+            <div class="pf-grid-bg"></div>
+            <span class="pf-eyebrow">No Obligation</span>
+            <h2>{{ audit.title }} <span class="pf-gradient-text">{{ audit.highlight }}</span></h2>
+            <p>{{ audit.text }}</p>
+            <ul class="pf-sp-audit-points">
+                @for (point of audit.points; track point) {
+                <li><i class="fa-solid fa-check"></i> {{ point }}</li>
+                }
+            </ul>
+            <div class="pf-hero-actions">
+                <a [href]="whatsapp" target="_blank" rel="noopener noreferrer" class="pf-btn"><i class="fa-brands fa-whatsapp"></i> {{ audit.button }}</a>
+                <a routerLink="/contact" class="pf-btn pf-btn--ghost">Use the Contact Form</a>
+            </div>
+        </div>
+    </div>
+</section>
+}
+
 <!-- FAQ -->
 <section class="pf-section">
     <div class="container">
@@ -153,6 +212,16 @@
                             <p class="pf-sp-answer">{{ faq.a }}</p>
                         </div>
                     </div>
+                </div>
+                }
+                @if (page.guides) {
+                <div class="pf-sp-guides" data-aos="fade-up">
+                    <h3>Helpful Guides</h3>
+                    <ul>
+                        @for (guide of page.guides; track guide.link) {
+                        <li><a [routerLink]="guide.link">{{ guide.title }} <i class="fa-solid fa-arrow-right"></i></a></li>
+                        }
+                    </ul>
                 </div>
                 }
             </div>

@@ -70,6 +70,15 @@ export const ANALYTICS = {
   measurementId: 'G-F047SHVLFB',
 };
 
+// Falling snow and snowflakes on every page during the holiday season.
+// from/to are month-day ('MM-DD') and may wrap over New Year. Set enabled: false to switch it off.
+export const SNOW = {
+  enabled: true,
+  from: '12-01',
+  to: '01-06',
+  maxFlakes: 110,
+};
+
 export const NAV_LINKS = [
   { title: 'Home', link: '/' },
   { title: 'Services', link: '/service' },

@@ -53,14 +53,14 @@ try { siteUpdated = execSync('git log -1 --format=%cs', { encoding: 'utf8' }).tr
 const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.date]));
 const rules = [
   [/^\/$/, '1.0', 'weekly'],
-  [/^\/(shopify-development|mobile-app-development|service|portfolio)$/, '0.9', 'monthly'],
+  [/^\/(shopify-development|shopify-scripts-to-functions-migration|mobile-app-development|service|portfolio)$/, '0.9', 'monthly'],
   [/^\/(contact|blog\/)$/, '0.8', 'weekly'],
   [/^\/blog\//, '0.7', 'monthly'],
   [/^\/(about|client-reviews|careers)$/, '0.6', 'monthly'],
   [/./, '0.3', 'yearly'],
 ];
 const order = (p) => rules.findIndex(([re]) => re.test(p));
-const first = ['/', '/shopify-development', '/mobile-app-development', '/service', '/portfolio'];
+const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/mobile-app-development', '/service', '/portfolio'];
 const rank = (p) => (first.includes(p) ? first.indexOf(p) : first.length + order(p));
 pages.sort((a, b) => rank(a) - rank(b) || (postDate[b] || '').localeCompare(postDate[a] || '') || a.localeCompare(b));
 
@@ -106,6 +106,7 @@ Contact: info@perfictus.com · +91-7708621961 (India) · +965-60360675 (Kuwait) 
 
 ## Services
 - [Shopify Development](${SITE}/shopify-development): store setup, custom Shopify themes (Liquid, Online Store 2.0), Shopify Plus, checkout extensibility, Shopify Functions, migrations from WooCommerce/Magento/BigCommerce without losing SEO, custom Shopify apps, Shopify SEO and speed optimisation.
+- [Shopify Scripts to Functions Migration](${SITE}/shopify-scripts-to-functions-migration): audit of old Shopify Scripts and rebuilds of discount, delivery and payment customisations, cart validation and bundles as Shopify Functions, tested in a development store.
 - [Mobile App Development](${SITE}/mobile-app-development): cross-platform iOS and Android apps, Shopify-connected shopping apps, grocery and delivery apps, payment gateways (MyFatoorah, KNET, Apple Pay, Google Pay), App Store and Google Play publishing.
 - [All services](${SITE}/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
 
