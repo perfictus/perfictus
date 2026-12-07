@@ -3,6 +3,23 @@ import { Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { BLOG_AUTHOR, BLOG_POSTS, BlogPost } from '../../../data/blog';
 import { BlogCardComponent } from './blog-card.component';
+import { SERVICE_PAGES, ServicePage } from '../../../data/service-pages';
+
+// blog post slug -> service page slug (posts not listed lead to /shopify-development)
+const POST_SERVICE: Record<string, string> = {
+  'shopify-scripts-to-shopify-functions': 'shopify-scripts-to-functions-migration',
+  'shopify-vs-shopify-plus-2026': 'shopify-scripts-to-functions-migration',
+  'shopify-b2b-wholesale-guide': 'shopify-scripts-to-functions-migration',
+  'migrate-to-shopify-without-losing-seo': 'shopify-migration',
+  'shopify-seo-guide-2026': 'shopify-seo-services',
+  'shopify-speed-optimization-core-web-vitals': 'shopify-speed-optimization',
+  'shopify-horizon-theme-blocks-guide': 'shopify-speed-optimization',
+  'shopify-conversion-rate-optimization': 'shopify-conversion-optimization',
+  'black-friday-cyber-monday-2026-shopify-checklist': 'shopify-conversion-optimization',
+  'shopify-thank-you-order-status-page-upgrade-2026': 'shopify-conversion-optimization',
+  'launch-shopify-store-kuwait-gcc': 'shopify-development-kuwait',
+  'shopify-markets-international-selling': 'shopify-development-kuwait',
+};
 import { ViewBlock, blogImage, readMinutes, toViewBlock } from './blog-utils';
 
 @Component({
@@ -19,8 +36,8 @@ export class BlogPostComponent {
   minutes = readMinutes(this.post);
   author = BLOG_AUTHOR;
 
-  // posts about Scripts/Functions point readers to the migration service; the rest to Shopify development
-  scriptsPost = ['shopify-scripts-to-shopify-functions', 'shopify-vs-shopify-plus-2026', 'shopify-b2b-wholesale-guide'].includes(this.post.slug);
+  // the service page this post leads to (its free audit is offered at the end of the post)
+  service: ServicePage = SERVICE_PAGES.find((p) => p.slug === (POST_SERVICE[this.post.slug] ?? 'shopify-development'))!;
 
   // three other posts: the next ones in the list, wrapping around
   related: BlogPost[] = (() => {

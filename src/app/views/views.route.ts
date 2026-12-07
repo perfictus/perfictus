@@ -33,6 +33,11 @@ export const VIEWS_ROUTE: Route[] = [
     // dedicated service pages (not in the menus; listed in the sitemap for Google sitelinks)
     servicePageRoute('shopify-development', SEO.shopify),
     servicePageRoute('shopify-scripts-to-functions-migration', SEO.shopifyScripts),
+    servicePageRoute('shopify-migration', SEO.shopifyMigration),
+    servicePageRoute('shopify-seo-services', SEO.shopifySeo),
+    servicePageRoute('shopify-speed-optimization', SEO.shopifySpeed),
+    servicePageRoute('shopify-conversion-optimization', SEO.shopifyCro),
+    servicePageRoute('shopify-development-kuwait', SEO.shopifyKuwait),
     servicePageRoute('mobile-app-development', SEO.mobileApp),
     { path: 'blog', component: BlogComponent, data: SEO.blog },
     // one static route per post, so every article is pre-rendered as its own page

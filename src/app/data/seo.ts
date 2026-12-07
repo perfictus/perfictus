@@ -86,6 +86,36 @@ export const SEO = {
       'Shopify Scripts stopped on June 30, 2026. We rebuild discounts, shipping and payment rules with Shopify Functions, tested before launch. Free Scripts check.',
     path: '/shopify-scripts-to-functions-migration',
   },
+  shopifyMigration: {
+    title: 'Shopify Migration Services – Keep Your SEO | Perfictus',
+    description:
+      'Migrate from WooCommerce, Magento, BigCommerce or Wix to Shopify with products, customers, orders and Google rankings intact. Free migration plan.',
+    path: '/shopify-migration',
+  },
+  shopifySeo: {
+    title: 'Shopify SEO Services – Rank Higher on Google | Perfictus',
+    description:
+      'Technical Shopify SEO, collection and product page optimisation, structured data and monthly Search Console reporting. Get a free Shopify SEO audit.',
+    path: '/shopify-seo-services',
+  },
+  shopifySpeed: {
+    title: 'Shopify Speed Optimization – Core Web Vitals | Perfictus',
+    description:
+      'Make your Shopify store load faster and pass Core Web Vitals: app clean-up, image and theme code optimisation, before and after report. Free speed audit.',
+    path: '/shopify-speed-optimization',
+  },
+  shopifyCro: {
+    title: 'Shopify Conversion Rate Optimization (CRO) | Perfictus',
+    description:
+      'Turn more visitors into customers: product pages, mobile UX, cart, upsells and checkout improved step by step and measured. Free conversion audit.',
+    path: '/shopify-conversion-optimization',
+  },
+  shopifyKuwait: {
+    title: 'Shopify Development in Kuwait & GCC | Perfictus',
+    description:
+      'Shopify stores for Kuwait, Saudi Arabia, the UAE and the GCC: Arabic and English, KNET and MyFatoorah payments, local delivery and currencies.',
+    path: '/shopify-development-kuwait',
+  },
   mobileApp: {
     title: 'Mobile App Development – iOS & Android Apps | Perfictus',
     description:
@@ -113,8 +143,29 @@ export const SEO = {
 } satisfies Record<string, PageSeo>;
 
 
+// Plain text for structured data: drop **bold** markers and turn [text](/link) into text.
+const plain = (s: string) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+
+// Questions and answers from a post's "Frequently asked questions" section (an h3 question, then its paragraphs).
+// Shared as FAQPage data, which answer engines and AI search use to quote direct answers.
+export function blogFaqs(post: BlogPost): { q: string; a: string }[] {
+  const start = post.content.findIndex((b) => 'h2' in b && /frequently asked questions/i.test(b.h2));
+  if (start < 0) return [];
+  const faqs: { q: string; a: string }[] = [];
+  for (const block of post.content.slice(start + 1)) {
+    if ('h2' in block) break;
+    if ('h3' in block) faqs.push({ q: plain(block.h3), a: '' });
+    else if ('p' in block && faqs.length) {
+      const last = faqs[faqs.length - 1];
+      last.a = (last.a ? last.a + ' ' : '') + plain(block.p);
+    }
+  }
+  return faqs.filter((f) => f.a);
+}
+
 // SEO + Article structured data for one blog post.
 export function blogPostSeo(post: BlogPost): PageSeo {
+  const faqs = blogFaqs(post);
   const url = `${SITE.url}/blog/${post.slug}`;
   const image = `${SITE.url}/assets/img/blog/${post.slug}.jpg`;
   return {
@@ -149,6 +200,13 @@ export function blogPostSeo(post: BlogPost): PageSeo {
           { '@type': 'ListItem', position: 3, name: post.title, item: url },
         ],
       },
+      ...(faqs.length
+        ? [{
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+          }]
+        : []),
     ],
   };
 }

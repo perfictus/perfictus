@@ -4,6 +4,7 @@ import { BreadcrumbComponent } from '../../../components/breadcrumb/breadcrumb.c
 import { SpotlightDirective } from '../../../directives/spotlight.directive';
 import { APPS, CONTACT, PROJECTS } from '../../../data/site-content';
 import { SERVICE_PAGES, ServicePage } from '../../../data/service-pages';
+import { BLOG_POSTS } from '../../../data/blog';
 
 // One template for every dedicated service page; the route's data.slug picks the content.
 @Component({
@@ -18,6 +19,9 @@ export class ServicePageComponent {
   projects = PROJECTS;
   apps = APPS;
   openIndex: number | null = 0;
+
+  // only link guides whose blog post is already published (scheduled posts have no page yet)
+  guides = (this.page.guides ?? []).filter((g) => !g.link.startsWith('/blog/') || BLOG_POSTS.some((p) => '/blog/' + p.slug === g.link));
 
   // WhatsApp chat with a message already typed for this page's service
   whatsapp = `${CONTACT.whatsapp}?text=${encodeURIComponent(

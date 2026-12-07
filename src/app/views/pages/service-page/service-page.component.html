@@ -51,6 +51,9 @@
                     <span class="pf-icon"><i [class]="offer.icon"></i></span>
                     <h3>{{ offer.title }}</h3>
                     <p>{{ offer.desc }}</p>
+                    @if (offer.link) {
+                    <a [routerLink]="offer.link" class="pf-link-arrow">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    }
                 </div>
             </div>
             }
@@ -214,11 +217,11 @@
                     </div>
                 </div>
                 }
-                @if (page.guides) {
+                @if (guides.length) {
                 <div class="pf-sp-guides" data-aos="fade-up">
                     <h3>Helpful Guides</h3>
                     <ul>
-                        @for (guide of page.guides; track guide.link) {
+                        @for (guide of guides; track guide.link) {
                         <li><a [routerLink]="guide.link">{{ guide.title }} <i class="fa-solid fa-arrow-right"></i></a></li>
                         }
                     </ul>

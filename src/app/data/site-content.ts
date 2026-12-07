@@ -60,7 +60,7 @@ export const CONSULTATION = {
 export const CONTACT_FORM = {
   endpoint: 'https://script.google.com/macros/s/AKfycbwmdCBjNL7boflgTGOWwQCUDewxRLHwVRfu3BDd11eJ1WDFSxDoR85Tar6Vt79Mz1oX/exec',
   topCountries: ['KW', 'IN', 'AE', 'SA', 'QA', 'BH', 'OM', 'GB', 'US'],
-  extraServices: ['Mobile App Development', 'Other'],
+  extraServices: ['Other'],
 };
 
 // Google Analytics 4 (property "perfictus.com" in perfictus@gmail.com).
@@ -91,46 +91,59 @@ export const NAV_LINKS = [
 export const TAGLINE =
   'We don’t just build websites; we engineer high-performance e-commerce engines, delivering scalable solutions as a Shopify Partner';
 
+// Services, grouped around the store: Build it, Grow it, Create content for it, Scale the team.
+// Shopify is first; `link` (optional) points to the dedicated page for that service.
 export const SERVICES = [
   {
+    group: 'Build',
+    link: '/shopify-development',
     title: 'Shopify Development',
     icon: 'fa-brands fa-shopify',
     desc: 'Shopify store setup, custom theme development, Shopify Plus, migrations and custom apps. Expertise in Liquid, Online Store 2.0 and the Storefront/GraphQL APIs, building scalable stores designed for high conversion.',
   },
   {
-    title: 'Remote Developer Outsourcing',
-    icon: 'fa-solid fa-laptop-code',
-    desc: 'Access our elite pool of developers proficient in Node.js, React.js, and modern tech stacks. We integrate seamlessly into your team to accelerate your product roadmap.',
+    group: 'Build',
+    link: '/mobile-app-development',
+    title: 'Mobile App Development',
+    icon: 'fa-solid fa-mobile-screen-button',
+    desc: 'iOS and Android shopping, grocery and delivery apps connected to your Shopify store, with secure payments, order tracking and App Store & Google Play publishing.',
   },
   {
-    title: 'Graphic Designing',
-    icon: 'fa-solid fa-pen-nib',
-    desc: 'Brand-aligned aesthetics that capture attention. From Polaris UI implementation for apps to full-scale brand identity design, we ensure your visual presence is flawless.',
-  },
-  {
-    title: 'Professional Video Editing',
-    icon: 'fa-solid fa-clapperboard',
-    desc: 'High-impact video content tailored for social media, product showcases, and digital ads. We turn raw footage into a compelling brand story.',
-  },
-  {
-    title: 'Search Engine Optimization (SEO)',
-    icon: 'fa-solid fa-magnifying-glass-chart',
-    desc: 'Technical SEO audits, keyword optimization, and data-driven strategies to ensure your Shopify store ranks where your customers are searching.',
-  },
-  {
-    title: 'Digital Marketing',
-    icon: 'fa-solid fa-bullhorn',
-    desc: "Full-funnel marketing strategies including social media management and performance marketing. We don't just get clicks; we drive ROI.",
-  },
-  {
+    group: 'Build',
     title: 'Aggregator & Marketplace Expertise',
     icon: 'fa-solid fa-store',
     desc: 'We provide end-to-end aggregator setup, onboarding, and negotiation support across GCC, India & worldwide e-commerce markets.',
   },
   {
-    title: 'Interior Designing',
-    icon: 'fa-solid fa-couch',
-    desc: 'We provide end to end interior design planning, execution and styling support across residential, commercial & global spaces.',
+    group: 'Grow',
+    link: '/shopify-seo-services',
+    title: 'Search Engine Optimization (SEO)',
+    icon: 'fa-solid fa-magnifying-glass-chart',
+    desc: 'Technical SEO audits, keyword optimization, and data-driven strategies to ensure your Shopify store ranks where your customers are searching.',
+  },
+  {
+    group: 'Grow',
+    title: 'Digital Marketing',
+    icon: 'fa-solid fa-bullhorn',
+    desc: "Full-funnel marketing strategies including social media management and performance marketing. We don't just get clicks; we drive ROI.",
+  },
+  {
+    group: 'Create',
+    title: 'Graphic Designing',
+    icon: 'fa-solid fa-pen-nib',
+    desc: 'Brand-aligned aesthetics that capture attention. From Polaris UI implementation for apps to full-scale brand identity design, we ensure your visual presence is flawless.',
+  },
+  {
+    group: 'Create',
+    title: 'Professional Video Editing',
+    icon: 'fa-solid fa-clapperboard',
+    desc: 'High-impact video content tailored for social media, product showcases, and digital ads. We turn raw footage into a compelling brand story.',
+  },
+  {
+    group: 'Scale',
+    title: 'Remote Developer Outsourcing',
+    icon: 'fa-solid fa-laptop-code',
+    desc: 'Access our elite pool of developers proficient in Node.js, React.js, and modern tech stacks. We integrate seamlessly into your team to accelerate your product roadmap.',
   },
 ];
 

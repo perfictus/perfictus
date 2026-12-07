@@ -60,23 +60,13 @@
             }
             }
 
-            @if (scriptsPost) {
             <div class="pf-article-cta">
                 <div>
-                    <h2>Missing discounts or shipping rules since Scripts ended?</h2>
-                    <p>We rebuild Shopify Scripts as Shopify Functions and test every rule before it goes live. Start with a <a routerLink="/shopify-scripts-to-functions-migration">free Shopify Scripts check</a>: we reply within 48 hours with what is missing and a fixed price.</p>
+                    <h2>Get a free {{ service.audit!.highlight }}</h2>
+                    <p>{{ service.audit!.text }} Learn more about our <a [routerLink]="'/' + service.slug">{{ service.name }}</a> service.</p>
                 </div>
-                <a routerLink="/shopify-scripts-to-functions-migration" class="pf-btn">Get a Free Scripts Check <i class="fa-solid fa-arrow-right"></i></a>
+                <a [routerLink]="'/' + service.slug" fragment="free-audit" class="pf-btn">{{ service.audit!.button }} <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-            } @else {
-            <div class="pf-article-cta">
-                <div>
-                    <h2>Want an expert to look at your store?</h2>
-                    <p>Get a free Shopify store audit from Perfictus: a short, honest list of what is slowing your store, hurting rankings or losing sales. Or explore our <a routerLink="/shopify-development">Shopify development services</a>.</p>
-                </div>
-                <a routerLink="/shopify-development" fragment="free-audit" class="pf-btn">Get a Free Store Audit <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-            }
         </div>
     </div>
 </article>

@@ -11,8 +11,12 @@
                 <div class="pf-card" pfSpotlight>
                     <span class="pf-card-num">{{ ($index + 1).toString().padStart(2, '0') }}</span>
                     <span class="pf-icon"><i [class]="service.icon"></i></span>
+                    <span class="pf-service-group">{{ service.group }}</span>
                     <h3>{{ service.title }}</h3>
                     <p>{{ service.desc }}</p>
+                    @if (service.link) {
+                    <a [routerLink]="service.link" class="pf-link-arrow">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    }
                 </div>
             </div>
             }
