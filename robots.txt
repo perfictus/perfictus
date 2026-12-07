@@ -1,6 +1,25 @@
 # https://perfictus.com/robots.txt
+# Search engines and AI assistants are welcome to read and cite this site.
 User-agent: *
 Allow: /
 Disallow: /error
 
+# AI search and assistant crawlers (allowed explicitly so they can find and cite our guides)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+Allow: /
+Disallow: /error
+
 Sitemap: https://perfictus.com/sitemap.xml
+
+# Plain-text summaries for AI assistants: https://perfictus.com/llms.txt and https://perfictus.com/llms-full.txt

@@ -1,0 +1,1208 @@
+# Perfictus – full site content
+
+> Perfictus is a Shopify-first e-commerce growth agency and Shopify Partner. We design, build and grow Shopify and Shopify Plus stores for brands in India, Kuwait, the GCC, the United Kingdom and the United States, and around the store we offer mobile apps, marketplace setup, SEO, digital marketing, graphic design, video editing and remote developers.
+
+This file contains the full text of our service pages and published guides, for AI assistants and search engines. Summary version: https://perfictus.com/llms.txt
+
+## Key facts
+- Company: Perfictus (also known as Perfictus Solutions), Shopify Partner
+- Based in: Kanniyakumari, Tamil Nadu, India, with a contact number in Kuwait
+- Serves: Kuwait, Saudi Arabia, UAE, Qatar, Bahrain, Oman, India, United Kingdom, United States
+- Main specialty: Shopify and Shopify Plus development, migration, SEO, speed and conversion optimisation
+- Contact: info@perfictus.com · +91-7708621961 (India), +965-60360675 (Kuwait) · WhatsApp https://wa.me/917708621961 · https://perfictus.com/contact
+- Quotes: fixed, written quote after a free 30-minute consultation
+- Example work: Tingle Tots (India, Shopify Store), Boba Tea (UK, Shopify Store), The Mom Chic (USA, Shopify Store); Yamama Asian Mart app (Kuwait)
+
+# Services
+
+## Shopify Development
+URL: https://perfictus.com/shopify-development
+
+High-converting Shopify and Shopify Plus stores, custom themes, apps and migrations for brands in Kuwait, the GCC, India, the UK and the USA. Fixed written quote within 24 hours.
+
+Perfictus is a Shopify Partner agency. We design, build and grow Shopify stores that load fast, rank in Google and turn visitors into customers.
+Whether you are launching your first store, moving from WooCommerce, Magento or another platform, or scaling on Shopify Plus, one team handles design, development, SEO and launch.
+
+- Custom Shopify themes on Online Store 2.0
+- Shopify Plus, checkout and B2B setup
+- Migrations without losing SEO
+- Speed, Core Web Vitals and Shopify SEO
+
+### Services
+- **Shopify Store Setup:** Complete store setup: theme, products, collections, payments, shipping, taxes, domains and apps, ready to sell from day one.
+- **Custom Theme Development:** Pixel-perfect custom themes in Liquid with Online Store 2.0 sections and blocks, so your team can edit every page without code.
+- **Shopify Plus & Functions:** Checkout extensibility, Shopify Scripts to Shopify Functions migration, B2B, multiple markets and Shopify Flow automation for high-volume brands.
+- **Shopify Migration:** Move from WooCommerce, Magento, BigCommerce, Wix or custom platforms with products, customers, orders and 301 redirects intact.
+- **Custom Shopify Apps:** Private and public Shopify apps, Admin and Storefront GraphQL API integrations, ERP, 3PL and marketplace connections.
+- **Shopify SEO & Speed:** Technical Shopify SEO, structured data, Core Web Vitals and conversion rate optimisation to grow organic revenue.
+
+### How we work
+1. **Discover:** We learn your products, customers and goals, then plan the store structure, features and apps.
+2. **Design:** Mobile-first designs focused on trust, product discovery and a smooth path to checkout.
+3. **Develop:** Clean Liquid code, fast pages, integrations and full testing across devices and markets.
+4. **Launch & Grow:** Go live with SEO and analytics in place, then keep improving with data, CRO and marketing.
+
+### Packages
+- **Launch (2–4 weeks):** A new Shopify store, ready to sell. Premium theme customised to your brand; Products, collections, payments and shipping; SEO basics, Google Analytics and Search Console; Training video for your team.
+- **Migrate (3–6 weeks):** Move to Shopify without losing rankings or data. From WooCommerce, Magento, BigCommerce, Wix or custom; Products, customers and order history; 301 redirects for every changed URL; Ranking and traffic checks after launch.
+- **Grow (Monthly):** Ongoing development for stores that are already live. Speed and Core Web Vitals fixes; Shopify Functions, apps and integrations; Conversion rate improvements; Priority support on WhatsApp.
+
+### Free Shopify Store Audit
+Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.
+
+### Frequently asked questions
+**How long does it take to build a Shopify store?**
+A store using a customised theme usually takes 2–4 weeks. A fully custom design with integrations or a migration usually takes 4–8 weeks, depending on the number of products and features.
+
+**Can you migrate my existing store to Shopify without losing SEO?**
+Yes. We move products, customers and orders, keep your URL structure where possible, add 301 redirects for every changed URL and check rankings after launch.
+
+**Do you work with Shopify Plus?**
+Yes. We build and support Shopify Plus stores, including checkout extensibility, Shopify Functions, B2B, Shopify Markets and Shopify Flow automation.
+
+**Do you build Shopify stores for Kuwait and the GCC?**
+Yes. We set up Arabic and English storefronts, local currencies, GCC payment gateways and shipping, as well as stores for India, the UK and the USA.
+
+**How much does a Shopify store cost?**
+It depends on the design, number of products, apps and integrations. After a free 30-minute call we send a fixed, written quote within 24 hours, with no hidden costs and no hourly billing surprises.
+
+
+## Shopify Scripts to Functions Migration
+URL: https://perfictus.com/shopify-scripts-to-functions-migration
+
+Shopify Scripts stopped running on June 30, 2026. We rebuild your discounts, shipping rules and payment rules with Shopify Functions, tested before they go live.
+
+Shopify Plus stores used Scripts for tiered discounts, buy X get Y deals, wholesale pricing, hiding shipping methods and controlling payment options. When Scripts were switched off on June 30, 2026, any logic that was not rebuilt simply stopped working, often without an error message.
+Perfictus audits what your Scripts used to do, replaces what an existing app can handle, and builds custom Shopify Functions for everything unique to your business. Every rule is tested in a development store before it reaches your customers.
+
+- Free check of your old Scripts and current checkout
+- Discount, delivery and payment Functions
+- Cart validation and bundles (cart transform)
+- Tested in a development store before launch
+
+### Services
+- **Scripts Audit:** We list every Script your store ran, explain in plain words what each one did, and check which rules are now missing at checkout.
+- **Discount Functions:** Tiered discounts, buy X get Y, bundles, free gifts, customer-tag and VIP pricing rebuilt as fast, reliable Shopify Functions.
+- **Delivery Customisation:** Hide, rename or reorder shipping methods by product, cart value, customer or address, just like your old shipping Scripts.
+- **Payment Customisation:** Hide cash on delivery for high-value orders, reorder gateways or show payment methods only to certain customers or markets.
+- **Cart & Checkout Validation:** Order limits, minimum quantities, B2B rules and address checks that stop invalid orders before payment.
+- **Testing & Monitoring:** Every Function is tested with real products and customer scenarios, then monitored after launch for discount usage and conversion.
+
+### How we work
+1. **Audit:** We review your old Scripts (or describe them with you) and test your current checkout for missing rules.
+2. **Plan:** For each rule we choose an existing app or a custom Function, and send a fixed written quote.
+3. **Build & Test:** We build the Functions in a custom app and test every scenario in a development store.
+4. **Launch & Monitor:** We go live, compare discount usage and conversion with before, and fix anything quickly.
+
+### Free Scripts Check
+Tell us your store URL and what your Scripts used to do. Within 48 hours we reply with which rules are missing, which can be fixed with an app, and what needs a custom Function, with a fixed price.
+
+### Frequently asked questions
+**My Scripts stopped working. Can you restore the same behaviour?**
+Almost always, yes. Discounts, shipping rules and payment rules that ran as Scripts can be rebuilt with Shopify Functions or an existing Functions-based app. We first confirm exactly what each Script did, then rebuild it.
+
+**I no longer have my old Script code. Can you still help?**
+Yes. We work from how your checkout used to behave: your discount rules, shipping options and payment options. Old screenshots, emails to customers or your team's memory are usually enough.
+
+**How long does a Scripts to Functions migration take?**
+Simple discount rules can often be replaced with an app in a day or two. Custom, business-specific logic usually takes 1–3 weeks to build and test properly.
+
+**Do I need Shopify Plus for Shopify Functions?**
+Any store can use public apps built with Functions. Custom apps containing Functions made just for your store are generally a Shopify Plus feature. We will tell you which route fits your plan.
+
+**Do Shopify Functions slow down checkout?**
+No. Functions run on Shopify's own infrastructure with strict performance limits, so they are generally faster and more reliable than Scripts, even during Black Friday traffic.
+
+
+## Shopify Migration
+URL: https://perfictus.com/shopify-migration
+
+Move from WooCommerce, Magento, BigCommerce, Wix or a custom platform to Shopify with your products, customers, orders and Google rankings intact.
+
+A platform move is the riskiest moment for an online store. Lost URLs, missing redirects and broken product data can wipe out years of Google rankings overnight.
+Perfictus plans every migration around your traffic: we map every old URL, move your data, set up 301 redirects, and watch your rankings and sales after launch so problems are fixed in days, not months.
+
+- Products, variants, images and collections
+- Customers and order history
+- A 301 redirect for every changed URL
+- Ranking and traffic checks after launch
+
+### Services
+- **WooCommerce to Shopify:** Products, variations, customers, orders, reviews and blog posts moved from WordPress and WooCommerce to Shopify.
+- **Magento to Shopify:** Complex catalogues, customer groups and multi-store setups moved from Magento (Adobe Commerce) to Shopify or Shopify Plus.
+- **BigCommerce, Wix & Custom:** Migrations from BigCommerce, Wix, Squarespace, OpenCart, PrestaShop and custom-built stores.
+- **SEO-Safe URL Mapping:** Every old product, category, page and blog URL mapped to its new Shopify address with 301 redirects, titles and meta descriptions kept.
+- **Design & Theme:** Keep your current look or upgrade to a faster, conversion-focused Shopify theme during the move.
+- **Launch Monitoring:** Search Console, analytics and crawl checks after go-live, so any lost page or ranking drop is found and fixed quickly.
+
+### How we work
+1. **Audit:** We crawl your current store, list every URL that earns traffic and note apps, integrations and custom features.
+2. **Plan:** Data mapping, redirect map, theme choice and launch date, with a fixed written quote.
+3. **Migrate & Test:** We move your data to a new Shopify store and test products, checkout, emails and redirects before launch.
+4. **Launch & Monitor:** We switch your domain with minimal downtime, then watch rankings, traffic and sales for the following weeks.
+
+### Free Migration Plan
+Send us your current store link. Within 48 hours we reply with what needs to move, the main SEO risks for your store, a timeline and a fixed price. No obligation.
+
+### Frequently asked questions
+**Will I lose my Google rankings when I move to Shopify?**
+Not if the migration is planned properly. The main causes of ranking drops are missing redirects, changed content and lost meta data. We map every URL, add 301 redirects, keep your titles and descriptions, and monitor Search Console after launch.
+
+**Can you move my customers and order history?**
+Yes. We migrate customers, order history, products, variants, images, collections, reviews and blog posts. Customer passwords cannot be moved on any platform, so we set up a simple account activation email.
+
+**How long does a Shopify migration take?**
+Most migrations take 3–6 weeks, depending on the number of products, custom features and integrations. Your current store keeps running until the switch.
+
+**Will my store be offline during the move?**
+No. We build and test the new Shopify store in the background and switch the domain at a quiet time, usually with no noticeable downtime.
+
+
+## Shopify SEO Services
+URL: https://perfictus.com/shopify-seo-services
+
+Technical Shopify SEO, content and structured data that help your products and collections rank in Google and turn searches into sales.
+
+Most Shopify stores leave easy wins on the table: duplicate product URLs, thin collection pages, missing structured data and slow templates that Google struggles to crawl.
+Perfictus fixes the technical foundations first, then builds the collection and content pages that match what your customers search for, and reports progress from Google Search Console so you can see what is working.
+
+- Technical Shopify SEO audit and fixes
+- Collection and product page optimisation
+- Structured data for rich results
+- Monthly Search Console reporting
+
+### Services
+- **Technical SEO Audit:** Crawl, indexing, duplicate URLs, canonical tags, sitemaps, redirects and page speed reviewed and fixed.
+- **Collection Page SEO:** Collections structured around real search terms, with helpful copy, internal links and filters that do not create duplicate pages.
+- **Product Page SEO:** Titles, descriptions, image alt text and product content written for both shoppers and Google.
+- **Structured Data:** Product, review, breadcrumb, FAQ and organisation schema so your listings can show prices, ratings and more in Google.
+- **Content & Blog:** Buying guides and articles that answer customer questions and link to the products that solve them.
+- **International & Local SEO:** Shopify Markets, hreflang, Arabic and English content and Google Business Profile for local visibility.
+
+### How we work
+1. **Audit:** We review your store in Search Console and with a full crawl, and list the issues holding rankings back.
+2. **Fix:** We fix technical issues in your theme and settings, starting with the ones that affect the most pages.
+3. **Grow:** We optimise collections and products and publish content around the searches your customers make.
+4. **Report:** Monthly reports on clicks, impressions, rankings and revenue from organic search.
+
+### Free Shopify SEO Audit
+Send us your store link. Within 48 hours we reply with the top SEO issues holding your store back and the quickest fixes. No obligation.
+
+### Frequently asked questions
+**How long does Shopify SEO take to show results?**
+Technical fixes can show results within weeks, once Google recrawls your pages. Content and ranking growth usually builds over 3–6 months. We report progress every month so you can see what is moving.
+
+**Is Shopify good for SEO?**
+Yes. Shopify handles hosting, HTTPS, sitemaps and mobile pages well. Most problems come from theme code, apps, duplicate URLs and thin collection pages, and those can be fixed.
+
+**Do you guarantee first-page rankings?**
+No honest agency can guarantee rankings, because Google decides them. We guarantee clear work, monthly reporting from Search Console, and fixes based on what the data shows.
+
+**Can you do SEO for Arabic and English stores?**
+Yes. We set up Shopify Markets and translations so Arabic and English pages are indexed correctly, which is important for stores in Kuwait and the GCC.
+
+
+## Shopify Speed Optimization
+URL: https://perfictus.com/shopify-speed-optimization
+
+Make your Shopify store load faster on mobile, pass Core Web Vitals and stop losing shoppers who leave before the page appears.
+
+Shoppers leave slow stores, and Google uses page experience as a ranking signal. On Shopify, speed problems usually come from heavy themes, too many apps, unoptimised images and third-party scripts.
+Perfictus measures your store with real-user data, finds what is actually slowing it down, and fixes it in your theme code, without breaking the features your business depends on.
+
+- Core Web Vitals: LCP, INP and CLS
+- App and script clean-up
+- Image, font and theme code optimisation
+- Before and after report
+
+### Services
+- **Speed Audit:** Lab tests and real-user Core Web Vitals data reviewed page by page, with every slow element listed and explained.
+- **App Clean-Up:** Unused app code removed, heavy apps replaced or loaded only where needed, and leftover scripts from uninstalled apps cleaned out.
+- **Image & Media:** Responsive images, modern formats, correct sizing and lazy loading so pages appear quickly on mobile networks.
+- **Theme Code:** Liquid, CSS and JavaScript optimised: render-blocking resources removed and critical content loaded first.
+- **Layout Stability:** Fixes for content that jumps while loading (CLS), which frustrates shoppers and hurts your Core Web Vitals.
+- **Monitoring:** Core Web Vitals tracked after the work, so new apps or theme changes do not slow the store down again.
+
+### How we work
+1. **Measure:** We record your current speed on key templates: home, collection, product and cart.
+2. **Diagnose:** We find the specific apps, scripts, images and code causing delays.
+3. **Optimise:** We fix issues on a copy of your theme and test that every feature still works.
+4. **Report:** We publish the faster theme and send a before and after report.
+
+### Free Speed Audit
+Send us your store link. Within 48 hours we reply with what is slowing your store down, which fixes will make the biggest difference, and a fixed price. No obligation.
+
+### Frequently asked questions
+**Why is my Shopify store slow?**
+The most common causes are too many apps, large images, heavy theme features such as sliders and videos, and third-party scripts for chat, reviews or tracking. An audit shows which ones affect your store.
+
+**Will speed optimisation break my apps or design?**
+No. We work on a copy of your theme, test every page and feature, and only publish once everything works. Your current theme stays as a backup.
+
+**Can you guarantee a 100 PageSpeed score?**
+We do not promise a specific score, because apps and content you need can limit it. We focus on real-user Core Web Vitals and loading speed, which matter for both shoppers and Google, and show you the before and after results.
+
+**How long does Shopify speed optimisation take?**
+Most stores take 1–2 weeks, depending on the theme, the number of apps and how much custom code there is.
+
+
+## Shopify Conversion Rate Optimization
+URL: https://perfictus.com/shopify-conversion-optimization
+
+Turn more of your existing visitors into customers with data-led improvements to your product pages, cart, checkout and mobile shopping experience.
+
+Buying more ads is expensive. Improving how your store converts makes every visitor, from Google, social media or ads, worth more.
+Perfictus finds where shoppers drop off using your analytics and real sessions, then improves product pages, navigation, trust, cart and checkout one change at a time, measuring the effect of each.
+
+- Analytics and funnel review
+- Product page and mobile UX improvements
+- Cart, upsells and checkout optimisation
+- Measured, step-by-step changes
+
+### Services
+- **Funnel Analysis:** GA4 and Shopify analytics reviewed to find where shoppers leave: collection, product, cart or checkout.
+- **Product Page Optimisation:** Clear images, benefits, sizing, delivery information, reviews and calls to action that answer buying questions.
+- **Mobile Shopping UX:** Navigation, search, filters and sticky add-to-cart designed for the phones most of your customers use.
+- **Cart & Upsells:** Cart drawers, free-shipping bars, bundles and relevant upsells that raise average order value without annoying shoppers.
+- **Checkout Optimisation:** Checkout extensibility, payment options, trust signals and post-purchase offers set up for your markets.
+- **Retention Flows:** Abandoned cart, browse abandonment and post-purchase emails that bring customers back.
+
+### How we work
+1. **Measure:** We make sure analytics tracks your funnel correctly, then record your current conversion rate and order value.
+2. **Find:** We review data, session recordings and your store on real devices to list the biggest problems.
+3. **Improve:** We design and build changes in priority order, starting with the pages that get the most traffic.
+4. **Learn:** We measure each change and keep what works, so improvements add up month after month.
+
+### Free Conversion Audit
+Send us your store link. Within 48 hours we reply with the top things stopping visitors from buying, and how to fix them. No obligation.
+
+### Frequently asked questions
+**What is a good conversion rate for a Shopify store?**
+It varies widely by industry, price and traffic source, so we compare your store with its own past results rather than a single number. The goal is steady, measurable improvement.
+
+**Do I need a lot of traffic for conversion optimisation?**
+Not for the first steps. Fixing clear problems, such as slow pages, missing delivery information or a confusing mobile menu, helps at any traffic level. Formal A/B testing becomes useful once you have more traffic.
+
+**Will you redesign my whole store?**
+Usually not. Targeted changes to key pages often bring results faster and with less risk than a full redesign. If a new theme would help, we will tell you.
+
+**How do you measure results?**
+We track conversion rate, average order value, add-to-cart rate and revenue per visitor in GA4 and Shopify analytics, before and after each change.
+
+
+## Shopify Development in Kuwait & GCC
+URL: https://perfictus.com/shopify-development-kuwait
+
+Shopify stores built for Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman: Arabic and English, local payments, delivery and currencies.
+
+Selling in the GCC needs more than a standard Shopify store. Customers expect Arabic and English, familiar payment methods such as KNET and Apple Pay, local delivery options and prices in their own currency.
+Perfictus is a Shopify Partner with a contact number in Kuwait. We set up stores for GCC brands with the right language, payment gateway, shipping and markets from day one, and support you after launch.
+
+- Arabic and English storefronts (RTL)
+- KNET, MyFatoorah, Tap, Apple Pay and more
+- Local delivery, pickup and shipping rates
+- KWD, SAR, AED and other GCC currencies
+
+### Services
+- **New Store Setup:** A complete Shopify store for the Kuwaiti and GCC market, ready to sell, with products, payments, delivery and taxes configured.
+- **Arabic & English:** Right-to-left Arabic design, translations and Shopify Markets so each customer sees the right language and currency.
+- **Local Payment Gateways:** KNET, MyFatoorah, Tap Payments, Apple Pay, cards and cash on delivery set up and tested.
+- **Delivery & Fulfilment:** Area-based delivery rates, delivery slots, store pickup and courier integrations for the GCC.
+- **Selling Across the GCC:** Shopify Markets for Saudi Arabia, the UAE, Qatar, Bahrain and Oman with local prices, duties and domains.
+- **Mobile Apps:** iOS and Android shopping apps connected to your Shopify store, as we built for the Yamama Asian Mart app in Kuwait.
+
+### How we work
+1. **Discover:** We learn your products, customers, delivery areas and the GCC markets you want to sell in.
+2. **Design:** Mobile-first Arabic and English designs that feel local and build trust.
+3. **Build:** Store setup, payments, delivery and markets configured and tested end to end.
+4. **Launch & Grow:** Go live with SEO, analytics and marketing tools in place, then keep improving.
+
+### Free GCC Store Consultation
+Tell us about your products and where you want to sell. Within 48 hours we reply with the right setup for payments, delivery and languages, a timeline and a fixed price. No obligation.
+
+### Frequently asked questions
+**Does Shopify work in Kuwait?**
+Yes. Shopify works well in Kuwait and across the GCC. Local payments such as KNET are added through payment providers like MyFatoorah or Tap, and delivery can be set up by area.
+
+**Can my Shopify store be in Arabic and English?**
+Yes. We set up both languages with Shopify Markets and translations, and adjust the theme for right-to-left Arabic so it looks natural on mobile and desktop.
+
+**Which payment gateways can I use in Kuwait?**
+Common choices are MyFatoorah, Tap Payments and other KNET-enabled gateways, plus Apple Pay, credit cards and cash on delivery. We help you choose based on fees and your customers.
+
+**Can I sell to Saudi Arabia, the UAE and other GCC countries from one store?**
+Yes. Shopify Markets lets one store show local currencies, prices and shipping for each GCC country. We set up duties, taxes and delivery for each market.
+
+
+## Mobile App Development
+URL: https://perfictus.com/mobile-app-development
+
+Fast, beautiful iOS and Android apps for e-commerce, delivery and service businesses, designed, built and published to the App Store and Google Play.
+
+Perfictus builds mobile apps that make ordering, booking and shopping effortless. From the first screen design to App Store and Google Play approval, one team handles everything.
+Our apps connect to your store, payment gateway and delivery operations, so customers can browse, pay and track orders in a few taps.
+
+- iOS and Android apps from one team
+- Shopping, grocery and delivery apps
+- Secure payments and real-time tracking
+- App Store & Google Play publishing
+
+### Services
+- **iOS & Android Apps:** Native-quality apps for iPhone and Android with smooth animations, offline-friendly screens and fast load times.
+- **E-commerce Apps:** Shopping apps connected to your Shopify store or product catalogue, with carts, wishlists, offers and push notifications.
+- **Grocery & Delivery Apps:** Ordering, delivery slots, live order tracking and driver workflows for grocery, food and retail businesses.
+- **Payments Integration:** Secure checkout with gateways such as MyFatoorah, KNET, Apple Pay, Google Pay, Stripe and Razorpay.
+- **App UI/UX Design:** User-friendly app designs and prototypes, tested on real devices before a single line of code is written.
+- **Launch & Support:** App Store and Google Play submission, analytics, crash monitoring, updates and new features after launch.
+
+### How we work
+1. **Plan:** We define the app features, user journeys and integrations with your store, payments and delivery.
+2. **Design:** Clickable app designs for every screen, refined with your feedback before development starts.
+3. **Build & Test:** We develop the app and admin tools, then test on real iOS and Android devices.
+4. **Publish & Grow:** We publish to the App Store and Google Play, then keep improving the app with updates.
+
+### Frequently asked questions
+**Do you build apps for both iOS and Android?**
+Yes. We design and build apps for iPhone and Android and publish them to the Apple App Store and Google Play.
+
+**Can my mobile app connect to my Shopify store?**
+Yes. We can connect your app to Shopify so products, prices, stock and orders stay in sync between your website and your app.
+
+**How long does it take to build a mobile app?**
+Most shopping or delivery apps take 8–14 weeks from design to store approval, depending on features and integrations.
+
+**Do you build apps for businesses in Kuwait?**
+Yes. We built the Yamama Asian Mart grocery app for Kuwait with MyFatoorah payments and real-time order tracking, and we work with clients across the GCC and India.
+
+
+# Guides
+
+## How Much Does a Shopify Store Cost? A Complete Pricing Guide
+URL: https://perfictus.com/blog/shopify-store-development-cost · Published: 2026-12-01 · Category: Shopify Development
+
+Shopify plan fees are only part of the picture. Here is a clear breakdown of every cost involved in launching and running a Shopify store, and how to budget for it.
+
+“How much will my Shopify store cost?” is the first question almost every founder asks us, and the honest answer is: it depends on what you need. A simple store can launch for a few hundred dollars, while a custom Shopify Plus build can run well into five figures. This guide breaks the total into clear parts so you can plan a realistic budget.
+
+### The 5 costs of a Shopify store
+
+1. **Shopify subscription**: the monthly plan fee.
+2. **Theme**: free, premium or fully custom design.
+3. **Apps**: monthly fees for reviews, subscriptions, filters, loyalty and more.
+4. **Payments**: transaction and card processing fees on every order.
+5. **Development and setup**: design, build, product setup, integrations and SEO.
+
+### 1. Shopify plan fees
+
+Shopify offers several plans, from **Basic** for new stores through **Shopify**, **Advanced** and **Shopify Plus** for high-volume brands. Paying yearly is cheaper than paying monthly, and prices vary by country, so always check Shopify’s official pricing page for your region before you budget.
+
+> Tip: Most new brands start on Basic or Shopify and upgrade later. Changing plans does not require rebuilding your store.
+
+### 2. Theme costs
+
+- **Free themes** (such as Shopify’s Horizon family) are fast and flexible, and are a great starting point.
+- **Premium themes** from the Shopify Theme Store are a one-time purchase and add more layouts and features.
+- **Custom themes** are designed and coded around your brand and customers. They cost more upfront but give you a unique look, faster pages and features built exactly for your products.
+
+### 3. App costs
+
+Apps add features such as product reviews, subscriptions, upsells, advanced search, loyalty and shipping rules. Many charge a monthly fee, and they add up quickly. A typical growing store uses 6–15 apps. Before installing, ask whether your theme or Shopify itself can already do the job.
+
+### 4. Payment and transaction fees
+
+Every order carries card processing fees. If you use a third-party gateway instead of Shopify Payments, Shopify may also charge an extra transaction fee. In Kuwait, the GCC and India you will often use local gateways (for example KNET through MyFatoorah, or Razorpay), so compare their rates as part of your budget.
+
+### 5. Development and setup costs
+
+This is where budgets vary the most. Typical market ranges look like this:
+
+- **Starter store** (theme setup, branding, up to ~50 products, payments and shipping): a few hundred to around $2,000.
+- **Custom-designed store** (custom sections, landing pages, integrations, SEO setup): roughly $3,000–$15,000.
+- **Shopify Plus or complex builds** (custom checkout extensions, B2B, multiple markets, ERP integration): $15,000 and up.
+- **Migrations** from WooCommerce, Magento or other platforms: depends on catalogue size, customer data and SEO redirects.
+
+Rates also depend on where your agency is based. Working with an experienced team in India, like Perfictus, often costs significantly less than a UK or US agency for the same quality of work.
+
+### Hidden costs to plan for
+
+- **Product photography** and copywriting.
+- **Domain and email** (for example Google Workspace).
+- **Ongoing maintenance**: app updates, theme updates, new landing pages and seasonal campaigns.
+- **Marketing**: SEO, ads, email and social media to bring in traffic.
+
+### How to keep costs under control
+
+1. **Start lean**: launch with the features you need now and add more once you have sales data.
+2. **Choose a strong base theme** and customise it instead of building everything from scratch.
+3. **Review apps every quarter** and remove anything you are not using.
+4. **Invest in speed and SEO early**: they are much cheaper to get right at launch than to fix later.
+
+### Frequently asked questions
+
+#### Can I build a Shopify store myself?
+
+Yes. Shopify is designed for merchants, and many founders launch their first store on their own. Hiring a developer makes sense when you need a custom design, integrations, a migration or simply want to launch faster without mistakes.
+
+#### Is Shopify cheaper than WooCommerce?
+
+Shopify has a monthly fee, while WooCommerce is free to install. But WooCommerce needs hosting, security, updates and more developer time, so the total cost is often similar or higher. Shopify usually wins on reliability and lower maintenance.
+
+#### How long does it take to build a Shopify store?
+
+Most theme-based stores take 2–4 weeks. Custom designs and migrations usually take 4–8 weeks, depending on features and the number of products.
+
+Want an exact quote for your store? See our [Shopify development services](https://perfictus.com/shopify-development) or [book a free 30-minute consultation](https://perfictus.com/contact), and we will give you a clear, itemised estimate.
+
+
+## Shopify Editions Fall ’26: The Updates Every Merchant Should Act On
+URL: https://perfictus.com/blog/shopify-editions-fall-2026 · Published: 2026-11-18 · Category: Shopify Updates
+
+Shopify’s Fall ’26 Edition, “Exponential”, brings agentic commerce, a rebuilt Sidekick and a knowledge base for AI shoppers. Here is what matters for your store.
+
+Twice a year Shopify bundles its biggest product changes into an **Edition**. The Fall ’26 Edition, named **“Exponential”**, went live at the end of October 2026 with more than 150 updates. Most of them point in one direction: shoppers are starting to buy through AI assistants, and Shopify wants every store to be ready for that.
+
+We have gone through the announcements and pulled out the changes that actually matter for brands selling on Shopify, plus what we recommend doing about each one.
+
+### 1. Agentic commerce goes mainstream
+
+The headline theme is **agentic commerce**: AI assistants that search for products, compare them and complete the purchase for the shopper. Shopify is connecting stores to AI shopping surfaces and letting **Shop Pay** handle checkout inside those experiences, so a customer can buy your product without ever opening your website.
+
+Shopify also says Liquid and Hydrogen storefronts now expose tools that browser-based agents can use to search, add to cart and check out. In short, your product data is becoming as important as your homepage design.
+
+> Tip: Action: clean up product titles, descriptions, variants, prices and stock levels now. AI agents can only recommend what they can understand.
+
+### 2. A knowledge base for AI shoppers
+
+A new **knowledge base** in the Shopify admin lets you publish store facts, such as your return window, shipping times and sizing advice, that AI agents repeat to shoppers. If you leave it empty, agents have to guess from whatever they can find.
+
+> Tip: Action: add your shipping, returns, warranty and FAQ answers to the knowledge base, in plain and accurate language.
+
+### 3. Sidekick becomes a real assistant
+
+**Sidekick**, Shopify’s built-in AI assistant, has been rebuilt to handle more technical work. It can run calculations, write code, remember your instructions and stage multi-step changes across the admin. You still review and approve every change before it goes live, which keeps you in control.
+
+### 4. Canvas: see your whole store at once
+
+Shopify introduced **Canvas**, a zoomable design surface that shows every page of your store together. It is in early access, but it signals where store design is heading: faster, more visual editing with AI help built in.
+
+### 5. Safer payments and fewer chargebacks
+
+Fraud tools have been brought together so merchants can block risky orders, add custom risk rules and send chargeback evidence from one place. Shopify also keeps adding local payment methods to Shopify Payments, which matters if you sell across borders.
+
+### 6. Smarter retail and POS
+
+For brands with physical stores, Shopify POS keeps closing the gap between online and in-store, with better customer recognition at checkout and shared data across channels.
+
+### What we recommend doing this month
+
+1. **Audit your product data**: titles, descriptions, images, variants, GTINs and prices.
+2. **Fill in the knowledge base** with accurate policies and FAQs.
+3. **Try Sidekick** on low-risk tasks like reports, discount setup and content drafts.
+4. **Freeze big theme changes** until after Black Friday Cyber Monday, then test new features in a duplicate theme.
+5. **Check early-access features** in your admin before relying on them; many are still rolling out.
+
+### Mistakes to avoid
+
+- **Switching on everything at once.** Roll out new features one at a time so you can measure what actually moves sales.
+- **Ignoring product data.** AI channels are only as good as the information you give them, and messy catalogs get skipped.
+- **Trusting early-access features during peak season.** Wait until after the holidays for anything that touches checkout.
+- **Forgetting your team.** Show staff how Sidekick and the new admin tools work so the time savings are real.
+
+### Frequently asked questions
+
+#### Is the Fall ’26 Edition available to every Shopify store?
+
+Many updates are available to all plans, but some are limited to Shopify Plus, certain countries or early access. Check the Editions page and your admin to see what is switched on for your store.
+
+#### Do I need a developer to use the new features?
+
+Not for most of them. Sidekick, the knowledge base and many admin tools are built for merchants. You may want a developer for custom themes, checkout extensions, Shopify Functions and integrations.
+
+#### Will agentic commerce replace my online store?
+
+No. It adds a new way for shoppers to find and buy your products. Your store is still where shoppers learn about your brand, read reviews and come back to buy again.
+
+Not every update will apply to every store, and some features are limited to certain plans or regions. If you would like a second opinion on which Fall ’26 changes are worth adopting for your business, the Perfictus team is happy to walk you through it on a free 30-minute call.
+
+
+## Agentic Commerce on Shopify: How to Get Your Products Sold by AI Assistants
+URL: https://perfictus.com/blog/agentic-commerce-shopify-ai-shopping · Published: 2026-11-14 · Category: AI & Commerce
+
+More shoppers are asking AI assistants what to buy. Here is how agentic commerce works on Shopify and how to make your catalog AI-ready.
+
+Search is changing. Instead of typing keywords into Google and clicking ten links, more shoppers now ask an AI assistant: “Find me a waterproof hiking jacket under $150 that ships to Kuwait.” The assistant searches, compares and, increasingly, **completes the purchase**. This is called **agentic commerce**.
+
+Shopify has made agentic commerce a central part of its 2026 roadmap. Eligible products can appear on AI shopping surfaces, and Shop Pay can process checkout inside those experiences. For merchants, that is a new sales channel that rewards one thing above all: **clear, complete product data**.
+
+### How AI assistants choose products
+
+An AI agent cannot “see” your beautiful banner. It reads structured information: product titles, descriptions, attributes, prices, availability, reviews and policies. When two products are similar, the one with clearer, more trustworthy data usually wins.
+
+- **Relevance**: does the product clearly match what the shopper asked for?
+- **Completeness**: are size, material, colour, compatibility and use cases spelled out?
+- **Trust**: are prices, stock levels, shipping times and returns accurate and consistent?
+- **Social proof**: are there genuine reviews and ratings?
+
+### 7 steps to make your Shopify catalog AI-ready
+
+1. **Write descriptive titles.** “Men’s Waterproof Hiking Jacket – Lightweight, Packable, Navy” beats “Explorer Jacket”.
+2. **Answer real questions in descriptions.** Who is it for, what problem does it solve, how does it fit, how do you care for it?
+3. **Use metafields and product attributes** for material, dimensions, compatibility and other specifications instead of hiding them in images.
+4. **Keep variants tidy**: one product with clear size and colour options, not five near-duplicate products.
+5. **Add GTINs/barcodes** where you have them so agents can match your product with confidence.
+6. **Publish policies in plain language** and add them to Shopify’s knowledge base so agents repeat the correct return and shipping rules.
+7. **Collect reviews** and keep them on your product pages.
+
+> Tip: Good news: everything that helps AI agents also helps Google Shopping, marketplaces and your own on-site search. It is work you only do once.
+
+### Do I still need a great website?
+
+Yes. Many shoppers still discover a brand through an AI answer and then visit the store to learn more, check reviews or browse other products. Your website builds trust and brand; agentic channels add reach. The brands that win will do both well.
+
+### Where to start
+
+### How to measure results
+
+Track orders by sales channel in Shopify analytics so you can see how much revenue comes from AI and other channels. Watch which products get picked up most often and use that to improve the rest of your catalog. Ask new customers how they found you; “an AI assistant recommended you” is becoming a common answer.
+
+### Common mistakes
+
+- **Keyword-stuffed titles** that read badly for both people and AI.
+- **Missing or inconsistent prices** between your store, Google Merchant Center and marketplaces.
+- **Vague return policies** that make agents, and shoppers, hesitate.
+- **Out-of-stock products** that stay visible and frustrate customers.
+
+### Frequently asked questions
+
+#### What is agentic commerce?
+
+It is shopping done with the help of AI agents that search, compare and buy products on the shopper’s behalf, often inside a chat with an AI assistant.
+
+#### Do I have to pay extra to appear in AI shopping channels?
+
+Availability and terms depend on the channel and your plan. Check the sales channels section of your Shopify admin to see which AI channels your store can use today.
+
+#### Can small stores compete with big brands in AI search?
+
+Yes. AI agents care about relevance and clear information, not ad budgets. A small store with excellent product data can be recommended ahead of a larger brand with thin descriptions.
+
+Pick your 20 best-selling products and give them a full data clean-up first. Measure how they perform across Google, Shopify’s AI channels and your own store, then roll the same standard out across the catalog. If your catalog is large, Perfictus can audit and enrich your product data for you.
+
+
+## Black Friday Cyber Monday 2026: The Complete Shopify Checklist
+URL: https://perfictus.com/blog/black-friday-cyber-monday-2026-shopify-checklist · Published: 2026-11-11 · Category: Growth & Sales
+
+Black Friday falls on November 27 and Cyber Monday on November 30, 2026. Here is the checklist we use to get Shopify stores ready.
+
+Black Friday Cyber Monday (BFCM) is the biggest sales weekend of the year. In 2025, Shopify merchants set a record of **$14.6 billion** in sales over the weekend, up 27% on the year before. In 2026, **Black Friday is November 27** and **Cyber Monday is November 30**.
+
+Traffic spikes, impatient shoppers and heavy discounting leave no room for a broken checkout or a slow product page. This is the checklist we run for our clients.
+
+### 1. Store performance
+
+- Remove apps you no longer use; each one can add scripts that slow your store down.
+- Compress and resize hero images and use modern formats.
+- Test your homepage, a collection page and a product page on a mid-range phone over mobile data.
+- Avoid launching a brand-new theme the week before BFCM.
+
+### 2. Offers and discounts
+
+- Decide your offer early: site-wide percentage, tiered spend, bundles, free gift or free shipping.
+- Build discounts in advance and schedule start and end times in your store’s time zone.
+- Test how discounts combine so customers can’t stack them by accident.
+- If you used Shopify Scripts for discounts, make sure that logic now runs through Shopify Functions or an app, because Scripts stopped running on June 30, 2026.
+
+### 3. Checkout and payments
+
+- Place real test orders with every payment method you offer, including Shop Pay and any buy-now-pay-later options.
+- Check shipping rates and delivery promises for every market you sell to.
+- Confirm your Thank you and Order status pages show correctly after the 2026 checkout upgrades.
+
+### 4. Inventory and operations
+
+- Reconcile stock levels and set low-stock alerts on best sellers.
+- Agree cut-off dates for delivery before the holidays with your courier.
+- Prepare packaging, inserts and extra hands for fulfilment.
+
+### 5. Marketing
+
+- Grow your email and SMS list now with an early-access sign-up.
+- Prepare email, WhatsApp and social campaigns for teaser, launch, last-chance and Cyber Monday.
+- Create a BFCM landing page or collection so ads have a focused destination.
+- Make sure your product data is complete so you also show up in Google Shopping and AI shopping assistants.
+
+### 6. Customer support
+
+- Update FAQs for shipping times, returns and gift orders.
+- Prepare saved replies for the questions you get most.
+- Set expectations clearly: response times, delivery dates and return windows.
+
+> Tip: Golden rule: freeze code and theme changes a few days before Black Friday. Only fix what is broken until the weekend is over.
+
+### After the weekend
+
+### Your BFCM timeline
+
+1. **Early November:** finalise offers, build discounts and test checkout.
+2. **Two weeks before:** launch early-access sign-ups and prepare all campaigns.
+3. **One week before:** freeze theme and app changes, brief your support team.
+4. **Black Friday to Cyber Monday:** monitor orders, stock and site speed several times a day.
+5. **The week after:** fulfil quickly, thank customers and review the results.
+
+### Frequently asked questions
+
+#### When should I start preparing for BFCM?
+
+Ideally six to eight weeks before Black Friday. If you are reading this late, focus on the essentials: a tested checkout, clear offers, accurate stock and fast pages.
+
+#### Should I discount everything?
+
+Not necessarily. Many brands do better with bundles, gifts with purchase or tiered offers that protect margins while still feeling special.
+
+#### Can my Shopify store handle the traffic?
+
+Shopify’s infrastructure is built for BFCM traffic. The weak points are usually heavy apps, unoptimised images and third-party scripts on your own store, so focus your testing there.
+
+Review your conversion rate, average order value and top products while the data is fresh. Then turn new customers into repeat customers with a thoughtful post-purchase email series. If you need a hand getting your Shopify store BFCM-ready, our team can run a full pre-sale audit.
+
+
+## Shopify Scripts Have Ended: How to Move to Shopify Functions
+URL: https://perfictus.com/blog/shopify-scripts-to-shopify-functions · Published: 2026-11-06 · Category: Shopify Plus
+
+Shopify Scripts stopped running on June 30, 2026. Here is how Shopify Functions replace them for discounts, shipping and payment customizations.
+
+For years, Shopify Plus merchants used **Shopify Scripts**, small Ruby programs, to customise checkout: tiered discounts, “buy X get Y” deals, hiding shipping methods or reordering payment options. Shopify stopped allowing new Scripts to be edited or published in April 2026, and **Scripts stopped running on June 30, 2026**.
+
+The replacement is **Shopify Functions**. If your store still relies on behaviour that used to come from Scripts, it is worth checking that everything has been rebuilt correctly.
+
+### What are Shopify Functions?
+
+Shopify Functions let developers inject custom logic into Shopify’s backend. They run on Shopify’s own infrastructure, are fast and reliable at high traffic, and are packaged inside apps. Many public apps in the Shopify App Store are built on Functions, so you may not need custom code at all.
+
+### What Functions can customise
+
+- **Discounts**: product, order and shipping discounts, tiered pricing and bundles.
+- **Delivery customisation**: hide, rename or reorder shipping methods.
+- **Payment customisation**: hide, rename or reorder payment methods.
+- **Cart and checkout validation**: block checkout when rules aren’t met, such as order limits.
+- **Cart transforms**: create bundles and expand or merge cart lines.
+- **Fulfilment and order routing** rules for more complex setups.
+
+### A simple migration plan
+
+1. **List every Script** you used and write down, in plain words, what it did.
+2. **Check the App Store first.** Many common Script use cases now have a ready-made Functions-based app.
+3. **Build custom Functions** for anything unique to your business.
+4. **Test in a development store** with real product and customer scenarios.
+5. **Monitor after launch**: compare discount usage and conversion rates with the old setup.
+
+> Tip: Seeing missing discounts or shipping rules since July? A Script that was never migrated is the most likely cause. We can [rebuild it with Shopify Functions](https://perfictus.com/shopify-scripts-to-functions-migration).
+
+### Why this is a good change
+
+### Common Script use cases and their replacements
+
+- **Tiered discounts** (spend more, save more): discount Functions or discount apps.
+- **Buy X get Y and bundles:** discount Functions or cart transform Functions.
+- **Hiding shipping options** for certain products or addresses: delivery customisation Functions.
+- **Hiding cash on delivery** for high-value orders: payment customisation Functions.
+- **Wholesale or VIP pricing:** B2B price lists, customer-tag discounts or custom Functions.
+
+### Frequently asked questions
+
+#### Do I need Shopify Plus to use Shopify Functions?
+
+Not always. Merchants on any plan can use public apps built with Functions. Custom apps that contain Functions, built just for your store, are generally a Shopify Plus feature.
+
+#### What happened to stores that didn’t migrate?
+
+Their Scripts stopped running after June 30, 2026, so the discounts, shipping rules or payment rules they controlled no longer apply. Rebuilding them with Functions or apps restores that behaviour.
+
+#### How long does a migration take?
+
+Simple discount rules can often be replaced with an app in a day. Complex, business-specific logic may take a few weeks to rebuild and test properly.
+
+Functions are faster, work across checkout, cart and Shopify’s newer features, and are not limited to Plus in every case. Rebuilding is also a chance to clean up years of old rules. Perfictus builds custom Shopify Functions and offers a [free Shopify Scripts check](https://perfictus.com/shopify-scripts-to-functions-migration) if anything isn’t behaving as expected.
+
+
+## Thank You & Order Status Pages: What the 2026 Checkout Upgrade Means for Your Store
+URL: https://perfictus.com/blog/shopify-thank-you-order-status-page-upgrade-2026 · Published: 2026-11-02 · Category: Checkout
+
+Non-Plus Shopify stores moved to the new Thank you and Order status pages in August 2026. Here is what changed and how to fix tracking and upsells.
+
+Shopify has spent several years moving every store to **checkout extensibility**, a faster and more secure way to customise checkout. Shopify Plus stores had to upgrade their Thank you and Order status pages in 2025. For stores on Basic, Shopify and Advanced plans, the deadline was **August 26, 2026**, after which Shopify upgraded remaining stores automatically.
+
+### What changed
+
+- The old **Additional scripts** box on the order status page no longer runs.
+- Apps that injected code into these pages with **ScriptTags** stopped working there.
+- Customisations are now added with **checkout UI extensions** (app blocks) in the checkout editor.
+- Tracking moved to **customer events** and pixels, Shopify’s privacy-friendly way to track conversions.
+
+### Common problems we see
+
+- **Missing conversions** in Google Ads, Meta or GA4 because the old purchase snippet was in Additional scripts.
+- **Post-purchase upsells or surveys** that disappeared after the upgrade.
+- **Duplicate purchase events** when both an app pixel and a custom pixel fire.
+
+### How to fix it
+
+1. Open **Settings → Checkout** and review what is shown on the Thank you and Order status pages.
+2. Use official sales-channel apps (Google & YouTube, Facebook & Instagram) for ad tracking where possible.
+3. Recreate any other tracking as a **custom pixel** under Settings → Customer events.
+4. Reinstall upsell, survey or loyalty widgets as **app blocks** and position them in the checkout editor.
+5. Place a test order and confirm each conversion fires once, with the right value.
+
+> Tip: Compare your ad platforms’ reported purchases with your Shopify orders for the same week. A big gap usually means tracking needs attention.
+
+### Ideas to get more from the new pages
+
+- **Post-purchase surveys:** ask “How did you hear about us?” to improve your marketing.
+- **Upsells and cross-sells** for related products or add-ons.
+- **Loyalty sign-up** and referral offers while the customer is happiest.
+- **Clear delivery information** and links to track the order.
+- **WhatsApp or support contact** for quick questions.
+
+### Frequently asked questions
+
+#### Did my store get upgraded automatically?
+
+If you hadn’t upgraded by August 26, 2026, Shopify moved your store to the new pages automatically. Your old Additional scripts and ScriptTag-based code on those pages no longer run.
+
+#### Why are my ad conversions lower since August?
+
+The most common reason is that a purchase tracking snippet lived in Additional scripts. Rebuild it as a custom pixel or use the official sales-channel app for that ad platform.
+
+#### Can I still customise the Thank you page?
+
+Yes, with app blocks and checkout UI extensions added in the checkout editor. It is safer and more flexible than the old approach.
+
+The new pages load faster, are more secure and keep working when Shopify updates checkout. If your tracking or upsells have been off since August, Perfictus can audit and rebuild them for you.
+
+
+## Horizon Themes and Theme Blocks: Designing a Shopify Store in 2026
+URL: https://perfictus.com/blog/shopify-horizon-theme-blocks-guide · Published: 2026-10-28 · Category: Store Design
+
+Horizon themes and theme blocks give merchants more design freedom than ever. Here is how they work and when a custom theme still makes sense.
+
+In 2025 Shopify introduced **Horizon**, a new family of free themes built on **theme blocks**. Instead of fixed sections with a few settings, theme blocks can be added, nested and rearranged, so you can build very different layouts without touching code.
+
+### What are theme blocks?
+
+Think of a block as a building piece: a heading, image, button, product card or group of other blocks. Because blocks can sit inside other blocks, you can create complex layouts like a product grid with promotional tiles, or a hero with layered text and buttons, directly in the theme editor.
+
+### AI block generation
+
+Shopify also lets merchants describe a block in plain words and have AI generate it, for example “a countdown banner with a green background and a shop now button”. According to Shopify’s changelog, AI block generation now works with every theme in the Shopify Theme Store, not just Horizon.
+
+> Tip: AI-generated blocks are great for quick experiments. For anything you will use on every page, have a developer review the code for speed and accessibility.
+
+### Benefits for merchants
+
+- **More freedom**: build landing pages and campaigns without waiting for a developer.
+- **Consistency**: reusable blocks keep fonts, colours and spacing on brand.
+- **Speed**: modern, lightweight code that performs well on mobile.
+- **Future-proof**: new Shopify features arrive in Horizon-style themes first.
+
+### When to choose a custom theme
+
+Horizon is a strong starting point, but a custom theme still makes sense when your brand needs a distinctive look, you have complex product configurations, you sell in multiple languages including Arabic (RTL), or you rely on deep integrations. Many of our projects combine both: a Horizon-based foundation with custom blocks built for the brand.
+
+### Thinking about a redesign?
+
+### Design tips for a high-converting store
+
+- **Design for mobile first.** Most Shopify traffic comes from phones.
+- **Keep the hero simple:** one clear message and one main button.
+- **Show trust early:** reviews, guarantees, delivery times and secure payment icons.
+- **Use real photography** that shows products in use and at scale.
+- **Make search and filters easy** on collection pages.
+- **Keep fonts and colours consistent** with a small, reusable set of blocks.
+
+### Frequently asked questions
+
+#### Is Horizon free?
+
+Yes. Horizon and its sister themes are free themes from Shopify, available in the Shopify Theme Store.
+
+#### Can I switch to Horizon without losing my content?
+
+Products, collections, pages and blog posts stay in Shopify when you change themes. Homepage layouts and theme settings need to be rebuilt, so always work on an unpublished copy first.
+
+#### Are AI-generated blocks safe to use?
+
+They are fine for simple elements. For blocks that appear on many pages or affect checkout, have a developer check the code for speed, accessibility and mobile layout.
+
+Start by listing what frustrates you and your customers about the current store, then decide whether theme blocks solve it or whether you need custom development. Perfictus designs and builds Shopify themes, from Horizon customisation to fully custom Online Store 2.0 themes.
+
+
+## Shopify Sidekick in 2026: Practical Ways to Run Your Store with AI
+URL: https://perfictus.com/blog/shopify-sidekick-ai-guide-2026 · Published: 2026-10-24 · Category: AI & Commerce
+
+Sidekick, Shopify’s AI assistant, got much more capable in 2026. Here are practical ways to use it to save hours every week.
+
+**Sidekick** is the AI assistant built into the Shopify admin. In 2026 it became far more capable: it can answer questions about your store’s data, draft content, set up discounts, write code and stage multi-step changes for you to review and approve.
+
+### 10 practical ways to use Sidekick
+
+1. **Sales questions**: “What were my top 10 products by revenue last month?”
+2. **Customer insights**: “Which customers spent the most this year but haven’t ordered in 90 days?”
+3. **Discount setup**: “Create a 15% discount on the Winter collection for this weekend.”
+4. **Product descriptions**: draft SEO-friendly descriptions you then edit for brand voice.
+5. **Collections**: build automated collections from rules you describe in words.
+6. **Email drafts**: write the first version of a campaign or customer reply.
+7. **Theme tweaks**: generate a new theme block from a description.
+8. **Reports**: create a custom report without learning a query language.
+9. **Store setup help**: ask how to configure shipping zones, taxes or markets.
+10. **Bulk tasks**: stage changes across many products and review them before publishing.
+
+### Using Sidekick safely
+
+- Always review staged changes before approving them, especially prices and discounts.
+- Edit AI-written content so it sounds like your brand and is factually correct.
+- Test code changes in a duplicate theme first.
+- Keep humans in charge of anything customer-facing during peak sales.
+
+> Tip: Start with read-only questions like reports and insights. They save time instantly and carry no risk.
+
+### Where AI stops and experts start
+
+### Prompts that work well
+
+Sidekick gives better answers when you are specific. Mention the time period, the products or customers you mean and the format you want back.
+
+- “Compare sales for my Winter collection this November with last November, by week.”
+- “List products with fewer than 10 units in stock that sold more than 20 units last month.”
+- “Draft a friendly email announcing free shipping this weekend, in under 120 words.”
+- “Create an automated collection of all products tagged ‘gift’ under 25 KWD.”
+
+### Frequently asked questions
+
+#### Is Sidekick free?
+
+Sidekick is built into the Shopify admin. Availability of specific features can depend on your plan, region and language, so check your admin to see what is available for your store.
+
+#### Can Sidekick change my store without asking?
+
+Sidekick prepares changes for you to review. You approve them before they take effect, so you stay in control.
+
+#### Will AI replace my Shopify developer?
+
+AI handles routine tasks faster, which frees developers to focus on custom features, integrations, performance and strategy, the work that makes your store stand out.
+
+Sidekick is excellent for day-to-day work. Custom integrations, complex theme development, performance tuning and strategy still benefit from experienced Shopify developers. Perfictus works alongside your team so you get the best of both.
+
+
+## Shopify SEO in 2026: How to Rank in Google and AI Search
+URL: https://perfictus.com/blog/shopify-seo-guide-2026 · Published: 2026-10-20 · Category: Shopify SEO
+
+Ranking a Shopify store in 2026 means winning both Google and AI search. This is our practical, step-by-step Shopify SEO checklist.
+
+Shopify gives you a solid SEO foundation out of the box: clean URLs, automatic sitemaps, SSL and mobile-friendly themes. But ranking in 2026 also means being understood by **AI search experiences** like Google’s AI features and AI assistants. Here is how to cover both.
+
+### 1. Technical foundations
+
+- Verify your store in **Google Search Console** and submit /sitemap.xml.
+- Fix broken links and set up 301 redirects under **Content → Menus → URL redirects** when you change URLs.
+- Keep your theme fast: fewer apps, optimised images and minimal custom scripts.
+- Make sure only one version of your domain is primary (with or without www).
+
+### 2. Collection pages are your money pages
+
+Collection pages often rank for high-intent searches like “women’s running shoes”. Give each important collection a unique title tag, a helpful description of 100–200 words, and internal links to related collections.
+
+### 3. Product pages
+
+- Write unique descriptions; never copy the manufacturer’s text.
+- Use descriptive image file names and alt text.
+- Add FAQs, size guides and specifications that answer real questions.
+- Show reviews; they add fresh, relevant content and build trust.
+
+### 4. Structured data
+
+Structured data helps Google show rich results such as price, availability and review stars. Most modern Shopify themes include Product data; check yours with Google’s Rich Results Test and add Organization, Breadcrumb and FAQ data where it is accurate.
+
+### 5. Content that earns traffic
+
+A blog lets you rank for questions your customers ask before they are ready to buy, such as guides, comparisons and how-tos. Link each article to the relevant collections and products.
+
+### 6. Optimise for AI search
+
+- Answer questions clearly and directly near the top of pages.
+- Keep product data complete and consistent across your store, Google Merchant Center and Shopify’s channels.
+- Publish accurate policies and FAQs so AI tools repeat the right information.
+- Build your brand’s reputation with reviews and mentions on trusted sites.
+
+> Tip: SEO is a compounding investment. Small, consistent improvements every month beat a one-time push.
+
+### Common Shopify SEO mistakes
+
+- **Duplicate content** from copying manufacturer descriptions.
+- **Empty collection pages** with no helpful text.
+- **Missing redirects** after renaming products or collections.
+- **Huge, uncompressed images** that slow pages down.
+- **Too many apps** adding scripts and slowing the store.
+- **Thin or keyword-stuffed blog posts** that don’t answer real questions.
+
+### Frequently asked questions
+
+#### Is Shopify good for SEO?
+
+Yes. Shopify handles technical basics like sitemaps, SSL, canonical tags and mobile-friendly themes. Your rankings then depend on content, speed, structure and authority.
+
+#### How long does Shopify SEO take to work?
+
+Technical fixes can help within weeks. Content and authority usually take three to six months to show strong results, and keep compounding after that.
+
+#### Do I need a blog on my Shopify store?
+
+A blog is one of the best ways to rank for questions your customers ask before they buy. Link each post to relevant products and collections so readers can shop.
+
+Need a Shopify SEO audit? Perfictus reviews technical health, content and structured data and gives you a prioritised action plan.
+
+
+## Shopify Speed Optimization: A Core Web Vitals Guide for 2026
+URL: https://perfictus.com/blog/shopify-speed-optimization-core-web-vitals · Published: 2026-10-15 · Category: Performance
+
+A slow Shopify store costs you sales and rankings. Here is how to measure Core Web Vitals and the fixes that make the biggest difference.
+
+Shoppers expect pages to load almost instantly, especially on mobile. Speed affects conversion rates, ad costs and SEO. Google measures real-user experience with **Core Web Vitals**, and they are worth understanding.
+
+### The three Core Web Vitals
+
+- **LCP (Largest Contentful Paint)**: how quickly the main content, often the hero image, appears. Aim for 2.5 seconds or less.
+- **INP (Interaction to Next Paint)**: how quickly the page responds when someone taps or clicks. Aim for 200 milliseconds or less.
+- **CLS (Cumulative Layout Shift)**: how much the layout jumps around while loading. Aim for 0.1 or less.
+
+### How to measure
+
+Use the **Web performance** reports in your Shopify admin, Google Search Console’s Core Web Vitals report and PageSpeed Insights. Focus on real-user (field) data for mobile, because that is what Google uses.
+
+### The fixes that matter most
+
+1. **Audit your apps.** Uninstall unused apps and remove leftover code they left in your theme.
+2. **Optimise the hero image.** Serve correctly sized images and don’t lazy-load the first image on the page.
+3. **Limit heavy sliders and videos** above the fold.
+4. **Reserve space** for images, banners and app widgets to prevent layout shift.
+5. **Reduce third-party scripts** such as chat widgets, trackers and pop-ups, or load them later.
+6. **Use a modern theme.** Online Store 2.0 and Horizon-style themes are built for performance.
+7. **Keep fonts lean**: fewer font families and weights.
+
+> Tip: Test changes one at a time on a duplicate theme so you know exactly what helped.
+
+### Speed is a habit, not a project
+
+### Quick wins you can do today
+
+1. Delete apps you installed for a test and never removed.
+2. Replace autoplay homepage videos with a static image.
+3. Compress your largest images before uploading.
+4. Remove unused fonts and font weights from theme settings.
+5. Turn off pop-ups on mobile or delay them by a few seconds.
+
+### Frequently asked questions
+
+#### What is a good speed score for Shopify?
+
+Focus less on a single lab score and more on passing Core Web Vitals with real-user data: LCP under 2.5 seconds, INP under 200 milliseconds and CLS under 0.1.
+
+#### Do apps slow down my store?
+
+Some do, especially apps that load scripts on every page. Modern apps that use theme app extensions tend to be lighter and are removed cleanly when uninstalled.
+
+#### Will a faster store really increase sales?
+
+Faster pages reduce bounce rates and make shopping easier, especially on mobile. Speed improvements also support better rankings and lower ad costs.
+
+Every new app, campaign banner and tracking pixel can slow your store again. Review performance monthly and before big sales. Perfictus offers Shopify speed audits and hands-on optimisation for stores of every size.
+
+
+## How to Launch a Shopify Store in Kuwait and the GCC (2026 Guide)
+URL: https://perfictus.com/blog/launch-shopify-store-kuwait-gcc · Published: 2026-10-10 · Category: Kuwait & GCC
+
+Selling online in Kuwait and the GCC needs local payments, Arabic support and fast delivery. Here is how to set up Shopify the right way.
+
+E-commerce across Kuwait and the wider GCC keeps growing, with shoppers who are mobile-first, brand-aware and used to fast delivery. Shopify is a great platform for the region, but a successful launch needs a few local details right from day one.
+
+### 1. Local payment methods
+
+Payment options make or break conversion in the GCC. Shoppers in Kuwait expect **KNET**, alongside cards and Apple Pay. Popular options include:
+
+- **MyFatoorah** or **Tap Payments** to accept KNET, cards and Apple Pay.
+- **Buy now, pay later** such as **Tabby** and **Tamara**, which are popular in the region.
+- **Cash on delivery (COD)**, still important for first-time customers in many markets.
+
+> Tip: Check which payment providers support your country and business type before you design checkout. Availability differs between Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman.
+
+### 2. Arabic and English (RTL)
+
+A bilingual store builds trust. Use Shopify’s languages features with a theme that fully supports **right-to-left (RTL)** layouts, and translate product titles, descriptions, policies and emails properly rather than relying only on automatic translation.
+
+### 3. Currencies and markets
+
+Use **Shopify Markets** to show prices in KWD, SAR, AED, QAR, BHD and OMR, set market-specific pricing and control which products are available where.
+
+### 4. Shipping and delivery
+
+- Offer same-day or next-day delivery in your home city if you can.
+- Show delivery times clearly on product pages and in checkout.
+- Use clear address fields, with block, street and building details for Kuwait.
+
+### 5. Marketing that works in the region
+
+- Instagram, Snapchat and TikTok drive a large share of discovery.
+- WhatsApp is the preferred channel for questions and order updates.
+- Plan campaigns around Ramadan, Eid, White Friday and national days.
+
+### Launch checklist
+
+1. Choose a theme with full RTL support and mobile-first design.
+2. Set up local payment gateways and test every method.
+3. Configure Markets, currencies and shipping zones.
+4. Translate content and notifications into Arabic.
+5. Add WhatsApp contact and order updates.
+6. Place test orders from every country you serve.
+
+### Building trust with GCC shoppers
+
+- Show a local phone number and WhatsApp contact.
+- Display clear delivery times, returns and exchange policies in Arabic and English.
+- Use real reviews and social proof from local customers.
+- Highlight secure payment options like KNET and Apple Pay at the top of checkout.
+- Offer gift wrapping and gift messages, popular during Ramadan and Eid.
+
+### Frequently asked questions
+
+#### Can I use Shopify in Kuwait?
+
+Yes. Shopify works in Kuwait and across the GCC. Merchants typically use third-party payment gateways such as MyFatoorah or Tap Payments to accept KNET and cards.
+
+#### Does Shopify support Arabic?
+
+Yes. Shopify supports Arabic storefronts, and many themes support right-to-left layouts. Choose a theme with proper RTL support and translate content professionally for the best results.
+
+#### Should I offer cash on delivery?
+
+For many GCC brands, yes, at least at first. COD lowers the barrier for first-time buyers. You can limit it by order value or region to reduce failed deliveries.
+
+Perfictus has a team in Kuwait and builds Shopify stores for brands across the GCC, from payment integration to Arabic storefronts and mobile apps.
+
+
+## Migrating to Shopify Without Losing SEO: A Step-by-Step Guide
+URL: https://perfictus.com/blog/migrate-to-shopify-without-losing-seo · Published: 2026-10-06 · Category: Migration
+
+Moving from WooCommerce, Magento or Wix to Shopify? Here is how to migrate products, customers and orders and keep your Google rankings.
+
+Brands move to Shopify for reliability, speed, security and a huge app ecosystem. The biggest fear is losing the Google rankings you have built over years. With the right plan, you can migrate without a lasting drop in traffic.
+
+### Step 1: Benchmark before you move
+
+- Export your top pages by traffic from Google Search Console and analytics.
+- Crawl your current site to list every URL, title and meta description.
+- Record current rankings for your most important keywords.
+
+### Step 2: Migrate your data
+
+Move **products, variants, images, collections, customers, orders, blog posts and pages**. Use Shopify’s import tools or a migration app, then check a sample of products by hand for missing images, variants or metafields.
+
+### Step 3: Map every old URL
+
+Shopify uses fixed URL patterns such as /products/, /collections/ and /pages/. Create a spreadsheet that maps each old URL to its new Shopify URL, then import the list into **URL redirects** so every old link returns a 301 redirect.
+
+> Tip: Redirects are the single most important step for SEO in a migration. Don’t launch without them.
+
+### Step 4: Keep your on-page SEO
+
+- Carry over page titles, meta descriptions and headings for your top pages.
+- Keep valuable content; don’t replace detailed category text with a blank collection.
+- Recreate structured data, image alt text and internal links.
+
+### Step 5: Launch and monitor
+
+1. Point your domain to Shopify and confirm the primary domain.
+2. Submit the new sitemap in Google Search Console.
+3. Watch for crawl errors and 404s daily for the first two weeks.
+4. Compare traffic and rankings with your benchmark.
+
+### Migration mistakes to avoid
+
+- **Launching without redirects**, the number one cause of lost traffic.
+- **Deleting old content** that was bringing in visitors.
+- **Changing everything at once:** design, URLs, content and domain on the same day.
+- **Forgetting images and alt text**, which matter for image search.
+- **Not testing on mobile** before going live.
+
+### Frequently asked questions
+
+#### Will I lose my Google rankings when moving to Shopify?
+
+Some short-term movement is normal. With 301 redirects, preserved content and a fast new store, rankings usually recover within weeks and often improve.
+
+#### Can I keep my existing domain?
+
+Yes. You connect your existing domain to Shopify, so customers and search engines keep finding you at the same address.
+
+#### Can customer passwords be migrated?
+
+Passwords can’t be copied between platforms for security reasons. Customer accounts can be imported and invited to activate them, or use Shopify’s customer accounts sign-in by email code.
+
+A small, short-term fluctuation is normal; a well-planned migration usually recovers quickly and then grows thanks to a faster store. Perfictus has migrated stores from WooCommerce, Magento, Wix and custom platforms with redirects and SEO handled end to end.
+
+
+## Shopify vs Shopify Plus in 2026: When Should You Upgrade?
+URL: https://perfictus.com/blog/shopify-vs-shopify-plus-2026 · Published: 2026-10-01 · Category: Shopify Plus
+
+Shopify Plus adds checkout control, B2B, automation and expansion stores. Here is how to know when upgrading is worth it.
+
+Shopify’s standard plans can take a brand a very long way. **Shopify Plus** is built for high-volume and more complex businesses. The question isn’t which is better, but when the extra capabilities pay for themselves.
+
+### What Shopify Plus adds
+
+- **Deeper checkout customisation** with checkout extensibility and Shopify Functions.
+- **B2B on Shopify**: company accounts, price lists, payment terms and wholesale in the same store.
+- **Expansion stores** for new brands, regions or wholesale.
+- **Automation** with Shopify Flow and Launchpad-style scheduling for sales and launches.
+- **Higher API limits** and access to advanced features for integrations.
+- **Priority support** and access to Plus-specific programmes.
+
+### Signs it is time to upgrade
+
+1. Your monthly sales are high enough that transaction and payment savings start to matter.
+2. You need checkout customisation that standard plans can’t provide.
+3. You sell wholesale or B2B and manage it in spreadsheets or a second platform.
+4. You run multiple stores for different regions or brands.
+5. Your team spends hours on repetitive tasks that Flow could automate.
+
+### When to stay on a standard plan
+
+If you are still finding product-market fit, or your needs are covered by apps on the Advanced plan, stay put and invest in marketing, content and conversion instead. Many brands grow to substantial revenue before Plus makes sense.
+
+> Tip: Shopify Plus pricing changes over time and depends on your contract and sales volume. Always check the current pricing with Shopify before deciding.
+
+### Making the move
+
+### Shopify vs Shopify Plus at a glance
+
+- **Best for:** standard plans suit growing brands; Plus suits high-volume, complex or multi-store businesses.
+- **Checkout:** standard plans offer branding and app blocks; Plus adds deeper customisation and custom Functions.
+- **B2B:** advanced wholesale and B2B features are built into Plus.
+- **Stores:** Plus includes expansion stores for new regions or brands.
+- **Automation:** Shopify Flow is available on many plans, with more advanced use on Plus.
+- **Support:** Plus merchants get priority support.
+
+### Frequently asked questions
+
+#### Do I need to rebuild my store to move to Shopify Plus?
+
+No. Your products, customers, orders and theme stay the same. You simply gain access to the extra Plus features.
+
+#### Is Shopify Plus worth it for a GCC or Indian brand?
+
+It depends on volume and complexity, not location. Brands with high sales, multiple markets or B2B needs often benefit; smaller brands usually get more value from investing in marketing first.
+
+#### Can Perfictus help me decide?
+
+Yes. We review your sales, operations and growth plans and give you an honest recommendation, even if that means staying on your current plan.
+
+Upgrading to Plus doesn’t require rebuilding your store. The real value comes from using the new features well: B2B, checkout, automation and expansion. Perfictus helps brands plan and build on Shopify Plus, and gives honest advice when staying on a standard plan is the smarter choice.
+
