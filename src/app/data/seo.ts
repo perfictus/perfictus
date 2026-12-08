@@ -110,6 +110,18 @@ export const SEO = {
       'Turn more visitors into customers: product pages, mobile UX, cart, upsells and checkout improved step by step and measured. Free conversion audit.',
     path: '/shopify-conversion-optimization',
   },
+  shopifyUk: {
+    title: 'Shopify Development Agency UK – Shopify Partner | Perfictus',
+    description:
+      'Shopify and Shopify Plus stores for UK brands: GBP and VAT, Shopify Payments, Klarna and Clearpay, UK delivery and Shopify SEO. Fixed quote in 24 hours.',
+    path: '/shopify-development-uk',
+  },
+  shopifyUsa: {
+    title: 'Shopify Development Agency USA – Shopify Partner | Perfictus',
+    description:
+      'Shopify and Shopify Plus stores for US brands: Shop Pay, sales tax, USPS/UPS/FedEx shipping, B2B and Shopify SEO. Fixed written quote within 24 hours.',
+    path: '/shopify-development-usa',
+  },
   shopifyKuwait: {
     title: 'Shopify Development in Kuwait & GCC | Perfictus',
     description:
@@ -227,7 +239,7 @@ export function servicePageSeo(page: ServicePage, seo: PageSeo): PageSeo {
         description: seo.description,
         url,
         provider: { '@id': SITE.url + '/#organization' },
-        areaServed: ['Kuwait', 'Saudi Arabia', 'United Arab Emirates', 'Qatar', 'Bahrain', 'Oman', 'India', 'United Kingdom', 'United States'],
+        areaServed: page.areaServed ?? ['Kuwait', 'Saudi Arabia', 'United Arab Emirates', 'Qatar', 'Bahrain', 'Oman', 'India', 'United Kingdom', 'United States'],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: page.name,

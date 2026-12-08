@@ -20,7 +20,17 @@ export interface ServicePage {
   audit?: { title: string; highlight: string; text: string; points: string[]; button: string };
   // optional links to guides on the blog
   guides?: { title: string; link: string }[];
+  // countries for the Service schema (defaults to every market we serve)
+  areaServed?: string[];
 }
+
+// Regional Shopify pages, linked as a small row on /shopify-development and on each other
+// (they are not in the menus).
+export const SHOPIFY_REGIONS: { label: string; flag: string; link: string }[] = [
+  { label: 'United Kingdom', flag: 'assets/img/flags/uk.svg', link: '/shopify-development-uk' },
+  { label: 'United States', flag: 'assets/img/flags/usa.svg', link: '/shopify-development-usa' },
+  { label: 'Kuwait & GCC', flag: 'assets/img/flags/kuwait.svg', link: '/shopify-development-kuwait' },
+];
 
 export const SERVICE_PAGES: ServicePage[] = [
   {
@@ -378,6 +388,120 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
+    slug: 'shopify-development-uk',
+    name: 'Shopify Development in the UK',
+    eyebrow: 'United Kingdom',
+    title: 'Shopify Development',
+    highlight: 'for UK Brands',
+    lead: 'Shopify and Shopify Plus stores for UK brands: GBP pricing, VAT, UK payment and delivery options, and a team that replies during UK working hours.',
+    intro: {
+      title: 'A Shopify Partner for',
+      highlight: 'UK Retailers',
+      paragraphs: [
+        'UK shoppers expect fast, mobile-friendly stores, clear delivery prices, familiar ways to pay and prices that include VAT. We build Shopify stores that get those details right from day one.',
+        'Perfictus has built Shopify stores for UK brands such as the Boba Tea Company. You work directly with the developers doing the work, receive a fixed written quote, and get replies during UK business hours.',
+      ],
+      points: [
+        'GBP pricing with VAT set up correctly',
+        'Shopify Payments, PayPal, Apple Pay, Klarna and Clearpay',
+        'Royal Mail, DPD, Evri and click & collect',
+        'Selling to the EU and worldwide with Shopify Markets',
+      ],
+    },
+    offers: [
+      { icon: 'fa-brands fa-shopify', title: 'New Store Setup', desc: 'A complete Shopify store for the UK market: theme, products, payments, VAT, delivery rates and legal pages, ready to sell.' },
+      { icon: 'fa-solid fa-palette', title: 'Custom Theme Design', desc: 'A custom Online Store 2.0 theme built around your brand, fast on mobile and easy for your team to edit.' },
+      { icon: 'fa-solid fa-right-left', title: 'Migration to Shopify', desc: 'Move from WooCommerce, Magento, BigCommerce, Wix or Squarespace with products, customers, orders and 301 redirects intact.', link: '/shopify-migration' },
+      { icon: 'fa-solid fa-earth-europe', title: 'Selling to the EU & Worldwide', desc: 'Shopify Markets for the EU and other countries with local currencies, duties and shipping rates.' },
+      { icon: 'fa-solid fa-magnifying-glass-chart', title: 'Shopify SEO', desc: 'Technical SEO, structured data and content so your store ranks on Google.co.uk.', link: '/shopify-seo-services' },
+      { icon: 'fa-solid fa-gauge-high', title: 'Speed & Conversion', desc: 'Core Web Vitals fixes and conversion improvements to turn more UK visitors into customers.', link: '/shopify-conversion-optimization' },
+    ],
+    process: [
+      { title: 'Discover', desc: 'A free 30-minute call at a time that suits you in the UK to understand your products, customers and goals.' },
+      { title: 'Design', desc: 'Mobile-first designs focused on trust, clear delivery information and a smooth path to checkout.' },
+      { title: 'Build', desc: 'Store setup, payments, VAT, delivery and apps configured and tested end to end.' },
+      { title: 'Launch & Grow', desc: 'Go live with SEO and analytics in place, then keep improving with monthly support.' },
+    ],
+    work: 'projects',
+    faqs: [
+      { q: 'Do you work with UK businesses?', a: 'Yes. We build and support Shopify stores for UK brands, including the Boba Tea Company. Calls are scheduled during UK working hours and we reply on email and WhatsApp.' },
+      { q: 'Can you set up VAT and GBP pricing on Shopify?', a: 'Yes. We set prices in GBP with VAT included, configure Shopify Tax and invoices, and set up other currencies if you sell abroad. Your accountant should confirm your VAT registration and rates.' },
+      { q: 'Which payment methods can my UK Shopify store accept?', a: 'Shopify Payments covers cards, Apple Pay, Google Pay and Shop Pay. We can also add PayPal and buy-now-pay-later options such as Klarna and Clearpay.' },
+      { q: 'Can I sell to the EU from my UK Shopify store?', a: 'Yes. Shopify Markets lets one store show local currencies, prices and shipping for EU countries. We set up duties and delivery for each market.' },
+      { q: 'How much does a Shopify store cost for a UK business?', a: 'It depends on the design, products, apps and integrations. After a free 30-minute call we send a fixed written quote in GBP within 24 hours, with no hourly billing surprises.' },
+    ],
+    audit: {
+      title: 'Get a Free',
+      highlight: 'Shopify Store Audit',
+      text: 'Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.',
+      points: ['Speed and Core Web Vitals', 'SEO and indexing issues', 'Checkout, payments and delivery', 'Mobile shopping experience'],
+      button: 'Request My Free Audit',
+    },
+    guides: [
+      { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
+      { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
+      { title: 'Selling internationally with Shopify Markets', link: '/blog/shopify-markets-international-selling' },
+    ],
+    areaServed: ['United Kingdom', 'Ireland'],
+  },
+  {
+    slug: 'shopify-development-usa',
+    name: 'Shopify Development in the USA',
+    eyebrow: 'United States',
+    title: 'Shopify Development',
+    highlight: 'for US Brands',
+    lead: 'Shopify and Shopify Plus stores for US brands: Shop Pay, sales tax, US shipping, fast mobile pages and a fixed written quote within 24 hours.',
+    intro: {
+      title: 'A Shopify Partner for',
+      highlight: 'US Brands',
+      paragraphs: [
+        'US shoppers buy mostly on mobile and expect one-tap checkout, clear shipping times and easy returns. We build Shopify stores that load fast, rank on Google and make buying simple.',
+        'Perfictus has built Shopify stores for US brands such as The Mom Chic, a fashion store. You work directly with the developers doing the work, get a fixed written quote, and we schedule calls to fit US time zones.',
+      ],
+      points: [
+        'Shop Pay, Apple Pay, PayPal, Afterpay and Klarna',
+        'Sales tax set up with Shopify Tax',
+        'USPS, UPS and FedEx shipping rates',
+        'Shopify Plus, B2B and wholesale',
+      ],
+    },
+    offers: [
+      { icon: 'fa-brands fa-shopify', title: 'New Store Setup', desc: 'A complete Shopify store for the US market: theme, products, payments, sales tax, shipping and apps, ready to sell.' },
+      { icon: 'fa-solid fa-palette', title: 'Custom Theme Design', desc: 'A custom Online Store 2.0 theme built around your brand, fast on mobile and easy for your team to edit.' },
+      { icon: 'fa-solid fa-crown', title: 'Shopify Plus & Functions', desc: 'Checkout extensibility, Shopify Functions, B2B and wholesale for growing brands.', link: '/shopify-scripts-to-functions-migration' },
+      { icon: 'fa-solid fa-right-left', title: 'Migration to Shopify', desc: 'Move from WooCommerce, Magento, BigCommerce, Wix or Squarespace with products, customers, orders and 301 redirects intact.', link: '/shopify-migration' },
+      { icon: 'fa-solid fa-magnifying-glass-chart', title: 'Shopify SEO', desc: 'Technical SEO, structured data and content so your products and collections rank on Google.', link: '/shopify-seo-services' },
+      { icon: 'fa-solid fa-gauge-high', title: 'Speed & Conversion', desc: 'Core Web Vitals fixes and conversion improvements to turn more visitors into customers.', link: '/shopify-conversion-optimization' },
+    ],
+    process: [
+      { title: 'Discover', desc: 'A free 30-minute call scheduled for your US time zone to understand your products, customers and goals.' },
+      { title: 'Design', desc: 'Mobile-first designs focused on trust, product discovery and fast checkout.' },
+      { title: 'Build', desc: 'Store setup, payments, sales tax, shipping and apps configured and tested end to end.' },
+      { title: 'Launch & Grow', desc: 'Go live with SEO and analytics in place, then keep improving with monthly support.' },
+    ],
+    work: 'projects',
+    faqs: [
+      { q: 'Do you work with US businesses?', a: 'Yes. We build Shopify stores for US brands, including The Mom Chic. We schedule calls to fit your time zone and reply on email and WhatsApp.' },
+      { q: 'Can you set up sales tax on my Shopify store?', a: 'Yes. We configure Shopify Tax for the states where you collect tax and set up tax-inclusive or tax-exclusive pricing. Your accountant should confirm where you need to register.' },
+      { q: 'Which payment methods can my US Shopify store accept?', a: 'Shopify Payments covers cards, Shop Pay, Apple Pay and Google Pay. We can also add PayPal and buy-now-pay-later options such as Afterpay and Klarna.' },
+      { q: 'Do you build Shopify Plus and B2B stores?', a: 'Yes. We build and support Shopify Plus stores, including checkout extensibility, Shopify Functions, B2B price lists and wholesale ordering.' },
+      { q: 'How much does a Shopify store cost for a US business?', a: 'It depends on the design, products, apps and integrations. After a free 30-minute call we send a fixed written quote in USD within 24 hours, with no hourly billing surprises.' },
+    ],
+    audit: {
+      title: 'Get a Free',
+      highlight: 'Shopify Store Audit',
+      text: 'Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.',
+      points: ['Speed and Core Web Vitals', 'SEO and indexing issues', 'Checkout, discounts and apps', 'Mobile shopping experience'],
+      button: 'Request My Free Audit',
+    },
+    guides: [
+      { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
+      { title: 'Shopify vs Shopify Plus', link: '/blog/shopify-vs-shopify-plus-2026' },
+      { title: 'Shopify B2B and wholesale guide', link: '/blog/shopify-b2b-wholesale-guide' },
+    ],
+    areaServed: ['United States', 'Canada'],
+  },
+  {
     slug: 'shopify-development-kuwait',
     name: 'Shopify Development in Kuwait & GCC',
     eyebrow: 'Kuwait & GCC',
@@ -431,6 +555,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'Selling internationally with Shopify Markets', link: '/blog/shopify-markets-international-selling' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
     ],
+    areaServed: ['Kuwait', 'Saudi Arabia', 'United Arab Emirates', 'Qatar', 'Bahrain', 'Oman'],
   },
   {
     slug: 'mobile-app-development',

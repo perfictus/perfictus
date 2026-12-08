@@ -21,6 +21,14 @@
                 @for (text of page.intro.paragraphs; track $index) {
                 <p class="pf-lead pf-sp-para" data-aos="fade-up" data-aos-delay="200">{{ text }}</p>
                 }
+                @if (regions.length) {
+                <nav class="pf-sp-regions" data-aos="fade-up" data-aos-delay="250" aria-label="Shopify development by region">
+                    <span>{{ page.slug === 'shopify-development' ? 'Shopify development for brands in' : 'We also build Shopify stores for' }}</span>
+                    @for (region of regions; track region.link) {
+                    <a [routerLink]="region.link"><img [src]="region.flag" alt="" class="pf-flag"> {{ region.label }}</a>
+                    }
+                </nav>
+                }
             </div>
             <div class="col-lg-5">
                 <div class="pf-card pf-sp-points" data-aos="fade-left">

@@ -37,6 +37,8 @@ export const VIEWS_ROUTE: Route[] = [
     servicePageRoute('shopify-seo-services', SEO.shopifySeo),
     servicePageRoute('shopify-speed-optimization', SEO.shopifySpeed),
     servicePageRoute('shopify-conversion-optimization', SEO.shopifyCro),
+    servicePageRoute('shopify-development-uk', SEO.shopifyUk),
+    servicePageRoute('shopify-development-usa', SEO.shopifyUsa),
     servicePageRoute('shopify-development-kuwait', SEO.shopifyKuwait),
     servicePageRoute('mobile-app-development', SEO.mobileApp),
     { path: 'blog', component: BlogComponent, data: SEO.blog },

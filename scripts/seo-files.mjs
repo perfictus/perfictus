@@ -53,14 +53,14 @@ try { siteUpdated = execSync('git log -1 --format=%cs', { encoding: 'utf8' }).tr
 const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.date]));
 const rules = [
   [/^\/$/, '1.0', 'weekly'],
-  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-kuwait|mobile-app-development|service|portfolio)$/, '0.9', 'monthly'],
+  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|service|portfolio)$/, '0.9', 'monthly'],
   [/^\/(contact|blog\/)$/, '0.8', 'weekly'],
   [/^\/blog\//, '0.7', 'monthly'],
   [/^\/(about|client-reviews|careers)$/, '0.6', 'monthly'],
   [/./, '0.3', 'yearly'],
 ];
 const order = (p) => rules.findIndex(([re]) => re.test(p));
-const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-kuwait', '/mobile-app-development', '/service', '/portfolio'];
+const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-uk', '/shopify-development-usa', '/shopify-development-kuwait', '/mobile-app-development', '/service', '/portfolio'];
 const rank = (p) => (first.includes(p) ? first.indexOf(p) : first.length + order(p));
 pages.sort((a, b) => rank(a) - rank(b) || (postDate[b] || '').localeCompare(postDate[a] || '') || a.localeCompare(b));
 
@@ -119,6 +119,8 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 - [Shopify SEO Services](${SITE}/shopify-seo-services): technical Shopify SEO audits, collection and product page optimisation, structured data, content and Search Console reporting.
 - [Shopify Speed Optimization](${SITE}/shopify-speed-optimization): Core Web Vitals (LCP, INP, CLS), app and script clean-up, image and theme code optimisation.
 - [Shopify Conversion Rate Optimization](${SITE}/shopify-conversion-optimization): funnel analysis, product page and mobile UX improvements, cart, upsells, checkout and retention emails.
+- [Shopify Development in the UK](${SITE}/shopify-development-uk): Shopify and Shopify Plus stores for UK brands with GBP and VAT, Shopify Payments, Klarna and Clearpay, UK delivery and selling to the EU.
+- [Shopify Development in the USA](${SITE}/shopify-development-usa): Shopify and Shopify Plus stores for US brands with Shop Pay, sales tax, US shipping, B2B and wholesale.
 - [Shopify Development in Kuwait & GCC](${SITE}/shopify-development-kuwait): Arabic and English Shopify stores with KNET, MyFatoorah and Tap payments, local delivery and Shopify Markets for the GCC.
 - [Mobile App Development](${SITE}/mobile-app-development): cross-platform iOS and Android apps, Shopify-connected shopping apps, grocery and delivery apps, payment gateways (MyFatoorah, KNET, Apple Pay, Google Pay), App Store and Google Play publishing.
 - [All services](${SITE}/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
