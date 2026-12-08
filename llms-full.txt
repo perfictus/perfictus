@@ -290,6 +290,100 @@ Usually not. Targeted changes to key pages often bring results faster and with l
 We track conversion rate, average order value, add-to-cart rate and revenue per visitor in GA4 and Shopify analytics, before and after each change.
 
 
+## Shopify Development in the UK
+URL: https://perfictus.com/shopify-development-uk
+
+Shopify and Shopify Plus stores for UK brands: GBP pricing, VAT, UK payment and delivery options, and a team that replies during UK working hours.
+
+UK shoppers expect fast, mobile-friendly stores, clear delivery prices, familiar ways to pay and prices that include VAT. We build Shopify stores that get those details right from day one.
+Perfictus has built Shopify stores for UK brands such as the Boba Tea Company. You work directly with the developers doing the work, receive a fixed written quote, and get replies during UK business hours.
+
+- GBP pricing with VAT set up correctly
+- Shopify Payments, PayPal, Apple Pay, Klarna and Clearpay
+- Royal Mail, DPD, Evri and click & collect
+- Selling to the EU and worldwide with Shopify Markets
+
+### Services
+- **New Store Setup:** A complete Shopify store for the UK market: theme, products, payments, VAT, delivery rates and legal pages, ready to sell.
+- **Custom Theme Design:** A custom Online Store 2.0 theme built around your brand, fast on mobile and easy for your team to edit.
+- **Migration to Shopify:** Move from WooCommerce, Magento, BigCommerce, Wix or Squarespace with products, customers, orders and 301 redirects intact.
+- **Selling to the EU & Worldwide:** Shopify Markets for the EU and other countries with local currencies, duties and shipping rates.
+- **Shopify SEO:** Technical SEO, structured data and content so your store ranks on Google.co.uk.
+- **Speed & Conversion:** Core Web Vitals fixes and conversion improvements to turn more UK visitors into customers.
+
+### How we work
+1. **Discover:** A free 30-minute call at a time that suits you in the UK to understand your products, customers and goals.
+2. **Design:** Mobile-first designs focused on trust, clear delivery information and a smooth path to checkout.
+3. **Build:** Store setup, payments, VAT, delivery and apps configured and tested end to end.
+4. **Launch & Grow:** Go live with SEO and analytics in place, then keep improving with monthly support.
+
+### Free Shopify Store Audit
+Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.
+
+### Frequently asked questions
+**Do you work with UK businesses?**
+Yes. We build and support Shopify stores for UK brands, including the Boba Tea Company. Calls are scheduled during UK working hours and we reply on email and WhatsApp.
+
+**Can you set up VAT and GBP pricing on Shopify?**
+Yes. We set prices in GBP with VAT included, configure Shopify Tax and invoices, and set up other currencies if you sell abroad. Your accountant should confirm your VAT registration and rates.
+
+**Which payment methods can my UK Shopify store accept?**
+Shopify Payments covers cards, Apple Pay, Google Pay and Shop Pay. We can also add PayPal and buy-now-pay-later options such as Klarna and Clearpay.
+
+**Can I sell to the EU from my UK Shopify store?**
+Yes. Shopify Markets lets one store show local currencies, prices and shipping for EU countries. We set up duties and delivery for each market.
+
+**How much does a Shopify store cost for a UK business?**
+It depends on the design, products, apps and integrations. After a free 30-minute call we send a fixed written quote in GBP within 24 hours, with no hourly billing surprises.
+
+
+## Shopify Development in the USA
+URL: https://perfictus.com/shopify-development-usa
+
+Shopify and Shopify Plus stores for US brands: Shop Pay, sales tax, US shipping, fast mobile pages and a fixed written quote within 24 hours.
+
+US shoppers buy mostly on mobile and expect one-tap checkout, clear shipping times and easy returns. We build Shopify stores that load fast, rank on Google and make buying simple.
+Perfictus has built Shopify stores for US brands such as The Mom Chic, a fashion store. You work directly with the developers doing the work, get a fixed written quote, and we schedule calls to fit US time zones.
+
+- Shop Pay, Apple Pay, PayPal, Afterpay and Klarna
+- Sales tax set up with Shopify Tax
+- USPS, UPS and FedEx shipping rates
+- Shopify Plus, B2B and wholesale
+
+### Services
+- **New Store Setup:** A complete Shopify store for the US market: theme, products, payments, sales tax, shipping and apps, ready to sell.
+- **Custom Theme Design:** A custom Online Store 2.0 theme built around your brand, fast on mobile and easy for your team to edit.
+- **Shopify Plus & Functions:** Checkout extensibility, Shopify Functions, B2B and wholesale for growing brands.
+- **Migration to Shopify:** Move from WooCommerce, Magento, BigCommerce, Wix or Squarespace with products, customers, orders and 301 redirects intact.
+- **Shopify SEO:** Technical SEO, structured data and content so your products and collections rank on Google.
+- **Speed & Conversion:** Core Web Vitals fixes and conversion improvements to turn more visitors into customers.
+
+### How we work
+1. **Discover:** A free 30-minute call scheduled for your US time zone to understand your products, customers and goals.
+2. **Design:** Mobile-first designs focused on trust, product discovery and fast checkout.
+3. **Build:** Store setup, payments, sales tax, shipping and apps configured and tested end to end.
+4. **Launch & Grow:** Go live with SEO and analytics in place, then keep improving with monthly support.
+
+### Free Shopify Store Audit
+Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.
+
+### Frequently asked questions
+**Do you work with US businesses?**
+Yes. We build Shopify stores for US brands, including The Mom Chic. We schedule calls to fit your time zone and reply on email and WhatsApp.
+
+**Can you set up sales tax on my Shopify store?**
+Yes. We configure Shopify Tax for the states where you collect tax and set up tax-inclusive or tax-exclusive pricing. Your accountant should confirm where you need to register.
+
+**Which payment methods can my US Shopify store accept?**
+Shopify Payments covers cards, Shop Pay, Apple Pay and Google Pay. We can also add PayPal and buy-now-pay-later options such as Afterpay and Klarna.
+
+**Do you build Shopify Plus and B2B stores?**
+Yes. We build and support Shopify Plus stores, including checkout extensibility, Shopify Functions, B2B price lists and wholesale ordering.
+
+**How much does a Shopify store cost for a US business?**
+It depends on the design, products, apps and integrations. After a free 30-minute call we send a fixed written quote in USD within 24 hours, with no hourly billing surprises.
+
+
 ## Shopify Development in Kuwait & GCC
 URL: https://perfictus.com/shopify-development-kuwait
 
