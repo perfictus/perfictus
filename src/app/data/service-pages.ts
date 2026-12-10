@@ -228,7 +228,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     eyebrow: 'Shopify SEO',
     title: 'Shopify SEO',
     highlight: 'Services',
-    lead: 'Technical Shopify SEO, content and structured data that help your products and collections rank in Google and turn searches into sales.',
+    lead: 'Technical Shopify SEO, content, structured data and AI search optimisation that help your products rank in Google and get recommended by ChatGPT, Gemini and Perplexity.',
     intro: {
       title: 'Get Found by Customers',
       highlight: 'Ready to Buy',
@@ -240,6 +240,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         'Technical Shopify SEO audit and fixes',
         'Collection and product page optimisation',
         'Structured data for rich results',
+        'AI search optimisation (GEO & AEO)',
         'Monthly Search Console reporting',
       ],
     },
@@ -250,6 +251,9 @@ export const SERVICE_PAGES: ServicePage[] = [
       { icon: 'fa-solid fa-code', title: 'Structured Data', desc: 'Product, review, breadcrumb, FAQ and organisation schema so your listings can show prices, ratings and more in Google.' },
       { icon: 'fa-solid fa-pen-nib', title: 'Content & Blog', desc: 'Buying guides and articles that answer customer questions and link to the products that solve them.' },
       { icon: 'fa-solid fa-earth-asia', title: 'International & Local SEO', desc: 'Shopify Markets, hreflang, Arabic and English content and Google Business Profile for local visibility.' },
+      { icon: 'fa-solid fa-robot', title: 'AI Search Optimisation (GEO)', desc: 'Help ChatGPT, Gemini, Perplexity and Google AI Overviews understand and recommend your store: AI crawler access, llms.txt, clear product facts and brand mentions.' },
+      { icon: 'fa-solid fa-comment-dots', title: 'Answer Engine Optimisation (AEO)', desc: 'Question-and-answer content and FAQ schema written so your store is the answer in featured snippets, voice search and AI answers.' },
+      { icon: 'fa-solid fa-photo-film', title: 'Image & Video SEO', desc: 'Image alt text, file names, image sitemaps and video schema so your products appear in Google Images, Shopping and video results.' },
     ],
     process: [
       { title: 'Audit', desc: 'We review your store in Search Console and with a full crawl, and list the issues holding rankings back.' },
@@ -259,6 +263,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     work: 'projects',
     faqs: [
+      { q: 'Can you help my Shopify store appear in ChatGPT and Google AI answers?', a: 'Yes. Alongside classic SEO we make sure AI crawlers can read your store, add structured data and an llms.txt file, write clear question-and-answer content and build mentions on trusted sites, which is what AI assistants use when they recommend stores.' },
       { q: 'How long does Shopify SEO take to show results?', a: 'Technical fixes can show results within weeks, once Google recrawls your pages. Content and ranking growth usually builds over 3–6 months. We report progress every month so you can see what is moving.' },
       { q: 'Is Shopify good for SEO?', a: 'Yes. Shopify handles hosting, HTTPS, sitemaps and mobile pages well. Most problems come from theme code, apps, duplicate URLs and thin collection pages, and those can be fixed.' },
       { q: 'Do you guarantee first-page rankings?', a: 'No honest agency can guarantee rankings, because Google decides them. We guarantee clear work, monthly reporting from Search Console, and fixes based on what the data shows.' },

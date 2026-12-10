@@ -5,7 +5,7 @@
 //
 // Runs after prepare-gh-pages.mjs (see "build:pages" in package.json).
 import { execSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const SITE = 'https://perfictus.com';
@@ -66,12 +66,39 @@ pages.sort((a, b) => rank(a) - rank(b) || (postDate[b] || '').localeCompare(post
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// Images on each page (for Google Images): real content images only, not icons, flags or logos.
+const pageFile = (path) => {
+  const base = path === '/' ? 'index.html' : path.endsWith('/') ? path.slice(1) + 'index.html' : path.slice(1) + '.html';
+  const alt = path.endsWith('/') ? null : path.slice(1) + '/index.html';
+  for (const f of [base, alt]) if (f && existsSync(join(out, f))) return join(out, f);
+  return null;
+};
+const SKIP_IMG = /\/(logo|flags|social|icon|icons|shape|shapes|bg)\/|icon\.|\.svg$/i;
+const pageImages = (path) => {
+  const file = pageFile(path);
+  if (!file) return [];
+  const html = readFileSync(file, 'utf8');
+  const found = new Map();
+  for (const m of html.matchAll(/<img\b[^>]*>/gi)) {
+    const src = m[0].match(/\ssrc="([^"]+)"/)?.[1];
+    if (!src || src.startsWith('data:') || /^https?:/.test(src) || SKIP_IMG.test(src)) continue;
+    const url = SITE + '/' + src.replace(/^\.?\//, '');
+    const alt = m[0].match(/\salt="([^"]*)"/)?.[1] || '';
+    if (!found.has(url)) found.set(url, alt);
+  }
+  return [...found].slice(0, 20);
+};
+
+let imageCount = 0;
 const urls = pages.map((path) => {
   const [, priority, freq] = rules.find(([re]) => re.test(path));
   const lastmod = postDate[path] || (path === '/blog/' && posts[0]?.date) || siteUpdated;
-  return `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+  const imgs = pageImages(path);
+  imageCount += imgs.length;
+  const imageXml = imgs.map(([loc]) => `\n    <image:image><image:loc>${esc(loc)}</image:loc></image:image>`).join('');
+  return `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${priority}</priority>${imageXml}\n  </url>`;
 });
-writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
+writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>\n`);
 
 // ---------- RSS feed ----------
 const rfc822 = (d) => new Date(d + 'T06:00:00+05:30').toUTCString();
@@ -116,7 +143,7 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 - [Shopify Development](${SITE}/shopify-development): store setup, custom Shopify themes (Liquid, Online Store 2.0), Shopify Plus, checkout extensibility, Shopify Functions, migrations from WooCommerce/Magento/BigCommerce without losing SEO, custom Shopify apps, Shopify SEO and speed optimisation.
 - [Shopify Scripts to Functions Migration](${SITE}/shopify-scripts-to-functions-migration): audit of old Shopify Scripts and rebuilds of discount, delivery and payment customisations, cart validation and bundles as Shopify Functions, tested in a development store.
 - [Shopify Migration](${SITE}/shopify-migration): SEO-safe migrations to Shopify from WooCommerce, Magento, BigCommerce, Wix and custom platforms, with URL mapping, 301 redirects and post-launch monitoring.
-- [Shopify SEO Services](${SITE}/shopify-seo-services): technical Shopify SEO audits, collection and product page optimisation, structured data, content and Search Console reporting.
+- [Shopify SEO Services](${SITE}/shopify-seo-services): technical Shopify SEO audits, collection and product page optimisation, structured data, content, AI search optimisation (GEO & AEO for ChatGPT, Gemini, Perplexity and Google AI Overviews), image and video SEO, and Search Console reporting.
 - [Shopify Speed Optimization](${SITE}/shopify-speed-optimization): Core Web Vitals (LCP, INP, CLS), app and script clean-up, image and theme code optimisation.
 - [Shopify Conversion Rate Optimization](${SITE}/shopify-conversion-optimization): funnel analysis, product page and mobile UX improvements, cart, upsells, checkout and retention emails.
 - [Shopify Development in the UK](${SITE}/shopify-development-uk): Shopify and Shopify Plus stores for UK brands with GBP and VAT, Shopify Payments, Klarna and Clearpay, UK delivery and selling to the EU.
@@ -134,4 +161,4 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).join('\n')}
 `);
 
-console.log(`SEO files: sitemap.xml (${pages.length} URLs), feed.xml (${posts.length} posts), llms.txt`);
+console.log(`SEO files: sitemap.xml (${pages.length} URLs, ${imageCount} images), feed.xml (${posts.length} posts), llms.txt`);

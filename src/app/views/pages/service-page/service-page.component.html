@@ -25,7 +25,7 @@
                 <nav class="pf-sp-regions" data-aos="fade-up" data-aos-delay="250" aria-label="Shopify development by region">
                     <span>{{ page.slug === 'shopify-development' ? 'Shopify development for brands in' : 'We also build Shopify stores for' }}</span>
                     @for (region of regions; track region.link) {
-                    <a [routerLink]="region.link"><img [src]="region.flag" alt="" class="pf-flag"> {{ region.label }}</a>
+                    <a [routerLink]="region.link"><img loading="lazy" decoding="async" [src]="region.flag" alt="" class="pf-flag"> {{ region.label }}</a>
                     }
                 </nav>
                 }
@@ -49,7 +49,7 @@
     <div class="container">
         <div class="pf-section-head is-center">
             <span class="pf-eyebrow" data-aos="fade-up">What We Offer</span>
-            <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">{{ page.name }} <span class="pf-gradient-text">Services</span></h2>
+            <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">{{ page.name }}: <span class="pf-gradient-text">What We Offer</span></h2>
         </div>
         <div class="row g-4">
             @for (offer of page.offers; track offer.title) {
@@ -137,7 +137,7 @@
             @for (item of projects; track item.name) {
             <div class="col-lg-4 col-md-6" data-aos="fade-up" [attr.data-aos-delay]="$index * 120">
                 <a class="pf-card pf-sp-work" [href]="item.url" target="_blank" rel="noopener noreferrer" pfSpotlight>
-                    <span class="pf-project-region"><img [src]="item.icon" alt=""> <span>{{ item.region }} &middot; <span class="pf-project-type">{{ item.type }}</span></span></span>
+                    <span class="pf-project-region"><img loading="lazy" decoding="async" [src]="item.icon" alt=""> <span>{{ item.region }} &middot; <span class="pf-project-type">{{ item.type }}</span></span></span>
                     <h3>{{ item.name }}</h3>
                     <p>{{ item.desc }}</p>
                     <span class="pf-link-arrow">Visit store <i class="fa-solid fa-arrow-right"></i></span>
@@ -149,9 +149,9 @@
             <div class="col-lg-6" data-aos="fade-up">
                 <div class="pf-card pf-sp-work pf-sp-app">
                     <div class="pf-sp-app-head">
-                        <img [src]="app.icon" [alt]="app.name + ' app icon'" class="pf-sp-app-icon">
+                        <img loading="lazy" decoding="async" [src]="app.icon" [alt]="app.name + ' app icon'" class="pf-sp-app-icon">
                         <div>
-                            <span class="pf-project-region"><img [src]="app.flag" alt=""> {{ app.region }} · {{ app.category }}</span>
+                            <span class="pf-project-region"><img loading="lazy" decoding="async" [src]="app.flag" alt=""> {{ app.region }} · {{ app.category }}</span>
                             <h3>{{ app.name }}</h3>
                         </div>
                     </div>

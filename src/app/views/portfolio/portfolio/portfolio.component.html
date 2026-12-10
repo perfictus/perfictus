@@ -11,14 +11,14 @@
                 @for (item of projects; track item.name) {
                 <button type="button" role="tab" [class.is-active]="activeApp === null && active === $index"
                     [attr.aria-selected]="activeApp === null && active === $index" (click)="select($index)">
-                    <img [src]="item.icon" alt=""> {{ item.region }}
+                    <img loading="lazy" decoding="async" [src]="item.icon" alt=""> {{ item.region }}
                 </button>
                 }
                 <!-- Mobile apps (e.g. Kuwait): jump down to the app instead of switching the project -->
                 @for (app of apps; track app.name) {
                 <button type="button" role="tab" [class.is-active]="activeApp === $index"
                     [attr.aria-selected]="activeApp === $index" (click)="scrollToApp($index)" [attr.aria-label]="app.region + ': ' + app.name + ' app'">
-                    <img [src]="app.flag" alt=""> {{ app.region }}
+                    <img loading="lazy" decoding="async" [src]="app.flag" alt=""> {{ app.region }}
                 </button>
                 }
             </div>
@@ -28,7 +28,7 @@
         <div class="pf-project">
             <div class="row align-items-center g-5">
                 <div class="col-lg-5">
-                    <span class="pf-project-region"><img [src]="item.icon" alt=""> <span>{{ item.region }} &middot; <span class="pf-project-type">{{ item.type }}</span></span></span>
+                    <span class="pf-project-region"><img loading="lazy" decoding="async" [src]="item.icon" alt=""> <span>{{ item.region }} &middot; <span class="pf-project-type">{{ item.type }}</span></span></span>
                     <h3 class="pf-project-name">{{ item.name }}</h3>
                     <p class="pf-lead">{{ item.desc }}</p>
                     @if (item.url) {
@@ -40,10 +40,10 @@
                 <div class="col-lg-7">
                     <a [href]="item.url" target="_blank" rel="noopener noreferrer" class="pf-project-image" pfTilt [tiltMax]="5">
                         @if (item.image) {
-                        <img [src]="item.image" [alt]="item.name">
+                        <img loading="lazy" decoding="async" [src]="item.image" [alt]="item.name">
                         } @else {
                         <div class="pf-project-soon">
-                            <img [src]="item.icon" alt="" class="pf-project-soon-flag">
+                            <img loading="lazy" decoding="async" [src]="item.icon" alt="" class="pf-project-soon-flag">
                             <strong>{{ item.name }}</strong>
                             <span>Launching soon</span>
                         </div>
@@ -71,9 +71,9 @@
             <div class="row align-items-center g-5">
                 <div class="col-lg-6 order-2 order-lg-1" data-aos="fade-right">
                     <div class="pf-app-head">
-                        <img [src]="app.icon" [alt]="app.name + ' icon'" class="pf-app-icon">
+                        <img loading="lazy" decoding="async" [src]="app.icon" [alt]="app.name + ' icon'" class="pf-app-icon">
                         <div>
-                            <span class="pf-project-region"><img [src]="app.flag" alt=""> {{ app.region }} · {{ app.category }}</span>
+                            <span class="pf-project-region"><img loading="lazy" decoding="async" [src]="app.flag" alt=""> {{ app.region }} · {{ app.category }}</span>
                             <h3 class="pf-app-name">{{ app.name }}</h3>
                         </div>
                     </div>

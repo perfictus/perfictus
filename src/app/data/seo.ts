@@ -93,9 +93,9 @@ export const SEO = {
     path: '/shopify-migration',
   },
   shopifySeo: {
-    title: 'Shopify SEO Services – Rank Higher on Google | Perfictus',
+    title: 'Shopify SEO Services – Google & AI Search | Perfictus',
     description:
-      'Technical Shopify SEO, collection and product page optimisation, structured data and monthly Search Console reporting. Get a free Shopify SEO audit.',
+      'Technical Shopify SEO, product and collection optimisation, structured data and AI search (GEO & AEO) so you rank on Google and in ChatGPT. Free SEO audit.',
     path: '/shopify-seo-services',
   },
   shopifySpeed: {

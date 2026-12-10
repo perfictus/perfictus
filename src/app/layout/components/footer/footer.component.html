@@ -14,7 +14,7 @@
             <div class="pf-hero-actions">
                 <a routerLink="/contact" class="pf-btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
                 <a [href]="contact.whatsapp" target="_blank" rel="noopener" class="pf-btn pf-btn--ghost">
-                    <img [src]="contact.icons.whatsapp" alt="" class="pf-btn-icon"> Chat on WhatsApp
+                    <img loading="lazy" decoding="async" [src]="contact.icons.whatsapp" alt="" class="pf-btn-icon"> Chat on WhatsApp
                 </a>
             </div>
         </div>
@@ -24,11 +24,11 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-5 pf-footer-about">
-                    <a routerLink="/" class="pf-logo"><img src="assets/img/logo/perfictus-white.png" alt="Perfictus"></a>
+                    <a routerLink="/" class="pf-logo"><img loading="lazy" decoding="async" src="assets/img/logo/perfictus-white.png" alt="Perfictus"></a>
                     <p>Perfictus is a Shopify development agency and Shopify Partner building high-converting Shopify stores, custom themes, apps, integrations and Shopify SEO for growing brands.</p>
                     <div class="pf-socials pf-socials--brand">
                         @for (social of contact.socials; track social.href) {
-                        <a [href]="social.href" target="_blank" rel="noopener" [attr.aria-label]="social.name"><img [src]="social.logo" [alt]="social.name"></a>
+                        <a [href]="social.href" target="_blank" rel="noopener" [attr.aria-label]="social.name"><img loading="lazy" decoding="async" [src]="social.logo" [alt]="social.name"></a>
                         }
                     </div>
                 </div>
@@ -45,10 +45,10 @@
                 <div class="col-lg-4 col-md-6">
                     <h4>Contact Information</h4>
                     <ul>
-                        <li><a [href]="'mailto:' + contact.email"><img [src]="contact.icons.email" alt="Email" class="pf-flag pf-flag--icon"> {{ contact.email }}</a></li>
+                        <li><a [href]="'mailto:' + contact.email"><img loading="lazy" decoding="async" [src]="contact.icons.email" alt="Email" class="pf-flag pf-flag--icon"> {{ contact.email }}</a></li>
                         @for (group of contact.phones; track group.country) {
                         <li class="pf-phone-group">
-                            <img [src]="group.flag" [alt]="group.country" class="pf-flag">
+                            <img loading="lazy" decoding="async" [src]="group.flag" [alt]="group.country" class="pf-flag">
                             <span class="pf-phone-nums">
                                 @for (phone of group.numbers; track phone.href) {
                                 <a [href]="phone.href">{{ phone.label }}</a>

@@ -13,7 +13,7 @@
         <div class="pf-mmenu-contact">
             @for (group of contact.phones; track group.country) {
             <div class="pf-phone-group">
-                <img [src]="group.flag" [alt]="group.country" class="pf-flag">
+                <img loading="lazy" decoding="async" [src]="group.flag" [alt]="group.country" class="pf-flag">
                 <span class="pf-phone-nums">
                     @for (phone of group.numbers; track phone.href) {
                     <a [href]="phone.href">{{ phone.label }}</a>
