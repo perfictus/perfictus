@@ -161,7 +161,7 @@ No. We build and test the new Shopify store in the background and switch the dom
 ## Shopify SEO Services
 URL: https://perfictus.com/shopify-seo-services
 
-Technical Shopify SEO, content and structured data that help your products and collections rank in Google and turn searches into sales.
+Technical Shopify SEO, content, structured data and AI search optimisation that help your products rank in Google and get recommended by ChatGPT, Gemini and Perplexity.
 
 Most Shopify stores leave easy wins on the table: duplicate product URLs, thin collection pages, missing structured data and slow templates that Google struggles to crawl.
 Perfictus fixes the technical foundations first, then builds the collection and content pages that match what your customers search for, and reports progress from Google Search Console so you can see what is working.
@@ -169,6 +169,7 @@ Perfictus fixes the technical foundations first, then builds the collection and 
 - Technical Shopify SEO audit and fixes
 - Collection and product page optimisation
 - Structured data for rich results
+- AI search optimisation (GEO & AEO)
 - Monthly Search Console reporting
 
 ### Services
@@ -178,6 +179,9 @@ Perfictus fixes the technical foundations first, then builds the collection and 
 - **Structured Data:** Product, review, breadcrumb, FAQ and organisation schema so your listings can show prices, ratings and more in Google.
 - **Content & Blog:** Buying guides and articles that answer customer questions and link to the products that solve them.
 - **International & Local SEO:** Shopify Markets, hreflang, Arabic and English content and Google Business Profile for local visibility.
+- **AI Search Optimisation (GEO):** Help ChatGPT, Gemini, Perplexity and Google AI Overviews understand and recommend your store: AI crawler access, llms.txt, clear product facts and brand mentions.
+- **Answer Engine Optimisation (AEO):** Question-and-answer content and FAQ schema written so your store is the answer in featured snippets, voice search and AI answers.
+- **Image & Video SEO:** Image alt text, file names, image sitemaps and video schema so your products appear in Google Images, Shopping and video results.
 
 ### How we work
 1. **Audit:** We review your store in Search Console and with a full crawl, and list the issues holding rankings back.
@@ -189,6 +193,9 @@ Perfictus fixes the technical foundations first, then builds the collection and 
 Send us your store link. Within 48 hours we reply with the top SEO issues holding your store back and the quickest fixes. No obligation.
 
 ### Frequently asked questions
+**Can you help my Shopify store appear in ChatGPT and Google AI answers?**
+Yes. Alongside classic SEO we make sure AI crawlers can read your store, add structured data and an llms.txt file, write clear question-and-answer content and build mentions on trusted sites, which is what AI assistants use when they recommend stores.
+
 **How long does Shopify SEO take to show results?**
 Technical fixes can show results within weeks, once Google recrawls your pages. Content and ranking growth usually builds over 3–6 months. We report progress every month so you can see what is moving.
 

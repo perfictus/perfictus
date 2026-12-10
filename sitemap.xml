@@ -1,92 +1,125 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://perfictus.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/hero/perfictus-logo-hd.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about_us.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/Measured Growth.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/Shopify Expertise.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/Fast Execution.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/True Partnership.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/Revenue Optimization.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/apps/Remote Developers.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/others/choose2-image2.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/others/choose2-image1.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/testimonial/tes1-smoll-image1.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/testimonial/tes1-smoll-image2.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/testimonial/tes1-smoll-image3.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/testimonial/tes1-smoll-image4.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/testimonial/tes1-smoll-image5.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-development</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-scripts-to-functions-migration</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-migration</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-seo-services</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-speed-optimization</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-conversion-optimization</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-development-uk</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-development-usa</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/shopify-development-kuwait</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/mobile-app-development</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfictus.com/service</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/service/service1-image.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/portfolio</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/portfolio/tingletots.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/portfolio/yamama/welcome.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/portfolio/yamama/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/portfolio/yamama/products.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/black-friday-cyber-monday-2026-shopify-checklist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-scripts-to-shopify-functions.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-thank-you-order-status-page-upgrade-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-horizon-theme-blocks-guide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-sidekick-ai-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-seo-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-speed-optimization-core-web-vitals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/contact</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -95,124 +128,181 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/black-friday-cyber-monday-2026-shopify-checklist.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-editions-fall-2026</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/black-friday-cyber-monday-2026-shopify-checklist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-scripts-to-shopify-functions.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/agentic-commerce-shopify-ai-shopping</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/black-friday-cyber-monday-2026-shopify-checklist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-scripts-to-shopify-functions.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-thank-you-order-status-page-upgrade-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/black-friday-cyber-monday-2026-shopify-checklist</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/black-friday-cyber-monday-2026-shopify-checklist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-scripts-to-shopify-functions.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-thank-you-order-status-page-upgrade-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-horizon-theme-blocks-guide.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-scripts-to-shopify-functions</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-scripts-to-shopify-functions.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-thank-you-order-status-page-upgrade-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-horizon-theme-blocks-guide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-sidekick-ai-guide-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-thank-you-order-status-page-upgrade-2026</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-thank-you-order-status-page-upgrade-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-horizon-theme-blocks-guide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-sidekick-ai-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-seo-guide-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-horizon-theme-blocks-guide</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-horizon-theme-blocks-guide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-sidekick-ai-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-seo-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-speed-optimization-core-web-vitals.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-sidekick-ai-guide-2026</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-sidekick-ai-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-seo-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-speed-optimization-core-web-vitals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-seo-guide-2026</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-seo-guide-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-speed-optimization-core-web-vitals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-speed-optimization-core-web-vitals</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-speed-optimization-core-web-vitals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/launch-shopify-store-kuwait-gcc</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/migrate-to-shopify-without-losing-seo</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-vs-shopify-plus-2026</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/about</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about-page-sec1-image2.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about-page-sec1-image1.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about-choose-sec-image1.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about-choose-sec-image2.png</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/about/about-choose-sec-image3.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/careers</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://perfictus.com/client-reviews</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://perfictus.com/cookie-policy</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://perfictus.com/modern-slavery-statement</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://perfictus.com/privacy-policy</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://perfictus.com/sitemap</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://perfictus.com/terms-of-use</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
