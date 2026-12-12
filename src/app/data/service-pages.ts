@@ -218,6 +218,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     },
     guides: [
       { title: 'How to migrate to Shopify without losing SEO', link: '/blog/migrate-to-shopify-without-losing-seo' },
+      { title: 'WooCommerce to Shopify migration: step by step', link: '/blog/woocommerce-to-shopify-migration-guide' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
       { title: 'Shopify vs Shopify Plus in 2026', link: '/blog/shopify-vs-shopify-plus-2026' },
     ],
@@ -443,6 +444,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       button: 'Request My Free Audit',
     },
     guides: [
+      { title: 'Shopify for UK brands: VAT, payments and delivery', link: '/blog/shopify-store-uk-vat-payments-delivery' },
       { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
       { title: 'Selling internationally with Shopify Markets', link: '/blog/shopify-markets-international-selling' },
@@ -500,6 +502,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       button: 'Request My Free Audit',
     },
     guides: [
+      { title: 'Shopify for US brands: sales tax, Shop Pay and shipping', link: '/blog/shopify-store-usa-sales-tax-shipping' },
       { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
       { title: 'Shopify vs Shopify Plus', link: '/blog/shopify-vs-shopify-plus-2026' },
       { title: 'Shopify B2B and wholesale guide', link: '/blog/shopify-b2b-wholesale-guide' },

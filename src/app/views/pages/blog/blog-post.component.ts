@@ -19,6 +19,10 @@ const POST_SERVICE: Record<string, string> = {
   'shopify-thank-you-order-status-page-upgrade-2026': 'shopify-conversion-optimization',
   'launch-shopify-store-kuwait-gcc': 'shopify-development-kuwait',
   'shopify-markets-international-selling': 'shopify-development-kuwait',
+  'shopify-store-uk-vat-payments-delivery': 'shopify-development-uk',
+  'shopify-store-usa-sales-tax-shipping': 'shopify-development-usa',
+  'woocommerce-to-shopify-migration-guide': 'shopify-migration',
+  'shopify-plus-checkout-extensibility-2027': 'shopify-scripts-to-functions-migration',
 };
 import { ViewBlock, blogImage, readMinutes, toViewBlock } from './blog-utils';
 
