@@ -31,6 +31,7 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
 - [About](https://perfictus.com/about) · [Careers](https://perfictus.com/careers) · [Contact](https://perfictus.com/contact)
 
 ## Blog
+- [How to Choose the Right Shopify Development Agency: 12 Questions to Ask](https://perfictus.com/blog/how-to-choose-shopify-development-agency): Hiring a Shopify agency? Ask these 12 questions about experience, process, pricing, SEO and support to find a partner who will actually grow your store.
 - [How Much Does a Shopify Store Cost? A Complete Pricing Guide](https://perfictus.com/blog/shopify-store-development-cost): What does it really cost to build a Shopify store? Plan fees, themes, apps, payments and development costs explained, with typical budgets for every stage.
 - [Shopify Editions Fall ’26: The Updates Every Merchant Should Act On](https://perfictus.com/blog/shopify-editions-fall-2026): Shopify’s Fall ’26 Edition is all about AI agents, a smarter Sidekick and new admin tools. Here is what changed and what your store should do next.
 - [Agentic Commerce on Shopify: How to Get Your Products Sold by AI Assistants](https://perfictus.com/blog/agentic-commerce-shopify-ai-shopping): Shoppers now ask AI assistants what to buy. Learn how agentic commerce works on Shopify and how to make your products easy for AI to find and recommend.

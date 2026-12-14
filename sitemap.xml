@@ -100,9 +100,10 @@
   </url>
   <url>
     <loc>https://perfictus.com/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-choose-shopify-development-agency.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
@@ -122,6 +123,16 @@
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perfictus.com/blog/how-to-choose-shopify-development-agency</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-choose-shopify-development-agency.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-store-development-cost</loc>
@@ -231,7 +242,7 @@
     <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-choose-shopify-development-agency.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/migrate-to-shopify-without-losing-seo</loc>
@@ -240,8 +251,8 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-choose-shopify-development-agency.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-vs-shopify-plus-2026</loc>
@@ -249,9 +260,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-choose-shopify-development-agency.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-store-development-cost.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-editions-fall-2026.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/agentic-commerce-shopify-ai-shopping.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/about</loc>
