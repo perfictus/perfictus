@@ -14,6 +14,10 @@ const MAIN_COUNTRY: Record<string, CountryCode> = {
 
 const flag = (cc: string) => String.fromCodePoint(...[...cc].map((c) => 127397 + c.charCodeAt(0)));
 
+// Names: letters of any language (incl. Arabic, Tamil, accents) plus space . ' ’ - ; no digits or symbols.
+const NOT_NAME_CHARS = /[^\p{L}\p{M}\s.'’\-\u200c\u200d]/gu;
+const NAME_PATTERN = /^(?=.*\p{L}.*\p{L})[\p{L}\p{M}\s.'’\-\u200c\u200d]+$/u;
+
 // Best guess of the visitor's country from their time zone (no network request needed).
 const TZ_COUNTRY: Record<string, CountryCode> = {
   'Asia/Kuwait': 'KW', 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN', 'Asia/Dubai': 'AE', 'Asia/Riyadh': 'SA',
@@ -42,7 +46,7 @@ export class ContactFormComponent {
 
   form = this.fb.nonNullable.group(
     {
-      name: ['', [Validators.required, Validators.minLength(2), Validators.maxLength(80)]],
+      name: ['', [Validators.required, Validators.pattern(NAME_PATTERN), Validators.maxLength(80)]],
       email: ['', [Validators.required, Validators.pattern(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/)]],
       country: ['KW' as CountryCode, Validators.required],
       phone: ['', Validators.required],
@@ -78,6 +82,19 @@ export class ContactFormComponent {
   invalid(name: 'name' | 'email' | 'service' | 'phone') {
     const c = this.form.controls[name];
     return c.touched && c.invalid;
+  }
+
+  /** Removes digits and symbols from the name as they are typed or pasted. */
+  onNameInput(event: Event) {
+    if ((event as InputEvent).isComposing) return; // don't interrupt Arabic/Indic/Asian keyboards; the validator still applies
+    const input = event.target as HTMLInputElement;
+    const clean = input.value.replace(NOT_NAME_CHARS, '');
+    if (clean === input.value) return;
+    const caret = input.value.slice(0, input.selectionStart ?? input.value.length).replace(NOT_NAME_CHARS, '').length;
+    const name = this.form.controls.name;
+    name.setValue(clean);
+    name.markAsTouched();
+    input.setSelectionRange(caret, caret);
   }
 
   /** Typing or pasting "+965 6036 0675" (or "00965…") picks Kuwait and keeps just the local number. */

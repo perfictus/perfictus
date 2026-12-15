@@ -20,8 +20,8 @@
                 <div class="pf-form-grid">
                     <label class="pf-field" [class.is-invalid]="invalid('name')">
                         <span>Name <em>*</em></span>
-                        <input type="text" formControlName="name" autocomplete="name" placeholder="Your full name">
-                        @if (invalid('name')) {<small>Please enter your name.</small>}
+                        <input type="text" formControlName="name" autocomplete="name" placeholder="Your full name" (input)="onNameInput($event)">
+                        @if (invalid('name')) {<small>Please enter your name using letters only (no numbers).</small>}
                     </label>
 
                     <label class="pf-field" [class.is-invalid]="invalid('email')">
