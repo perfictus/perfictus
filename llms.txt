@@ -25,6 +25,9 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
 - [Mobile App Development](https://perfictus.com/mobile-app-development): cross-platform iOS and Android apps, Shopify-connected shopping apps, grocery and delivery apps, payment gateways (MyFatoorah, KNET, Apple Pay, Google Pay), App Store and Google Play publishing.
 - [All services](https://perfictus.com/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
 
+## Shopify apps
+- [Perfictus Geo Currency](https://perfictus.com/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
+
 ## Company
 - [Portfolio](https://perfictus.com/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).
 - [Client reviews](https://perfictus.com/client-reviews): rated 5.0 on Google.
