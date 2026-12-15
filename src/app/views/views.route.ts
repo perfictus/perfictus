@@ -9,12 +9,13 @@ import { CareersComponent } from "./pages/careers/careers.component";
 import { BlogComponent } from "./pages/blog/blog.component";
 import { BlogPostComponent } from "./pages/blog/blog-post.component";
 import { BLOG_POSTS } from "../data/blog";
-import { PageSeo, SEO, blogPostSeo, legalPageSeo, servicePageSeo } from "../data/seo";
+import { PageSeo, SEO, blogPostSeo, legalPageSeo, servicePageSeo, shopifyAppsSeo } from "../data/seo";
 import { LEGAL_PAGES } from "../data/legal";
 import { LegalPageComponent } from "./pages/legal/legal-page.component";
 import { SitemapPageComponent } from "./pages/sitemap/sitemap-page.component";
 import { ClientReviewsComponent } from "./pages/client-reviews/client-reviews.component";
 import { SERVICE_PAGES } from "../data/service-pages";
+import { ShopifyAppsComponent } from "./pages/shopify-apps/shopify-apps.component";
 import { ServicePageComponent } from "./pages/service-page/service-page.component";
 
 function servicePageRoute(slug: string, seo: PageSeo): Route {
@@ -29,6 +30,7 @@ export const VIEWS_ROUTE: Route[] = [
     { path: 'index7', redirectTo: '', pathMatch: 'full' },
     { path: 'portfolio', component: PortfolioComponent, data: SEO.portfolio },
     { path: 'service', component: Service1Component, data: SEO.service },
+    { path: 'shopify-apps', component: ShopifyAppsComponent, data: shopifyAppsSeo() },
     { path: 'about', component: AboutUSComponent, data: SEO.about },
     // dedicated service pages (not in the menus; listed in the sitemap for Google sitelinks)
     servicePageRoute('shopify-development', SEO.shopify),

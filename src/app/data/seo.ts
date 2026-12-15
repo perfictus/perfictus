@@ -1,6 +1,7 @@
 import { BLOG_AUTHOR, BlogPost } from './blog';
 import { ServicePage } from './service-pages';
 import { LegalPage } from './legal';
+import { SHOPIFY_APPS } from './shopify-apps';
 
 // Search-engine text for each page: <title>, meta description and the canonical path.
 // Shown in Google results and in link previews (WhatsApp, LinkedIn, Facebook, X).
@@ -38,6 +39,13 @@ export const SEO = {
     description:
       'Shopify development and Shopify SEO first, plus remote developers, digital marketing, marketplace setup, graphic design and video editing for e-commerce brands.',
     path: '/service',
+  },
+  shopifyApps: {
+    crumb: 'Shopify Apps',
+    title: 'Shopify Apps by Perfictus – Geo Currency Converter',
+    description:
+      'Perfictus Geo Currency is a Shopify app that detects each shopper’s country and shows prices in their own currency, with a flag switcher and country prices.',
+    path: '/shopify-apps',
   },
   portfolio: {
     crumb: 'Portfolio',
@@ -259,6 +267,36 @@ export function servicePageSeo(page: ServicePage, seo: PageSeo): PageSeo {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
         mainEntity: page.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      },
+    ],
+  };
+}
+
+
+// SEO + app and FAQ structured data for the Shopify Apps page.
+export function shopifyAppsSeo(): PageSeo {
+  const url = SITE.url + SEO.shopifyApps.path;
+  return {
+    ...SEO.shopifyApps,
+    schema: [
+      ...SHOPIFY_APPS.map((a) => ({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: a.name,
+        description: a.desc,
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Shopify',
+        image: `${SITE.url}/${a.icon}`,
+        url,
+        installUrl: a.url,
+        sameAs: a.url,
+        featureList: a.uses.map((u) => u.title),
+        publisher: { '@id': SITE.url + '/#organization' },
+      })),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: SHOPIFY_APPS.flatMap((a) => a.faqs).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
       },
     ],
   };

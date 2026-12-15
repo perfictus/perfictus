@@ -82,11 +82,14 @@ export const SNOW = {
 export const NAV_LINKS = [
   { title: 'Home', link: '/' },
   { title: 'Services', link: '/service' },
+  { title: 'Shopify Apps', link: '/shopify-apps' },
   { title: 'Portfolio', link: '/portfolio' },
   { title: 'About Us', link: '/about' },
   { title: 'Blog', link: '/blog' },
-  { title: 'Careers', link: '/careers' },
 ];
+
+// Footer "Quick Links": the header menu plus Careers
+export const FOOTER_LINKS = [...NAV_LINKS, { title: 'Careers', link: '/careers' }];
 
 export const TAGLINE =
   'We don’t just build websites; we engineer high-performance e-commerce engines, delivering scalable solutions as a Shopify Partner';

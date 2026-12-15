@@ -53,14 +53,14 @@ try { siteUpdated = execSync('git log -1 --format=%cs', { encoding: 'utf8' }).tr
 const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.date]));
 const rules = [
   [/^\/$/, '1.0', 'weekly'],
-  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|service|portfolio)$/, '0.9', 'monthly'],
+  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|shopify-apps|service|portfolio)$/, '0.9', 'monthly'],
   [/^\/(contact|blog\/)$/, '0.8', 'weekly'],
   [/^\/blog\//, '0.7', 'monthly'],
   [/^\/(about|client-reviews|careers)$/, '0.6', 'monthly'],
   [/./, '0.3', 'yearly'],
 ];
 const order = (p) => rules.findIndex(([re]) => re.test(p));
-const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-uk', '/shopify-development-usa', '/shopify-development-kuwait', '/mobile-app-development', '/service', '/portfolio'];
+const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-uk', '/shopify-development-usa', '/shopify-development-kuwait', '/mobile-app-development', '/shopify-apps', '/service', '/portfolio'];
 const rank = (p) => (first.includes(p) ? first.indexOf(p) : first.length + order(p));
 pages.sort((a, b) => rank(a) - rank(b) || (postDate[b] || '').localeCompare(postDate[a] || '') || a.localeCompare(b));
 
@@ -151,6 +151,9 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 - [Shopify Development in Kuwait & GCC](${SITE}/shopify-development-kuwait): Arabic and English Shopify stores with KNET, MyFatoorah and Tap payments, local delivery and Shopify Markets for the GCC.
 - [Mobile App Development](${SITE}/mobile-app-development): cross-platform iOS and Android apps, Shopify-connected shopping apps, grocery and delivery apps, payment gateways (MyFatoorah, KNET, Apple Pay, Google Pay), App Store and Google Play publishing.
 - [All services](${SITE}/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
+
+## Shopify apps
+- [Perfictus Geo Currency](${SITE}/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
 
 ## Company
 - [Portfolio](${SITE}/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).

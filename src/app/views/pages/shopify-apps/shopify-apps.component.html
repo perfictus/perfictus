@@ -1,0 +1,145 @@
+<section class="pf-page-hero pf-apps-hero">
+    <div class="pf-grid-bg"></div>
+    <div class="pf-blob pf-blob--green"></div>
+    <div class="container position-relative">
+        <span class="pf-eyebrow">Made for Shopify Stores</span>
+        <h1>Shopify Apps <span class="pf-gradient-text">by Perfictus</span></h1>
+        <p class="pf-lead mx-auto">One store, shoppers everywhere. Each one sees the price in their own currency.</p>
+
+        <!-- Animation: store -> app -> shoppers around the world (loops forever, CSS only) -->
+        <div class="pf-geo" role="img"
+            aria-label="A Shopify store price of 25 US dollars passes through the Perfictus Geo Currency app, and shoppers in the United Kingdom, India, the UAE, Germany, Kuwait and Japan each see it in their own currency.">
+            <div class="pf-geo-store">
+                <div class="pf-geo-bar"><i class="fa-brands fa-shopify"></i> Your Shopify Store <span></span><span></span><span></span></div>
+                <div class="pf-geo-product">
+                    <span class="pf-geo-thumb"><i class="fa-solid fa-shirt"></i></span>
+                    <span class="pf-geo-info"><b>Classic Cotton Tee</b><em>{{ storePrice }}</em></span>
+                    <span class="pf-geo-buy">Add to cart</span>
+                </div>
+            </div>
+
+            <div class="pf-geo-trunk"><span class="pf-geo-coin">{{ storePrice }}</span></div>
+
+            <div class="pf-geo-app">
+                <img [src]="geo.icon" alt="" width="84" height="84">
+                <span>{{ geo.name }}</span>
+            </div>
+
+            <svg class="pf-geo-fan" viewBox="0 0 1080 130" fill="none" aria-hidden="true">
+                @for (d of paths; track d) {
+                <path class="pf-geo-line" [attr.d]="d" />
+                <path class="pf-geo-dot" [attr.d]="d" pathLength="100" [style.--d]="$index * 0.12 + 's'" />
+                }
+            </svg>
+
+            <div class="pf-geo-people">
+                @for (s of shoppers; track s.country) {
+                <div class="pf-geo-person" [style.--d]="$index * 0.12 + 's'">
+                    <span class="pf-geo-avatar">
+                        <svg viewBox="0 0 64 64" aria-hidden="true">
+                            <circle cx="32" cy="32" r="32" fill="#12241b" />
+                            @if (s.style === 'long') {<path d="M17 28c0-11 6-17 15-17s15 6 15 17v17H17z" [attr.fill]="s.hair" />}
+                            @if (s.style === 'bun') {<circle cx="32" cy="10" r="6" [attr.fill]="s.hair" />}
+                            <path d="M10 62c1-12 10-17 22-17s21 5 22 17a32 32 0 0 1-44 0z" [attr.fill]="s.shirt" />
+                            <path d="M27 38h10v8a5 5 0 0 1-10 0z" [attr.fill]="s.skin" />
+                            <circle cx="32" cy="29" r="11.5" [attr.fill]="s.skin" />
+                            <path d="M20 28c0-9 5-14 12-14s12 5 12 14c-3-1-5-4-6-6-4 3-11 4-15 3-1 1-2 2-3 3z" [attr.fill]="s.hair" />
+                        </svg>
+                        <img [src]="'assets/img/flags/' + s.flag + '.svg'" alt="" class="pf-geo-flag">
+                    </span>
+                    <span class="pf-geo-country">{{ s.country }}</span>
+                    <span class="pf-geo-price"><s>{{ storePrice }}</s><b>{{ s.price }}</b></span>
+                </div>
+                }
+            </div>
+        </div>
+        <p class="pf-geo-note">Example prices</p>
+    </div>
+</section>
+
+@for (app of apps; track app.name) {
+<!-- The app -->
+<section class="pf-section">
+    <div class="container">
+        <div class="pf-card pf-app-card" data-aos="fade-up" pfSpotlight>
+            <img [src]="app.icon" [alt]="app.name + ' app icon'" width="132" height="132" loading="lazy" decoding="async">
+            <div>
+                <span class="pf-app-cat">{{ app.category }}</span>
+                <h2>{{ app.name }}</h2>
+                <p class="pf-app-tag">{{ app.tagline }}</p>
+                <p>{{ app.desc }}</p>
+                <div class="pf-hero-actions">
+                    <a [href]="app.url" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> View on Shopify App Store</a>
+                    <a routerLink="/contact" class="pf-btn pf-btn--ghost">Get Setup Help</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What it's used for -->
+<section class="pf-section pf-section--alt">
+    <div class="pf-grid-bg"></div>
+    <div class="container">
+        <div class="pf-section-head is-center">
+            <span class="pf-eyebrow" data-aos="fade-up">What It Does</span>
+            <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">Make Every Country Feel <span class="pf-gradient-text">Like Home</span></h2>
+        </div>
+        <div class="row g-4">
+            @for (use of app.uses; track use.title) {
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" [attr.data-aos-delay]="($index % 3) * 120">
+                <div class="pf-card" pfSpotlight>
+                    <span class="pf-icon"><i [class]="use.icon"></i></span>
+                    <h3>{{ use.title }}</h3>
+                    <p>{{ use.desc }}</p>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- How to use it -->
+<section class="pf-section">
+    <div class="container">
+        <div class="pf-section-head is-center">
+            <span class="pf-eyebrow" data-aos="fade-up">How to Use It</span>
+            <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">Start Selling Worldwide in <span class="pf-gradient-text">Four Steps</span></h2>
+        </div>
+        <div class="row g-4">
+            @for (step of app.steps; track step.title) {
+            <div class="col-lg-3 col-sm-6" data-aos="fade-up" [attr.data-aos-delay]="$index * 120">
+                <div class="pf-card pf-sp-step" pfSpotlight>
+                    <span class="pf-sp-step-num">{{ $index + 1 }}</span>
+                    <h3>{{ step.title }}</h3>
+                    <p>{{ step.desc }}</p>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="pf-section pt-0">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="pf-section-head is-center">
+                    <span class="pf-eyebrow" data-aos="fade-up">FAQ</span>
+                    <h2 class="pf-title" data-aos="fade-up" data-aos-delay="100">Questions About <span class="pf-gradient-text">the App</span></h2>
+                </div>
+                @for (faq of app.faqs; track faq.q) {
+                <div class="pf-acc-item" [class.is-open]="openFaq === faq.q" data-aos="fade-up">
+                    <button type="button" class="pf-acc-head" (click)="toggle(faq.q)" [attr.aria-expanded]="openFaq === faq.q">
+                        <span><h3>{{ faq.q }}</h3></span>
+                        <span class="pf-acc-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="pf-acc-body"><div><p class="pf-sp-answer">{{ faq.a }}</p></div></div>
+                </div>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+}

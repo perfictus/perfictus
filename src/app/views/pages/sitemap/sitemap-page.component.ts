@@ -19,6 +19,7 @@ export class SitemapPageComponent {
       links: [
         { title: 'Home', link: '/' },
         { title: 'Services', link: '/service' },
+        { title: 'Shopify Apps', link: '/shopify-apps' },
         { title: 'Portfolio', link: '/portfolio' },
         { title: 'About Us', link: '/about' },
         { title: 'Blog', link: '/blog' },

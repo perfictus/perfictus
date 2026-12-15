@@ -13,6 +13,7 @@ const bundle = await build({
   stdin: {
     contents: `export { BLOG_POSTS, BLOG_AUTHOR } from './src/app/data/blog';
                export { SERVICE_PAGES } from './src/app/data/service-pages';
+               export { SHOPIFY_APPS } from './src/app/data/shopify-apps';
                export { CONTACT, PROJECTS, APPS } from './src/app/data/site-content';`,
     resolveDir: process.cwd(),
     loader: 'ts',
@@ -24,7 +25,7 @@ const bundle = await build({
   logLevel: 'error',
 });
 const data = await import('data:text/javascript;base64,' + Buffer.from(bundle.outputFiles[0].text).toString('base64'));
-const { BLOG_POSTS, SERVICE_PAGES, CONTACT, PROJECTS, APPS } = data;
+const { BLOG_POSTS, SERVICE_PAGES, CONTACT, PROJECTS, APPS, SHOPIFY_APPS } = data;
 
 // "[text](/path)" -> "[text](https://perfictus.com/path)"; **bold** stays as Markdown bold.
 const md = (s) => s.replace(/\]\((\/[^)]*)\)/g, `](${SITE}$1)`);
@@ -63,6 +64,17 @@ const services = SERVICE_PAGES.map((p) => [
   ...p.faqs.flatMap((f) => [`**${f.q}**`, f.a, '']),
 ].join('\n'));
 
+const shopifyApps = SHOPIFY_APPS.map((a) => [
+  `## ${a.name}`,
+  `URL: ${SITE}/shopify-apps · Shopify App Store: ${a.url}`,
+  '',
+  a.desc,
+  '',
+  ...a.uses.map((u) => `- **${u.title}:** ${u.desc}`),
+  '',
+  ...a.faqs.flatMap((f) => [`**${f.q}**`, f.a, '']),
+].join('\n'));
+
 const posts = BLOG_POSTS.map((p) => [
   `## ${p.title}`,
   `URL: ${SITE}/blog/${p.slug} · Published: ${p.date} · Category: ${p.category}`,
@@ -90,6 +102,10 @@ This file contains the full text of our service pages and published guides, for 
 # Services
 
 ${services.join('\n\n')}
+
+# Shopify apps
+
+${shopifyApps.join('\n\n')}
 
 # Guides
 

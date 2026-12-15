@@ -470,12 +470,21 @@ img {
     }
   }
 
+  // small laptops: tighter links so every label stays on one line
+  @media (min-width: 992px) and (max-width: 1199px) {
+    gap: 2px;
+    a { padding: 9px 12px; font-size: 14px; }
+  }
+
   @media (max-width: 991px) {
     display: none;
   }
+
+  a { white-space: nowrap; }
 }
 
 .pf-header-cta {
+  white-space: nowrap;
   @media (max-width: 991px) {
     display: none !important;
   }
@@ -3038,3 +3047,341 @@ p.pf-hero-title {
   background: none; border: 0; padding: 0; font-size: 14px; color: var(--pf-muted); cursor: pointer; transition: color 0.3s;
   &:hover { color: var(--pf-green-bright); }
 }
+
+// ---------- Shopify Apps page ----------
+// Store -> app -> shoppers animation. One loop (--t): the store price drops into the app (0-17%),
+// dots run to every shopper (20-40%), then each card flips from the store price to the local one.
+// Without animation (reduced motion) the local prices simply stay visible.
+.pf-page-hero.pf-apps-hero {
+  padding-top: 124px;
+  padding-bottom: 60px;
+
+  h1 { margin-top: 16px; font-size: clamp(38px, 4.8vw, 64px); }
+  .pf-lead { max-width: 760px; margin-top: 12px; }
+  @media (max-width: 991px) { padding-top: 110px; }
+}
+
+.pf-geo {
+  --t: 6.5s;
+  --trunk: 84px;
+  position: relative;
+  max-width: 1080px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+}
+
+.pf-geo-store {
+  position: relative;
+  z-index: 2;
+  width: min(440px, 100%);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  color: #10231a;
+  box-shadow: 0 30px 70px -30px rgba(34, 232, 142, 0.55);
+}
+
+.pf-geo-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 16px;
+  background: #0f2a1d;
+  color: #eaf3ee;
+  font-size: 14px;
+  font-weight: 600;
+
+  i { color: #95bf47; font-size: 18px; margin-right: 4px; }
+  span { width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, 0.25); }
+  span:first-of-type { margin-left: auto; }
+}
+
+.pf-geo-product {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+}
+
+.pf-geo-thumb {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: #dff6ea;
+  color: #00a562;
+  font-size: 32px;
+}
+
+.pf-geo-info {
+  flex: 1;
+  min-width: 0;
+
+  b { display: block; font-size: 15px; line-height: 1.3; }
+  em { font-style: normal; font-weight: 700; font-size: 22px; color: #00834d; }
+}
+
+.pf-geo-buy {
+  flex: none;
+  padding: 9px 14px;
+  border-radius: 9px;
+  background: #00834d;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pf-geo-trunk {
+  position: relative;
+  width: 3px;
+  height: var(--trunk);
+  background: repeating-linear-gradient(180deg, var(--pf-green-bright) 0 7px, transparent 7px 14px) 0 0 / 100% 14px;
+  animation: pf-geo-run 0.8s linear infinite;
+}
+
+.pf-geo-coin {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #ffc93c;
+  color: #2a1d70;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, 0);
+  animation: pf-geo-coin var(--t) infinite;
+}
+
+.pf-geo-app {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  img {
+    display: block;
+    width: 84px;
+    height: 84px;
+    border-radius: 22px;
+    animation: pf-geo-app var(--t) infinite;
+  }
+
+  span {
+    margin-top: 10px;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: var(--pf-bg-2);
+    border: 1px solid rgba(34, 232, 142, 0.35);
+    color: var(--pf-text);
+    font-size: 14px;
+    font-weight: 600;
+  }
+}
+
+.pf-geo-fan {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.pf-geo-line {
+  stroke: rgba(34, 232, 142, 0.5);
+  stroke-width: 2.5;
+  stroke-dasharray: 7 7;
+  animation: pf-geo-dash 0.8s linear infinite;
+}
+
+// a near-zero dash with round ends is drawn as a dot; moving the dash moves the dot along the curve
+.pf-geo-dot {
+  stroke: #ffc93c;
+  stroke-width: 13;
+  stroke-linecap: round;
+  stroke-dasharray: 0.01 300;
+  opacity: 0;
+  animation: pf-geo-dot var(--t) var(--d, 0s) infinite;
+}
+
+.pf-geo-people {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 100%;
+}
+
+.pf-geo-person {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 7px;
+  padding: 16px 8px 14px;
+  border-radius: 18px;
+  background: #0b1611;
+  border: 1px solid var(--pf-border-strong);
+  text-align: center;
+  animation: pf-geo-card var(--t) var(--d, 0s) infinite;
+}
+
+.pf-geo-avatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+
+  svg { display: block; width: 100%; height: 100%; border-radius: 50%; }
+}
+
+.pf-geo-flag {
+  position: absolute;
+  right: -6px;
+  bottom: -2px;
+  width: 26px;
+  height: 26px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #0b1611;
+}
+
+.pf-geo-country {
+  margin-top: 10px;
+  color: var(--pf-muted);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.pf-geo-price {
+  display: grid;
+  justify-items: center;
+  margin-top: 4px;
+  font-family: var(--pf-font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  > * { grid-area: 1 / 1; white-space: nowrap; }
+  s { text-decoration: none; color: var(--pf-muted); opacity: 0; animation: pf-geo-from var(--t) var(--d, 0s) infinite; }
+  b { color: var(--pf-green-bright); animation: pf-geo-to var(--t) var(--d, 0s) infinite; }
+}
+
+.pf-geo-note { margin-top: 18px; font-size: 13px; }
+
+@keyframes pf-geo-run { to { background-position: 0 14px; } }
+@keyframes pf-geo-dash { to { stroke-dashoffset: -14; } }
+@keyframes pf-geo-coin {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.7); }
+  4% { opacity: 1; transform: translate(-50%, 0); }
+  15% { opacity: 1; transform: translate(-50%, var(--trunk)); }
+  18%, 100% { opacity: 0; transform: translate(-50%, calc(var(--trunk) + 24px)) scale(0.5); }
+}
+@keyframes pf-geo-app {
+  0%, 14%, 30%, 100% { transform: none; box-shadow: 0 0 0 0 rgba(34, 232, 142, 0); }
+  19% { transform: scale(1.12); box-shadow: 0 0 46px 6px rgba(34, 232, 142, 0.6); }
+}
+@keyframes pf-geo-dot {
+  0%, 19% { stroke-dashoffset: 0; opacity: 0; }
+  21% { opacity: 1; }
+  40% { stroke-dashoffset: -100; opacity: 1; }
+  42%, 100% { stroke-dashoffset: -100; opacity: 0; }
+}
+@keyframes pf-geo-card {
+  0%, 39%, 62%, 100% { border-color: var(--pf-border-strong); box-shadow: none; transform: none; }
+  44% { border-color: var(--pf-green-bright); box-shadow: 0 0 34px -6px rgba(34, 232, 142, 0.7); transform: translateY(-5px); }
+}
+@keyframes pf-geo-from {
+  0%, 40% { opacity: 1; transform: none; }
+  44%, 96% { opacity: 0; transform: translateY(-12px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes pf-geo-to {
+  0%, 40% { opacity: 0; transform: translateY(12px); }
+  44%, 96% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(12px); }
+}
+
+// Phones and tablets: the line runs down the middle and branches left and right to each shopper.
+@media (max-width: 991px) {
+  .pf-geo { --trunk: 64px; max-width: 520px; }
+  .pf-geo-fan { display: none; }
+
+  .pf-geo-people {
+    position: relative;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 40px;
+    padding-top: 30px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 70px;
+      left: calc(50% - 1.5px);
+      width: 3px;
+      background: repeating-linear-gradient(180deg, rgba(34, 232, 142, 0.6) 0 7px, transparent 7px 14px) 0 0 / 100% 14px;
+      animation: pf-geo-run 0.8s linear infinite;
+    }
+  }
+
+  .pf-geo-person {
+    margin: 0;
+
+    // branch from the middle line to the card, with the dot that travels along it
+    &::before, &::after { content: ""; position: absolute; top: 50%; }
+    &::before { width: 20px; height: 3px; margin-top: -1.5px; background: rgba(34, 232, 142, 0.6); }
+    &::after {
+      width: 12px;
+      height: 12px;
+      margin-top: -6px;
+      border-radius: 50%;
+      background: #ffc93c;
+      opacity: 0;
+      animation: pf-geo-hop var(--t) var(--d, 0s) infinite;
+    }
+    &:nth-child(odd)::before { left: 100%; }
+    &:nth-child(even)::before { right: 100%; }
+    &:nth-child(odd) { --from: 20px; &::after { right: -6px; } }
+    &:nth-child(even) { --from: -20px; &::after { left: -6px; } }
+  }
+}
+@keyframes pf-geo-hop {
+  0%, 27% { opacity: 0; transform: translate(var(--from), -70px); }
+  29% { opacity: 1; transform: translate(var(--from), -70px); }
+  36% { opacity: 1; transform: translate(var(--from), 0); }
+  41% { opacity: 1; transform: none; }
+  43%, 100% { opacity: 0; transform: none; }
+}
+
+@media (max-width: 400px) {
+  .pf-geo-buy { display: none; }
+}
+
+.pf-app-card {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  padding: 48px;
+
+  > img { flex: none; width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 24px 60px -20px rgba(34, 232, 142, 0.6); }
+  h2 { margin-top: 8px; font-size: clamp(28px, 3.6vw, 44px); }
+  p { margin-top: 14px; }
+  .pf-app-tag { margin-top: 6px; color: var(--pf-text); font-size: 19px; }
+  .pf-hero-actions { margin-top: 28px; justify-content: flex-start; opacity: 1; transform: none; animation: none; }
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+    padding: 30px 24px;
+    > img { width: 96px; height: 96px; border-radius: 22px; }
+  }
+}
+
+.pf-app-cat { color: var(--pf-green-bright); font-size: 14px; font-weight: 600; }

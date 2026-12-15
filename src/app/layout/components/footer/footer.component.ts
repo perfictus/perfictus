@@ -2,7 +2,7 @@ import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { filter, map } from 'rxjs/operators';
-import { CONTACT, NAV_LINKS } from '../../../data/site-content';
+import { CONTACT, FOOTER_LINKS } from '../../../data/site-content';
 import { FOOTER_LEGAL_LINKS } from '../../../data/legal';
 import { ConsentService } from '../../../service/consent.service';
 
@@ -16,7 +16,7 @@ export class FooterComponent {
   private router = inject(Router);
 
   consent = inject(ConsentService);
-  links = NAV_LINKS;
+  links = FOOTER_LINKS;
   legal = FOOTER_LEGAL_LINKS;
   contact = CONTACT;
   year = new Date().getFullYear();
