@@ -478,10 +478,10 @@ Yes. We built the Yamama Asian Mart grocery app for Kuwait with MyFatoorah payme
 
 # Shopify apps
 
-## Perfictus Geo Currency
+## Perfect Currency Converter
 URL: https://perfictus.com/shopify-apps · Shopify App Store: https://apps.shopify.com/geo-currency-converter
 
-Perfictus Geo Currency detects where each shopper is and shows your prices in their currency through Shopify Markets. Shoppers can also pick a currency themselves from a flag switcher, without leaving the page.
+Perfect Currency Converter detects where each shopper is and shows your prices in their currency through Shopify Markets. Shoppers can also pick a currency themselves from a flag switcher, without leaving the page.
 
 - **Detect the Country:** See which country each shopper is visiting from and show their local currency automatically.
 - **Switch With a Flag:** Add a flag dropdown to your header or a floating button, so shoppers can change currency on the same page.
@@ -490,7 +490,7 @@ Perfictus Geo Currency detects where each shopper is and shows your prices in th
 - **Match Your Store:** Style the currency switcher with your own colours so it looks like part of your theme.
 - **Track Every Currency:** See which countries and currencies bring your sales and how well each one converts.
 
-**What does Perfictus Geo Currency do?**
+**What does Perfect Currency Converter do?**
 It is a Shopify app that detects each shopper’s country and shows your store’s prices in their local currency through Shopify Markets. Shoppers can also change currency from a flag switcher without leaving the page.
 
 **Can I set a different price for each country?**
