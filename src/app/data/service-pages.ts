@@ -448,6 +448,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
       { title: 'Selling internationally with Shopify Markets', link: '/blog/shopify-markets-international-selling' },
+      { title: 'How to show prices in local currency on Shopify', link: '/blog/show-local-currency-prices-shopify' },
     ],
     areaServed: ['United Kingdom', 'Ireland'],
   },
@@ -506,6 +507,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'How to choose a Shopify development agency', link: '/blog/how-to-choose-shopify-development-agency' },
       { title: 'Shopify vs Shopify Plus', link: '/blog/shopify-vs-shopify-plus-2026' },
       { title: 'Shopify B2B and wholesale guide', link: '/blog/shopify-b2b-wholesale-guide' },
+      { title: 'How to show prices in local currency on Shopify', link: '/blog/show-local-currency-prices-shopify' },
     ],
     areaServed: ['United States', 'Canada'],
   },
@@ -561,6 +563,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     guides: [
       { title: 'How to launch a Shopify store in Kuwait and the GCC', link: '/blog/launch-shopify-store-kuwait-gcc' },
       { title: 'Selling internationally with Shopify Markets', link: '/blog/shopify-markets-international-selling' },
+      { title: 'How to show prices in local currency on Shopify', link: '/blog/show-local-currency-prices-shopify' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
     ],
     areaServed: ['Kuwait', 'Saudi Arabia', 'United Arab Emirates', 'Qatar', 'Bahrain', 'Oman'],

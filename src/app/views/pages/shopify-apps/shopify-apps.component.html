@@ -72,6 +72,9 @@
                     <a [href]="app.url" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> View on Shopify App Store</a>
                     <a routerLink="/contact" class="pf-btn pf-btn--ghost">Get Setup Help</a>
                 </div>
+                @if (app.guide) {
+                <a [routerLink]="app.guide.link" class="pf-link-arrow pf-app-guide">Read the guide: {{ app.guide.title }} <i class="fa-solid fa-arrow-right"></i></a>
+                }
             </div>
         </div>
     </div>

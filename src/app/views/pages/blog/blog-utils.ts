@@ -5,11 +5,12 @@ export interface ViewBlock { kind: 'h2' | 'h3' | 'p' | 'ul' | 'ol' | 'tip'; part
 
 /**
  * "Hello **world**" -> [{text:'Hello ', bold:false}, {text:'world', bold:true}]
- * Internal links use Markdown style: "see our [Shopify services](/shopify-development)".
+ * Links use Markdown style: "see our [Shopify services](/shopify-development)".
+ * Links starting with https:// go to other websites and open in a new tab.
  */
 export function parts(text: string): TextPart[] {
   const out: TextPart[] = [];
-  const linkRe = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  const linkRe = /\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/g;
   let last = 0;
   for (const m of text.matchAll(linkRe)) {
     out.push(...boldParts(text.slice(last, m.index)));

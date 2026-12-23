@@ -207,6 +207,9 @@ export function blogPostSeo(post: BlogPost): PageSeo {
         datePublished: post.date,
         dateModified: post.date,
         articleSection: post.category,
+        ...(post.about
+          ? { about: { '@type': 'SoftwareApplication', name: post.about.name, url: post.about.url, ...(post.about.image ? { image: post.about.image } : {}), applicationCategory: 'BusinessApplication', operatingSystem: 'Shopify', publisher: { '@id': SITE.url + '/#organization' } } }
+          : {}),
         inLanguage: 'en',
         author: { '@type': 'Organization', name: BLOG_AUTHOR, url: SITE.url + '/' },
         publisher: { '@id': SITE.url + '/#organization' },

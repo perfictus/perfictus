@@ -6,6 +6,7 @@ export interface ShopifyApp {
   tagline: string;
   icon: string;
   url: string;         // Shopify App Store listing
+  guide?: { title: string; link: string }; // blog post about the app
   category: string;
   desc: string;
   uses: { icon: string; title: string; desc: string }[];
@@ -19,6 +20,7 @@ export const SHOPIFY_APPS: ShopifyApp[] = [
     tagline: 'Auto currency switcher that shows shoppers their local prices',
     icon: 'assets/img/shopify-apps/perfect-currency-converter.png',
     url: 'https://apps.shopify.com/geo-currency-converter',
+    guide: { title: 'How to show prices in local currency on Shopify', link: '/blog/show-local-currency-prices-shopify' },
     category: 'Currency and translation',
     desc: 'Perfect Currency Converter detects where each shopper is and shows your prices in their currency through Shopify Markets. Shoppers can also pick a currency themselves from a flag switcher, without leaving the page.',
     uses: [
