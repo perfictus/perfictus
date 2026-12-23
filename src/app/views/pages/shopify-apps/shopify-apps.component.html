@@ -75,6 +75,9 @@
                 @if (app.guide) {
                 <a [routerLink]="app.guide.link" class="pf-link-arrow pf-app-guide">Read the guide: {{ app.guide.title }} <i class="fa-solid fa-arrow-right"></i></a>
                 }
+                <nav class="pf-app-tabs mt-4 mb-0" aria-label="More about the app">
+                    @for (l of appLinks; track l.link) {<a [routerLink]="l.link">{{ l.title }}</a>}
+                </nav>
             </div>
         </div>
     </div>

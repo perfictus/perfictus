@@ -9,7 +9,7 @@ import { CareersComponent } from "./pages/careers/careers.component";
 import { BlogComponent } from "./pages/blog/blog.component";
 import { BlogPostComponent } from "./pages/blog/blog-post.component";
 import { BLOG_POSTS } from "../data/blog";
-import { PageSeo, SEO, blogPostSeo, legalPageSeo, servicePageSeo, shopifyAppsSeo } from "../data/seo";
+import { PageSeo, SEO, appPageSeo, blogPostSeo, legalPageSeo, servicePageSeo, shopifyAppsSeo } from "../data/seo";
 import { LEGAL_PAGES } from "../data/legal";
 import { LegalPageComponent } from "./pages/legal/legal-page.component";
 import { SitemapPageComponent } from "./pages/sitemap/sitemap-page.component";
@@ -17,6 +17,8 @@ import { ClientReviewsComponent } from "./pages/client-reviews/client-reviews.co
 import { SERVICE_PAGES } from "../data/service-pages";
 import { ShopifyAppsComponent } from "./pages/shopify-apps/shopify-apps.component";
 import { ServicePageComponent } from "./pages/service-page/service-page.component";
+import { AppPageComponent } from "./pages/app-page/app-page.component";
+import { APP_PAGES } from "../data/currency-converter";
 
 function servicePageRoute(slug: string, seo: PageSeo): Route {
     const page = SERVICE_PAGES.find((p) => p.slug === slug)!;
@@ -31,6 +33,12 @@ export const VIEWS_ROUTE: Route[] = [
     { path: 'portfolio', component: PortfolioComponent, data: SEO.portfolio },
     { path: 'service', component: Service1Component, data: SEO.service },
     { path: 'shopify-apps', component: ShopifyAppsComponent, data: shopifyAppsSeo() },
+    // Perfect Currency Converter: features, pricing, setup guide, FAQ
+    ...APP_PAGES.map((page): Route => ({
+        path: page.slug,
+        component: AppPageComponent,
+        data: { ...appPageSeo(page), slug: page.slug },
+    })),
     { path: 'about', component: AboutUSComponent, data: SEO.about },
     // dedicated service pages (not in the menus; listed in the sitemap for Google sitelinks)
     servicePageRoute('shopify-development', SEO.shopify),

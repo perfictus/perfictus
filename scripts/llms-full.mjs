@@ -14,6 +14,7 @@ const bundle = await build({
     contents: `export { BLOG_POSTS, BLOG_AUTHOR } from './src/app/data/blog';
                export { SERVICE_PAGES } from './src/app/data/service-pages';
                export { SHOPIFY_APPS } from './src/app/data/shopify-apps';
+               export { APP_PAGES } from './src/app/data/currency-converter';
                export { CONTACT, PROJECTS, APPS } from './src/app/data/site-content';`,
     resolveDir: process.cwd(),
     loader: 'ts',
@@ -25,7 +26,7 @@ const bundle = await build({
   logLevel: 'error',
 });
 const data = await import('data:text/javascript;base64,' + Buffer.from(bundle.outputFiles[0].text).toString('base64'));
-const { BLOG_POSTS, SERVICE_PAGES, CONTACT, PROJECTS, APPS, SHOPIFY_APPS } = data;
+const { BLOG_POSTS, SERVICE_PAGES, CONTACT, PROJECTS, APPS, SHOPIFY_APPS, APP_PAGES } = data;
 
 // "[text](/path)" -> "[text](https://perfictus.com/path)"; **bold** stays as Markdown bold.
 const md = (s) => s.replace(/\]\((\/[^)]*)\)/g, `](${SITE}$1)`);
@@ -75,6 +76,20 @@ const shopifyApps = SHOPIFY_APPS.map((a) => [
   ...a.faqs.flatMap((f) => [`**${f.q}**`, f.a, '']),
 ].join('\n'));
 
+// Perfect Currency Converter pages; a { table } block becomes a Markdown table.
+const appBlock = (b) =>
+  'table' in b
+    ? [`| ${b.table.head.join(' | ')} |`, `| ${b.table.head.map(() => '---').join(' | ')} |`, ...b.table.rows.map((r) => `| ${r.map(md).join(' | ')} |`)].join('\n')
+    : block(b);
+const appPages = APP_PAGES.map((p) => [
+  `## Perfect Currency Converter: ${p.name}`,
+  `URL: ${SITE}/${p.slug}`,
+  '',
+  p.intro,
+  '',
+  ...p.content.map(appBlock).flatMap((t) => [t, '']),
+].join('\n'));
+
 const posts = BLOG_POSTS.map((p) => [
   `## ${p.title}`,
   `URL: ${SITE}/blog/${p.slug} · Published: ${p.date} · Category: ${p.category}`,
@@ -106,6 +121,8 @@ ${services.join('\n\n')}
 # Shopify apps
 
 ${shopifyApps.join('\n\n')}
+
+${appPages.join('\n\n')}
 
 # Guides
 

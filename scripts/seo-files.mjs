@@ -53,14 +53,14 @@ try { siteUpdated = execSync('git log -1 --format=%cs', { encoding: 'utf8' }).tr
 const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.date]));
 const rules = [
   [/^\/$/, '1.0', 'weekly'],
-  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|shopify-apps|service|portfolio)$/, '0.9', 'monthly'],
+  [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|shopify-apps|currency-converter-features|currency-converter-pricing|currency-converter-setup-guide|currency-converter-faq|service|portfolio)$/, '0.9', 'monthly'],
   [/^\/(contact|blog\/)$/, '0.8', 'weekly'],
   [/^\/blog\//, '0.7', 'monthly'],
   [/^\/(about|client-reviews|careers)$/, '0.6', 'monthly'],
   [/./, '0.3', 'yearly'],
 ];
 const order = (p) => rules.findIndex(([re]) => re.test(p));
-const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-uk', '/shopify-development-usa', '/shopify-development-kuwait', '/mobile-app-development', '/shopify-apps', '/service', '/portfolio'];
+const first = ['/', '/shopify-development', '/shopify-scripts-to-functions-migration', '/shopify-migration', '/shopify-seo-services', '/shopify-speed-optimization', '/shopify-conversion-optimization', '/shopify-development-uk', '/shopify-development-usa', '/shopify-development-kuwait', '/mobile-app-development', '/shopify-apps', '/currency-converter-features', '/currency-converter-pricing', '/currency-converter-setup-guide', '/currency-converter-faq', '/service', '/portfolio'];
 const rank = (p) => (first.includes(p) ? first.indexOf(p) : first.length + order(p));
 pages.sort((a, b) => rank(a) - rank(b) || (postDate[b] || '').localeCompare(postDate[a] || '') || a.localeCompare(b));
 
@@ -153,7 +153,12 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 - [All services](${SITE}/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
 
 ## Shopify apps
-- [Perfect Currency Converter](${SITE}/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
+- [Perfect Currency Converter](${SITE}/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter Formerly called Perfect Geo Currency. Free Basic plan (up to 3 currencies); Elite $9.99/month or $95/year with a 7-day free trial.
+  - [Features](${SITE}/currency-converter-features): every feature and the plan it needs.
+  - [Pricing](${SITE}/currency-converter-pricing): the free Basic plan and Elite.
+  - [Setup guide](${SITE}/currency-converter-setup-guide): add a currency switcher to Shopify step by step.
+  - [FAQ](${SITE}/currency-converter-faq): paying in local currency, Shopify Payments, Shopify Markets, exchange rates, themes and speed.
+  - [Changelog](https://currency.perfictus.com/changelog) · [Privacy policy](https://currency.perfictus.com/privacy)
 
 ## Company
 - [Portfolio](${SITE}/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).

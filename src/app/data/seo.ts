@@ -2,6 +2,7 @@ import { BLOG_AUTHOR, BlogPost } from './blog';
 import { ServicePage } from './service-pages';
 import { LegalPage } from './legal';
 import { SHOPIFY_APPS } from './shopify-apps';
+import { APP_PAGES, APP_PAGE_SLUGS, AppPage, CURRENCY_APP, CURRENCY_FAQS, CURRENCY_PLANS, CURRENCY_SETUP_STEPS } from './currency-converter';
 
 // Search-engine text for each page: <title>, meta description and the canonical path.
 // Shown in Google results and in link previews (WhatsApp, LinkedIn, Facebook, X).
@@ -276,26 +277,94 @@ export function servicePageSeo(page: ServicePage, seo: PageSeo): PageSeo {
 }
 
 
+// Perfect Currency Converter as one entity (same @id on every page about it), with its plans as offers.
+export const CURRENCY_APP_ID = SITE.url + '/shopify-apps#perfect-currency-converter';
+export function currencyAppSchema(): object {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': CURRENCY_APP_ID,
+    name: CURRENCY_APP.name,
+    alternateName: CURRENCY_APP.formerName,
+    description:
+      'Shopify app that shows each shopper prices in their local currency, with automatic currency detection by country, a currency switcher with flags and country pricing through Shopify Markets.',
+    applicationCategory: 'BusinessApplication',
+    applicationSubCategory: 'Currency converter',
+    operatingSystem: 'Shopify',
+    image: `${SITE.url}/${CURRENCY_APP.icon}`,
+    screenshot: `${SITE.url}/${CURRENCY_APP.image}`,
+    url: SITE.url + '/shopify-apps',
+    installUrl: CURRENCY_APP.listing,
+    sameAs: [CURRENCY_APP.listing],
+    releaseNotes: CURRENCY_APP.changelog,
+    featureList: [
+      'Automatic currency by location',
+      'Currency switcher with flags',
+      'Shopify Markets integration',
+      'Create markets and catalogs',
+      'Country pricing',
+      'Price rounding and custom exchange rates',
+      'Estimated prices at daily exchange rates',
+      'Currency and country analytics',
+    ],
+    offers: CURRENCY_PLANS.map((p) => ({
+      '@type': 'Offer',
+      name: p.name,
+      price: p.price,
+      priceCurrency: 'USD',
+      ...(p.period
+        ? { priceSpecification: { '@type': 'UnitPriceSpecification', price: p.price, priceCurrency: 'USD', billingDuration: 1, unitCode: p.period === 'year' ? 'ANN' : 'MON' } }
+        : {}),
+      url: CURRENCY_APP.listing,
+    })),
+    publisher: { '@id': SITE.url + '/#organization' },
+  };
+}
+
+// SEO for a Perfect Currency Converter page (features, pricing, setup guide, FAQ).
+export function appPageSeo(page: AppPage): PageSeo {
+  const url = `${SITE.url}/${page.slug}`;
+  const extra =
+    page.slug === APP_PAGE_SLUGS.faq
+      ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: CURRENCY_FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]
+      : page.slug === APP_PAGE_SLUGS.setup
+        ? [{
+            '@context': 'https://schema.org',
+            '@type': 'HowTo',
+            name: 'How to add a currency switcher to a Shopify store',
+            description: page.description,
+            totalTime: 'PT10M',
+            tool: [{ '@type': 'HowToTool', name: CURRENCY_APP.name }],
+            step: CURRENCY_SETUP_STEPS.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: plain(s.text) })),
+          }]
+        : [currencyAppSchema()];
+  return {
+    title: page.seoTitle,
+    description: page.description,
+    path: '/' + page.slug,
+    image: `${SITE.url}/${CURRENCY_APP.image}`,
+    schema: [
+      ...extra,
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+          { '@type': 'ListItem', position: 2, name: 'Shopify Apps', item: SITE.url + '/shopify-apps' },
+          { '@type': 'ListItem', position: 3, name: page.name, item: url },
+        ],
+      },
+    ],
+  };
+}
+
 // SEO + app and FAQ structured data for the Shopify Apps page.
 export function shopifyAppsSeo(): PageSeo {
-  const url = SITE.url + SEO.shopifyApps.path;
   return {
     ...SEO.shopifyApps,
+    image: `${SITE.url}/${CURRENCY_APP.image}`,
     schema: [
-      ...SHOPIFY_APPS.map((a) => ({
-        '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: a.name,
-        description: a.desc,
-        applicationCategory: 'BusinessApplication',
-        operatingSystem: 'Shopify',
-        image: `${SITE.url}/${a.icon}`,
-        url,
-        installUrl: a.url,
-        sameAs: a.url,
-        featureList: a.uses.map((u) => u.title),
-        publisher: { '@id': SITE.url + '/#organization' },
-      })),
+      currencyAppSchema(),
       {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',

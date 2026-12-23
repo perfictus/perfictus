@@ -1,0 +1,83 @@
+<ng-template #text let-ps>@for (part of ps; track $index) {@if (part.link?.startsWith('https://')) {<a [href]="part.link" target="_blank" rel="noopener">{{ part.text }}</a>} @else if (part.link) {<a [routerLink]="part.link">{{ part.text }}</a>} @else if (part.bold) {<strong>{{ part.text }}</strong>} @else {<span>{{ part.text }}</span>}}</ng-template>
+
+<section class="pf-page-hero">
+    <div class="pf-grid-bg"></div>
+    <div class="pf-blob pf-blob--green"></div>
+    <div class="container position-relative">
+        <span class="pf-eyebrow">{{ app.name }}</span>
+        <h1>{{ page.title }} <span class="pf-gradient-text">{{ page.highlight }}</span></h1>
+        <p class="pf-lead mx-auto">{{ page.intro }}</p>
+        <div class="pf-hero-actions justify-content-center">
+            <a [href]="app.listing" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> Install free on Shopify</a>
+            <a routerLink="/contact" class="pf-btn pf-btn--ghost">Get Setup Help</a>
+        </div>
+        <nav class="pf-crumbs" aria-label="Breadcrumb">
+            <a routerLink="/">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a routerLink="/shopify-apps">Shopify Apps</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>{{ page.name }}</span>
+        </nav>
+    </div>
+</section>
+
+<div class="container">
+    <div class="pf-article-body">
+        <nav class="pf-app-tabs" aria-label="Perfect Currency Converter pages">
+            @for (l of links; track l.link) {
+            <a [routerLink]="l.link" [class.is-active]="l.link === current" [attr.aria-current]="l.link === current ? 'page' : null">{{ l.title }}</a>
+            }
+        </nav>
+
+        <p class="pf-article-lead">{{ page.description }}</p>
+
+        @for (block of blocks; track $index) {
+        @switch (block.kind) {
+        @case ('table') {
+        <div class="pf-app-table">
+            <table>
+                <thead><tr>@for (h of asTable(block).head; track $index) {<th scope="col">{{ h }}</th>}</tr></thead>
+                <tbody>
+                    @for (row of asTable(block).rows; track $index) {
+                    <tr>
+                        @for (cell of row; track $index) {
+                        @if ($first) {<th scope="row"><ng-container *ngTemplateOutlet="text; context: { $implicit: cell }" /></th>}
+                        @else {<td><ng-container *ngTemplateOutlet="text; context: { $implicit: cell }" /></td>}
+                        }
+                    </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+        }
+        @case ('h2') {<h2><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h2>}
+        @case ('h3') {<h3><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h3>}
+        @case ('p') {<p><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>}
+        @case ('tip') {
+        <aside class="pf-article-tip"><i class="fa-solid fa-lightbulb"></i>
+            <p><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>
+        </aside>
+        }
+        @case ('ul') {
+        <ul>@for (item of asText(block).items; track $index) {<li><ng-container *ngTemplateOutlet="text; context: { $implicit: item }" /></li>}</ul>
+        }
+        @case ('ol') {
+        <ol>@for (item of asText(block).items; track $index) {<li><ng-container *ngTemplateOutlet="text; context: { $implicit: item }" /></li>}</ol>
+        }
+        }
+        }
+
+        <h2>Guides</h2>
+        <ul>
+            @for (g of guides; track g.link) {<li><a [routerLink]="g.link">{{ g.title }}</a></li>}
+        </ul>
+
+        <div class="pf-article-cta">
+            <div>
+                <h2>Show every shopper their own currency</h2>
+                <p>{{ app.name }} is free on every Shopify plan. Need help with Shopify Markets or your theme? Our team built the app and can set it up for you.</p>
+            </div>
+            <a [href]="app.listing" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> Install free</a>
+        </div>
+    </div>
+</div>

@@ -4,6 +4,7 @@ import { BreadcrumbComponent } from '../../../components/breadcrumb/breadcrumb.c
 import { BLOG_POSTS } from '../../../data/blog';
 import { LEGAL_PAGES } from '../../../data/legal';
 import { SERVICE_PAGES } from '../../../data/service-pages';
+import { APP_LINKS } from '../../../data/currency-converter';
 
 // Human-readable sitemap: every page on the site, grouped.
 @Component({
@@ -32,6 +33,11 @@ export class SitemapPageComponent {
       title: 'Services',
       icon: 'fa-solid fa-layer-group',
       links: SERVICE_PAGES.map((p) => ({ title: p.name, link: '/' + p.slug })),
+    },
+    {
+      title: 'Perfect Currency Converter',
+      icon: 'fa-solid fa-coins',
+      links: APP_LINKS.map((l) => ({ title: l.title === 'Overview' ? 'Perfect Currency Converter' : `Perfect Currency Converter: ${l.title}`, link: l.link })),
     },
     {
       title: 'Blog Articles',

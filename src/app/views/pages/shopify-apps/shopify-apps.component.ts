@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SpotlightDirective } from '../../../directives/spotlight.directive';
 import { SHOPIFY_APPS } from '../../../data/shopify-apps';
+import { APP_LINKS } from '../../../data/currency-converter';
 
 interface Shopper { country: string; flag: string; price: string; skin: string; hair: string; shirt: string; style: 'short' | 'long' | 'bun'; }
 
@@ -13,6 +14,8 @@ interface Shopper { country: string; flag: string; price: string; skin: string; 
 export class ShopifyAppsComponent {
   apps = SHOPIFY_APPS;
   geo = SHOPIFY_APPS[0];
+  // features, pricing, setup guide and FAQ pages (the overview is this page)
+  appLinks = APP_LINKS.slice(1);
   openFaq: string | null = this.geo.faqs[0].q;
 
   // Animation: one store price, shown to six shoppers in their own currency (example prices).
