@@ -15,12 +15,12 @@ export interface ShopifyApp {
 
 export const SHOPIFY_APPS: ShopifyApp[] = [
   {
-    name: 'Perfictus Geo Currency',
-    tagline: 'Show every shopper prices in their own currency',
-    icon: 'assets/img/shopify-apps/perfictus-geo-currency.png',
+    name: 'Perfect Currency Converter',
+    tagline: 'Auto currency switcher that shows shoppers their local prices',
+    icon: 'assets/img/shopify-apps/perfect-currency-converter.png',
     url: 'https://apps.shopify.com/geo-currency-converter',
     category: 'Currency and translation',
-    desc: 'Perfictus Geo Currency detects where each shopper is and shows your prices in their currency through Shopify Markets. Shoppers can also pick a currency themselves from a flag switcher, without leaving the page.',
+    desc: 'Perfect Currency Converter detects where each shopper is and shows your prices in their currency through Shopify Markets. Shoppers can also pick a currency themselves from a flag switcher, without leaving the page.',
     uses: [
       { icon: 'fa-solid fa-location-crosshairs', title: 'Detect the Country', desc: 'See which country each shopper is visiting from and show their local currency automatically.' },
       { icon: 'fa-solid fa-flag', title: 'Switch With a Flag', desc: 'Add a flag dropdown to your header or a floating button, so shoppers can change currency on the same page.' },
@@ -30,13 +30,13 @@ export const SHOPIFY_APPS: ShopifyApp[] = [
       { icon: 'fa-solid fa-chart-pie', title: 'Track Every Currency', desc: 'See which countries and currencies bring your sales and how well each one converts.' },
     ],
     steps: [
-      { title: 'Add the App', desc: 'Install Perfictus Geo Currency on your store from the Shopify App Store.' },
+      { title: 'Add the App', desc: 'Install Perfect Currency Converter on your store from the Shopify App Store.' },
       { title: 'Choose Countries', desc: 'Pick the countries and currencies you sell in, and set custom prices where you want them.' },
       { title: 'Place the Switcher', desc: 'Put the flag switcher in your header or as a floating button, in your own colours.' },
       { title: 'Sell Worldwide', desc: 'Shoppers see prices in their own currency, and you see which countries buy.' },
     ],
     faqs: [
-      { q: 'What does Perfictus Geo Currency do?', a: 'It is a Shopify app that detects each shopper’s country and shows your store’s prices in their local currency through Shopify Markets. Shoppers can also change currency from a flag switcher without leaving the page.' },
+      { q: 'What does Perfect Currency Converter do?', a: 'It is a Shopify app that detects each shopper’s country and shows your store’s prices in their local currency through Shopify Markets. Shoppers can also change currency from a flag switcher without leaving the page.' },
       { q: 'Can I set a different price for each country?', a: 'Yes. You can create markets and catalogs with custom amounts for each country, instead of relying only on a converted price.' },
       { q: 'Will shoppers pay in their own currency at checkout?', a: 'If your store’s checkout supports local currencies through Shopify Markets, yes. If it doesn’t, the app can show estimated local prices with a clear note that checkout stays in your store currency.' },
       { q: 'Can Perfictus help me set it up?', a: 'Yes. Perfictus built the app and is a Shopify Partner, so our team can help you with setup, Shopify Markets and matching the switcher to your theme. Contact us to get started.' },

@@ -153,7 +153,7 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
 - [All services](${SITE}/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
 
 ## Shopify apps
-- [Perfictus Geo Currency](${SITE}/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
+- [Perfect Currency Converter](${SITE}/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
 
 ## Company
 - [Portfolio](${SITE}/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).

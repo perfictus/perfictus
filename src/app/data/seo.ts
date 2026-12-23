@@ -42,9 +42,9 @@ export const SEO = {
   },
   shopifyApps: {
     crumb: 'Shopify Apps',
-    title: 'Shopify Apps by Perfictus – Geo Currency Converter',
+    title: 'Perfect Currency Converter – Shopify App by Perfictus',
     description:
-      'Perfictus Geo Currency is a Shopify app that detects each shopper’s country and shows prices in their own currency, with a flag switcher and country prices.',
+      'Perfect Currency Converter is a Shopify app that detects each shopper’s country and shows prices in their own currency, with a flag switcher and country prices.',
     path: '/shopify-apps',
   },
   portfolio: {
