@@ -6,7 +6,23 @@
     <atom:link href="https://perfictus.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Shopify development, Shopify SEO, e-commerce growth and mobile app guides from the Perfictus team.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Shopify Currency Converter Without Shopify Payments: What Works</title>
+      <link>https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments</link>
+      <guid isPermaLink="true">https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments</guid>
+      <description>Can’t use Shopify Payments? You can still show shoppers estimated prices in their currency on Shopify. What works, what doesn’t, and how to set it up honestly.</description>
+      <category>Global Selling</category>
+      <pubDate>Thu, 24 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automatic Currency by Location on Shopify: How It Works</title>
+      <link>https://perfictus.com/blog/automatic-currency-by-location-shopify</link>
+      <guid isPermaLink="true">https://perfictus.com/blog/automatic-currency-by-location-shopify</guid>
+      <description>Show each shopper their local currency on their first visit to your Shopify store. How geolocation currency switching works, how to set it up, and good practice.</description>
+      <category>Global Selling</category>
+      <pubDate>Thu, 24 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Show Prices in Local Currency on Shopify (Meet Perfect Currency Converter)</title>
       <link>https://perfictus.com/blog/show-local-currency-prices-shopify</link>

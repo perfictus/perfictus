@@ -26,7 +26,12 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
 - [All services](https://perfictus.com/service): also SEO, digital marketing, marketplace and aggregator setup, remote developers, graphic design and video editing.
 
 ## Shopify apps
-- [Perfect Currency Converter](https://perfictus.com/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter
+- [Perfect Currency Converter](https://perfictus.com/shopify-apps): Shopify app that detects each shopper's country and shows prices in their own currency through Shopify Markets, with a flag switcher, custom prices per country and currency analytics. Shopify App Store: https://apps.shopify.com/geo-currency-converter Formerly called Perfect Geo Currency. Free Basic plan (up to 3 currencies); Elite $9.99/month or $95/year with a 7-day free trial.
+  - [Features](https://perfictus.com/currency-converter-features): every feature and the plan it needs.
+  - [Pricing](https://perfictus.com/currency-converter-pricing): the free Basic plan and Elite.
+  - [Setup guide](https://perfictus.com/currency-converter-setup-guide): add a currency switcher to Shopify step by step.
+  - [FAQ](https://perfictus.com/currency-converter-faq): paying in local currency, Shopify Payments, Shopify Markets, exchange rates, themes and speed.
+  - [Changelog](https://currency.perfictus.com/changelog) · [Privacy policy](https://currency.perfictus.com/privacy)
 
 ## Company
 - [Portfolio](https://perfictus.com/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).
@@ -34,6 +39,8 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
 - [About](https://perfictus.com/about) · [Careers](https://perfictus.com/careers) · [Contact](https://perfictus.com/contact)
 
 ## Blog
+- [Shopify Currency Converter Without Shopify Payments: What Works](https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments): Can’t use Shopify Payments? You can still show shoppers estimated prices in their currency on Shopify. What works, what doesn’t, and how to set it up honestly.
+- [Automatic Currency by Location on Shopify: How It Works](https://perfictus.com/blog/automatic-currency-by-location-shopify): Show each shopper their local currency on their first visit to your Shopify store. How geolocation currency switching works, how to set it up, and good practice.
 - [How to Show Prices in Local Currency on Shopify (Meet Perfect Currency Converter)](https://perfictus.com/blog/show-local-currency-prices-shopify): Show international shoppers prices in their own currency on Shopify. How local currency works with Shopify Markets, and how our new app Perfect Currency Converter helps.
 - [How to Choose the Right Shopify Development Agency: 12 Questions to Ask](https://perfictus.com/blog/how-to-choose-shopify-development-agency): Hiring a Shopify agency? Ask these 12 questions about experience, process, pricing, SEO and support to find a partner who will actually grow your store.
 - [How Much Does a Shopify Store Cost? A Complete Pricing Guide](https://perfictus.com/blog/shopify-store-development-cost): What does it really cost to build a Shopify store? Plan fees, themes, apps, payments and development costs explained, with typical budgets for every stage.
