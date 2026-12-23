@@ -528,10 +528,10 @@ Everything Perfect Currency Converter does on your Shopify store, and the plan e
 
 - **No theme code to edit:** the app uses Shopify app embeds and blocks.
 - **Fast:** a small storefront script (under 10 KB) that loads from Shopify’s CDN and only contacts your own store.
-- **Private:** the app doesn’t look up or store shoppers’ IP addresses. See the [privacy policy](https://currency.perfictus.com/privacy).
+- **Private:** the app doesn’t look up or store shoppers’ IP addresses. See the [privacy policy](https://perfictus.com/currency-converter-privacy-policy).
 - **Free to try:** every feature is free on Shopify development stores.
 
-Compare plans on the [pricing page](https://perfictus.com/currency-converter-pricing), follow the [setup guide](https://perfictus.com/currency-converter-setup-guide) or read [what’s new](https://currency.perfictus.com/changelog).
+Compare plans on the [pricing page](https://perfictus.com/currency-converter-pricing), follow the [setup guide](https://perfictus.com/currency-converter-setup-guide) or read [what’s new](https://perfictus.com/currency-converter-changelog).
 
 
 ## Perfect Currency Converter: Pricing
@@ -665,6 +665,76 @@ Open Plan & Billing in the app. You can switch to Basic there at any time, and y
 #### Can Perfictus help me set it up?
 
 Yes. Perfictus built the app and is a Shopify Partner, so our team can help with Shopify Markets, country prices and matching the switcher to your theme.
+
+
+## Perfect Currency Converter: Changelog
+URL: https://perfictus.com/currency-converter-changelog
+
+What’s new in Perfect Currency Converter, newest first.
+
+### December 2026
+
+- The app’s features, pricing, setup guide, FAQ, changelog and privacy policy moved to perfictus.com.
+- The app moved to faster, dedicated hosting.
+- The app has a new name: Perfect Currency Converter. It was called Perfect Geo Currency, and before that Perfictus Geo Currency.
+- The Basic plan is now free for every store, with up to 3 currencies.
+- Development stores can use every Elite feature for free.
+- You can switch from Elite to Basic in Plan & Billing.
+- The switcher lists your store currency first and shows each currency’s own flag.
+- Country pricing warns you when a catalog and its market use different currencies.
+- Perfect Currency Converter is available on the [Shopify App Store](https://apps.shopify.com/geo-currency-converter).
+
+
+## Perfect Currency Converter: Privacy policy
+URL: https://perfictus.com/currency-converter-privacy-policy
+
+Privacy policy of the Perfect Currency Converter Shopify app. Updated 23 December 2026.
+
+Perfect Currency Converter (“the app”) is a Shopify app made by Perfictus that shows shoppers prices in their local currency. This policy explains what the app collects when a merchant installs it, how it is used, and how it is deleted. It covers the app only; the [Perfictus website privacy policy](https://perfictus.com/privacy-policy) covers perfictus.com.
+
+### Data from merchants
+
+- Your store’s Shopify domain and the access token Shopify issues when you install the app, so the app can work with your store.
+- Your app settings, currencies and switcher design. These are stored in your Shopify store as app data, not on our servers.
+- Your plan and billing status, which Shopify provides. Shopify handles all payments; we never see card details.
+
+### Data about your shoppers
+
+The app doesn’t store shoppers’ names, email addresses, phone numbers, postal addresses, IP addresses or order details.
+
+- **Anonymous currency events.** When shoppers use the currency switcher, the app records the event type (such as “switched currency”), the country and currency involved, how the switch happened (automatic, switcher or popup) and the time. These records can’t identify a person and are used only for your Analytics page.
+- **Country detection.** A shopper’s country comes from Shopify’s own storefront localization. The app doesn’t look up or store IP addresses.
+- **Browser storage.** The storefront script saves the shopper’s currency choice in the browser’s local storage so it’s remembered on their next visit. It sets no tracking cookies.
+- **Shopify analytics.** On the Elite plan, the Analytics page reads totals of sessions, orders and sales by country from Shopify’s reports when you open it. These totals aren’t stored, and the app never reads individual customer records.
+
+### How data is used
+
+Data is used only to provide the app’s features to the merchant who installed it. We don’t sell or rent data, use it for advertising, or share it with other merchants.
+
+### Service providers
+
+- **Hostinger** hosts the app and its database on a server in the United States. Data is sent over encrypted connections.
+- **ExchangeRate-API** provides daily exchange rates. Only a currency code is sent; no store or shopper data.
+- **tawk.to** powers the support chat inside the app. If you use it, your store name and domain and the messages you send are shared with tawk.to so we can help you.
+
+### Retention and deletion
+
+- Currency events are deleted automatically after 12 months.
+- You can delete all of your store’s currency events at any time from the app’s Settings page.
+- When you uninstall the app, your access token is deleted. Shopify then asks us to delete the rest of your store’s data, which we do automatically.
+- Because the app holds no personal data about individual shoppers, customer data and deletion requests sent through Shopify have nothing to return or remove.
+
+### Your rights
+
+You can ask us what data we hold about your store, or ask us to correct or delete it. Shoppers with questions about a store’s data should contact that store, which can reach us on their behalf.
+
+### Changes
+
+If this policy changes, we’ll update this page and the date above.
+
+### Contact
+
+Questions about privacy: **perfictus@gmail.com**
 
 
 # Guides

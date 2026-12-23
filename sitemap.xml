@@ -358,6 +358,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://perfictus.com/currency-converter-changelog</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://perfictus.com/currency-converter-privacy-policy</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://perfictus.com/modern-slavery-statement</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
