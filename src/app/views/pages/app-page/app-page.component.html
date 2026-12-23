@@ -31,6 +31,11 @@
 
         <p class="pf-article-lead">{{ page.description }}</p>
 
+        @if (showVideo) {
+        <h2>Watch the demo</h2>
+        <app-video [id]="app.video.id" [title]="app.video.title" />
+        }
+
         @for (block of blocks; track $index) {
         @switch (block.kind) {
         @case ('table') {
@@ -67,6 +72,7 @@
         }
         }
 
+        @if (!isLegal) {
         <h2>Guides</h2>
         <ul>
             @for (g of guides; track g.link) {<li><a [routerLink]="g.link">{{ g.title }}</a></li>}
@@ -79,5 +85,6 @@
             </div>
             <a [href]="app.listing" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> Install free</a>
         </div>
+        }
     </div>
 </div>

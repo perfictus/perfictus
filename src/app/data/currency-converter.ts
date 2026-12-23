@@ -9,13 +9,23 @@ export const CURRENCY_APP = {
   name: 'Perfect Currency Converter',
   formerName: 'Perfect Geo Currency',
   listing: 'https://apps.shopify.com/geo-currency-converter',
-  privacy: 'https://currency.perfictus.com/privacy',
-  changelog: 'https://currency.perfictus.com/changelog',
+  privacy: '/currency-converter-privacy-policy',
+  changelog: '/currency-converter-changelog',
+  contactEmail: 'perfictus@gmail.com',
   icon: 'assets/img/shopify-apps/perfect-currency-converter.png',
   image: 'assets/img/og/perfect-currency-converter.png',
   freeCurrencies: 3,
   trialDays: 7,
   updated: '2026-12-24',
+  privacyUpdated: '2026-12-23',
+  // Demo video on YouTube (recorded under the app's earlier name).
+  video: {
+    id: 'IzJxiGLEjY4',
+    title: 'Perfictus Geo Currency for Shopify: Show Every Shopper Their Local Currency',
+    description: 'A short demo of Perfect Currency Converter (then called Perfictus Geo Currency): automatic currency by location and a flag currency switcher on a Shopify store.',
+    uploadDate: '2026-11-09T01:54:30-08:00',
+    duration: 'PT3M31S',
+  },
 };
 
 const A = CURRENCY_APP;
@@ -104,6 +114,8 @@ export const APP_PAGE_SLUGS = {
   pricing: 'currency-converter-pricing',
   setup: 'currency-converter-setup-guide',
   faq: 'currency-converter-faq',
+  changelog: 'currency-converter-changelog',
+  privacy: 'currency-converter-privacy-policy',
 };
 const S = APP_PAGE_SLUGS;
 
@@ -143,7 +155,7 @@ export const APP_PAGES: AppPage[] = [
         `**Private:** the app doesn’t look up or store shoppers’ IP addresses. See the [privacy policy](${A.privacy}).`,
         '**Free to try:** every feature is free on Shopify development stores.',
       ] },
-      { p: `Compare plans on the [pricing page](${P(S.pricing)}), follow the [setup guide](${P(S.setup)}) or read [what’s new](${A.changelog}).` },
+      { p: `Compare plans on the [pricing page](${P(S.pricing)}), follow the [setup guide](${P(S.setup)}) or read [what’s new](${P(S.changelog)}).` },
     ],
   },
   {
@@ -190,6 +202,76 @@ export const APP_PAGES: AppPage[] = [
       'Answers about Perfect Currency Converter: paying in local currency, Shopify Payments, Shopify Markets, the free plan, exchange rates, themes and store speed.',
     intro: 'Short answers about currencies, checkout and plans in Perfect Currency Converter.',
     content: CURRENCY_FAQS.flatMap((f): AppBlock[] => [{ h3: f.q }, { p: f.a }]),
+  },
+  {
+    slug: S.changelog,
+    title: 'Currency Converter',
+    highlight: 'Changelog',
+    name: 'Changelog',
+    seoTitle: 'Perfect Currency Converter Changelog | Perfictus',
+    description: 'What’s new in Perfect Currency Converter, the currency converter and currency switcher app for Shopify.',
+    intro: 'What’s new in Perfect Currency Converter, newest first.',
+    content: [
+      { h2: 'December 2026' },
+      { ul: [
+        'The app’s features, pricing, setup guide, FAQ, changelog and privacy policy moved to perfictus.com.',
+        'The app moved to faster, dedicated hosting.',
+        'The app has a new name: Perfect Currency Converter. It was called Perfect Geo Currency, and before that Perfictus Geo Currency.',
+        `The Basic plan is now free for every store, with up to ${A.freeCurrencies} currencies.`,
+        'Development stores can use every Elite feature for free.',
+        'You can switch from Elite to Basic in Plan & Billing.',
+        'The switcher lists your store currency first and shows each currency’s own flag.',
+        'Country pricing warns you when a catalog and its market use different currencies.',
+        `Perfect Currency Converter is available on the [Shopify App Store](${A.listing}).`,
+      ] },
+    ],
+  },
+  {
+    slug: S.privacy,
+    title: 'Currency Converter',
+    highlight: 'Privacy Policy',
+    name: 'Privacy policy',
+    seoTitle: 'Perfect Currency Converter Privacy Policy | Perfictus',
+    description: 'How the Perfect Currency Converter Shopify app handles data: what it stores, what it never collects, and who processes it.',
+    intro: 'Privacy policy of the Perfect Currency Converter Shopify app. Updated 23 December 2026.',
+    content: [
+      { p: 'Perfect Currency Converter (“the app”) is a Shopify app made by Perfictus that shows shoppers prices in their local currency. This policy explains what the app collects when a merchant installs it, how it is used, and how it is deleted. It covers the app only; the [Perfictus website privacy policy](/privacy-policy) covers perfictus.com.' },
+      { h2: 'Data from merchants' },
+      { ul: [
+        'Your store’s Shopify domain and the access token Shopify issues when you install the app, so the app can work with your store.',
+        'Your app settings, currencies and switcher design. These are stored in your Shopify store as app data, not on our servers.',
+        'Your plan and billing status, which Shopify provides. Shopify handles all payments; we never see card details.',
+      ] },
+      { h2: 'Data about your shoppers' },
+      { p: 'The app doesn’t store shoppers’ names, email addresses, phone numbers, postal addresses, IP addresses or order details.' },
+      { ul: [
+        '**Anonymous currency events.** When shoppers use the currency switcher, the app records the event type (such as “switched currency”), the country and currency involved, how the switch happened (automatic, switcher or popup) and the time. These records can’t identify a person and are used only for your Analytics page.',
+        '**Country detection.** A shopper’s country comes from Shopify’s own storefront localization. The app doesn’t look up or store IP addresses.',
+        '**Browser storage.** The storefront script saves the shopper’s currency choice in the browser’s local storage so it’s remembered on their next visit. It sets no tracking cookies.',
+        '**Shopify analytics.** On the Elite plan, the Analytics page reads totals of sessions, orders and sales by country from Shopify’s reports when you open it. These totals aren’t stored, and the app never reads individual customer records.',
+      ] },
+      { h2: 'How data is used' },
+      { p: 'Data is used only to provide the app’s features to the merchant who installed it. We don’t sell or rent data, use it for advertising, or share it with other merchants.' },
+      { h2: 'Service providers' },
+      { ul: [
+        '**Hostinger** hosts the app and its database on a server in the United States. Data is sent over encrypted connections.',
+        '**ExchangeRate-API** provides daily exchange rates. Only a currency code is sent; no store or shopper data.',
+        '**tawk.to** powers the support chat inside the app. If you use it, your store name and domain and the messages you send are shared with tawk.to so we can help you.',
+      ] },
+      { h2: 'Retention and deletion' },
+      { ul: [
+        'Currency events are deleted automatically after 12 months.',
+        'You can delete all of your store’s currency events at any time from the app’s Settings page.',
+        'When you uninstall the app, your access token is deleted. Shopify then asks us to delete the rest of your store’s data, which we do automatically.',
+        'Because the app holds no personal data about individual shoppers, customer data and deletion requests sent through Shopify have nothing to return or remove.',
+      ] },
+      { h2: 'Your rights' },
+      { p: 'You can ask us what data we hold about your store, or ask us to correct or delete it. Shoppers with questions about a store’s data should contact that store, which can reach us on their behalf.' },
+      { h2: 'Changes' },
+      { p: 'If this policy changes, we’ll update this page and the date above.' },
+      { h2: 'Contact' },
+      { p: `Questions about privacy: **${A.contactEmail}**` },
+    ],
   },
 ];
 

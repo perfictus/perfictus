@@ -1,7 +1,8 @@
 import { NgTemplateOutlet } from '@angular/common';
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { APP_GUIDES, APP_LINKS, APP_PAGES, AppBlock, AppPage, CURRENCY_APP } from '../../../data/currency-converter';
+import { APP_GUIDES, APP_LINKS, APP_PAGES, APP_PAGE_SLUGS, AppBlock, AppPage, CURRENCY_APP } from '../../../data/currency-converter';
+import { VideoComponent } from '../../../components/video/video.component';
 import { TextPart, ViewBlock, parts, toViewBlock } from '../blog/blog-utils';
 
 type AppViewBlock = ViewBlock | { kind: 'table'; head: string[]; rows: TextPart[][][] };
@@ -9,7 +10,7 @@ type AppViewBlock = ViewBlock | { kind: 'table'; head: string[]; rows: TextPart[
 // Perfect Currency Converter pages: features, pricing, setup guide, FAQ (route data.slug picks the page).
 @Component({
   selector: 'app-app-page',
-  imports: [RouterLink, NgTemplateOutlet],
+  imports: [RouterLink, NgTemplateOutlet, VideoComponent],
   templateUrl: './app-page.component.html',
 })
 export class AppPageComponent {
@@ -23,6 +24,9 @@ export class AppPageComponent {
   links = APP_LINKS;
   guides = APP_GUIDES;
   current = '/' + this.page.slug;
+  showVideo = this.page.slug === APP_PAGE_SLUGS.setup || this.page.slug === APP_PAGE_SLUGS.features;
+  // the privacy policy is a plain legal page: no sales box or guides
+  isLegal = this.page.slug === APP_PAGE_SLUGS.privacy;
 
   asTable(b: AppViewBlock) {
     return b as Extract<AppViewBlock, { kind: 'table' }>;

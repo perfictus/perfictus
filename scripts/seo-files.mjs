@@ -158,7 +158,8 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
   - [Pricing](${SITE}/currency-converter-pricing): the free Basic plan and Elite.
   - [Setup guide](${SITE}/currency-converter-setup-guide): add a currency switcher to Shopify step by step.
   - [FAQ](${SITE}/currency-converter-faq): paying in local currency, Shopify Payments, Shopify Markets, exchange rates, themes and speed.
-  - [Changelog](https://currency.perfictus.com/changelog) · [Privacy policy](https://currency.perfictus.com/privacy)
+  - [Changelog](${SITE}/currency-converter-changelog) · [Privacy policy](${SITE}/currency-converter-privacy-policy)
+  - Demo video: https://www.youtube.com/watch?v=IzJxiGLEjY4
 
 ## Company
 - [Portfolio](${SITE}/portfolio): Shopify stores (Tingle Tots – India, Boba Tea – UK, The Mom Chic – USA) and the Yamama Asian Mart app (Kuwait).

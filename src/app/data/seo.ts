@@ -321,6 +321,24 @@ export function currencyAppSchema(): object {
   };
 }
 
+// The app's demo video, for Google video results.
+export function currencyVideoSchema(): object {
+  const v = CURRENCY_APP.video;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.title,
+    description: v.description,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`],
+    uploadDate: v.uploadDate,
+    duration: v.duration,
+    contentUrl: `https://www.youtube.com/watch?v=${v.id}`,
+    embedUrl: `https://www.youtube.com/embed/${v.id}`,
+    about: { '@id': CURRENCY_APP_ID },
+    publisher: { '@id': SITE.url + '/#organization' },
+  };
+}
+
 // SEO for a Perfect Currency Converter page (features, pricing, setup guide, FAQ).
 export function appPageSeo(page: AppPage): PageSeo {
   const url = `${SITE.url}/${page.slug}`;
@@ -337,7 +355,10 @@ export function appPageSeo(page: AppPage): PageSeo {
             tool: [{ '@type': 'HowToTool', name: CURRENCY_APP.name }],
             step: CURRENCY_SETUP_STEPS.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: plain(s.text) })),
           }]
-        : [currencyAppSchema()];
+        : page.slug === APP_PAGE_SLUGS.privacy || page.slug === APP_PAGE_SLUGS.changelog
+          ? []
+          : [currencyAppSchema()];
+  const video = page.slug === APP_PAGE_SLUGS.setup || page.slug === APP_PAGE_SLUGS.features ? [currencyVideoSchema()] : [];
   return {
     title: page.seoTitle,
     description: page.description,
@@ -345,6 +366,7 @@ export function appPageSeo(page: AppPage): PageSeo {
     image: `${SITE.url}/${CURRENCY_APP.image}`,
     schema: [
       ...extra,
+      ...video,
       {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
@@ -365,6 +387,7 @@ export function shopifyAppsSeo(): PageSeo {
     image: `${SITE.url}/${CURRENCY_APP.image}`,
     schema: [
       currencyAppSchema(),
+      currencyVideoSchema(),
       {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',

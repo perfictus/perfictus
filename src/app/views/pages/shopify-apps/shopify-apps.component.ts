@@ -2,13 +2,14 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SpotlightDirective } from '../../../directives/spotlight.directive';
 import { SHOPIFY_APPS } from '../../../data/shopify-apps';
-import { APP_LINKS } from '../../../data/currency-converter';
+import { APP_LINKS, CURRENCY_APP } from '../../../data/currency-converter';
+import { VideoComponent } from '../../../components/video/video.component';
 
 interface Shopper { country: string; flag: string; price: string; skin: string; hair: string; shirt: string; style: 'short' | 'long' | 'bun'; }
 
 @Component({
   selector: 'app-shopify-apps',
-  imports: [RouterLink, SpotlightDirective],
+  imports: [RouterLink, SpotlightDirective, VideoComponent],
   templateUrl: './shopify-apps.component.html',
 })
 export class ShopifyAppsComponent {
@@ -16,6 +17,7 @@ export class ShopifyAppsComponent {
   geo = SHOPIFY_APPS[0];
   // features, pricing, setup guide and FAQ pages (the overview is this page)
   appLinks = APP_LINKS.slice(1);
+  video = CURRENCY_APP.video;
   openFaq: string | null = this.geo.faqs[0].q;
 
   // Animation: one store price, shown to six shoppers in their own currency (example prices).

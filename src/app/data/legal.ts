@@ -4,7 +4,7 @@ import { BlogBlock } from './blog';
 // ({ h2 }, { p }, { ul }, …; wrap words in **double asterisks** for bold).
 // Update LEGAL_UPDATED whenever the wording changes.
 
-export const LEGAL_UPDATED = '2026-11-21';
+export const LEGAL_UPDATED = '2026-12-24';
 
 export const COMPANY = {
   name: 'Perfictus',
@@ -92,7 +92,7 @@ export const LEGAL_PAGES: LegalPage[] = [
       { p: 'We also save your choice (“pf-consent”) in your browser’s local storage so we do not ask again on every page. This is strictly necessary and contains no personal data.' },
       { h2: 'Third-party services' },
       { p: 'Some features rely on third-party services. These services may receive technical data such as your IP address, and may set their own cookies when you choose to use them:' },
-      { ul: ['**Google Fonts** delivers the typefaces used on our pages', '**Google Apps Script** receives the contact form when you press Submit', '**Google Calendar** opens when you book a free consultation', '**WhatsApp, Instagram and LinkedIn** open when you click their buttons', '**Apple App Store and Google Play** open when you click an app store link'] },
+      { ul: ['**Google Fonts** delivers the typefaces used on our pages', '**Google Apps Script** receives the contact form when you press Submit', '**Google Calendar** opens when you book a free consultation', '**YouTube** (privacy-enhanced mode) loads a video only when you press play on it', '**WhatsApp, Instagram and LinkedIn** open when you click their buttons', '**Apple App Store and Google Play** open when you click an app store link'] },
       { p: 'These cookies are controlled by the third party, not by us. Please read the cookie and privacy policies of Google, Meta (WhatsApp and Instagram), LinkedIn and Apple for details.' },
       { h2: 'Managing cookies' },
       { p: 'You can change your mind at any time with the **Cookie Settings** link in the footer of every page. Choosing “Decline” stops Google Analytics and removes its cookies. You can also block or delete cookies in your browser settings, or install the Google Analytics opt-out browser add-on. Blocking cookies will not stop any part of perfictus.com from working.' },
