@@ -505,6 +505,79 @@ Yes. Perfictus built the app and is a Shopify Partner, so our team can help you 
 
 # Guides
 
+## How to Show Prices in Local Currency on Shopify (Meet Perfect Currency Converter)
+URL: https://perfictus.com/blog/show-local-currency-prices-shopify · Published: 2026-12-23 · Category: Global Selling
+
+Shoppers abroad buy more confidently when they see prices in a currency they know. Here is how local currency works on Shopify, and our new app that makes it simple.
+
+When a shopper in London, Dubai or Tokyo lands on your store and sees prices only in your home currency, they have to stop and do the maths. Some will, but many simply leave. Showing each visitor prices in **their own currency** removes that step and makes your store feel local wherever they are.
+
+That is why we built **Perfect Currency Converter**, our new app on the [Shopify App Store](https://apps.shopify.com/geo-currency-converter). This guide explains how local currency works on Shopify, what the app does and how to set it up in a few steps.
+
+### Why local currency matters
+
+- **No mental maths:** shoppers see a price they understand straight away.
+- **More trust:** a store priced in the local currency feels like it was made for that country.
+- **Fewer surprises:** shoppers know roughly what they will pay before they reach checkout.
+- **Cleaner prices:** with country pricing you can show a neat £19.00 instead of an odd converted amount.
+
+### How local currency works on Shopify
+
+Shopify handles international selling through **Shopify Markets**. A market is a country or group of countries you sell to, each with its own currency, prices and settings. Whether shoppers can also **pay** in their own currency depends on your store’s payment setup.
+
+- **If your checkout supports local currencies,** shoppers browse and pay in their own currency.
+- **If it does not,** you can still show converted prices while browsing, with a clear note that checkout is in your store currency.
+
+> Tip: Not sure what your store supports? Check the currencies listed for each market in Settings → Markets, or ask us and we will check for you.
+
+### Meet Perfect Currency Converter
+
+Perfect Currency Converter is a Shopify app built by Perfictus that shows every shopper your prices in their local currency. Here is what it does:
+
+- **Detects the country** of each shopper and shows prices in their currency automatically.
+- **Adds a currency switcher with flags** to your header, or as a floating button, so shoppers can change currency without leaving the page.
+- **Creates markets and catalogs** with your own prices for each country.
+- **Shows converted prices** using daily exchange rates, with your own rounding and adjustments.
+- **Tracks results by country** in analytics: conversion, sales and currency switches.
+
+### How to set it up
+
+1. **Install the app** from the [Shopify App Store](https://apps.shopify.com/geo-currency-converter).
+2. **Choose your countries and currencies.** Pick the markets you sell to; the app works with Shopify Markets.
+3. **Set prices where you want them.** Leave converted prices on, or set your own price for key countries.
+4. **Place the switcher.** Add the flag switcher to your header or as a floating button, in your store’s colours.
+5. **Test it.** Switch between a few currencies on desktop and mobile and check product, collection and cart pages.
+6. **Watch the analytics.** See which countries visit, switch currency and buy, then adjust prices for the ones that matter most.
+
+### Tips for selling in many currencies
+
+- **Round your prices.** Use rounding so prices look intentional, such as €22.00 or ¥3,900.
+- **Set your own prices for your top countries.** Converted prices are fine for most markets, but your best markets deserve a deliberate price.
+- **Check shipping and taxes per market.** A good price can be undone by a surprise delivery charge at checkout.
+- **Keep the switcher easy to find on mobile,** where most international shoppers browse.
+- **Be clear about the checkout currency** if shoppers will pay in your store currency.
+
+### Frequently asked questions
+
+#### How do I show prices in local currency on Shopify?
+
+Set up Shopify Markets for the countries you sell to, then use an app such as Perfect Currency Converter to detect each shopper’s country, show their currency automatically and let them switch currency from a flag switcher.
+
+#### Will shoppers pay in their own currency?
+
+Yes, if your store’s checkout supports local currencies through Shopify Markets. If it does not, Perfect Currency Converter can show converted prices with a clear note that checkout stays in your store currency.
+
+#### Can I set a different price for each country?
+
+Yes. With Perfect Currency Converter you can create markets and catalogs and set your own price for each country, instead of relying only on exchange rates.
+
+#### Can Perfictus help me set it up?
+
+Yes. We built the app and we are a Shopify Partner, so we can help with Shopify Markets, country prices and matching the switcher to your theme.
+
+See the app in action on our [Shopify Apps page](https://perfictus.com/shopify-apps), install it from the [Shopify App Store](https://apps.shopify.com/geo-currency-converter), or [contact us](https://perfictus.com/contact) for help setting it up.
+
+
 ## How to Choose the Right Shopify Development Agency: 12 Questions to Ask
 URL: https://perfictus.com/blog/how-to-choose-shopify-development-agency · Published: 2026-12-15 · Category: Shopify Development
 
