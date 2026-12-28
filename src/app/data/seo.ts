@@ -96,9 +96,9 @@ export const SEO = {
     path: '/shopify-scripts-to-functions-migration',
   },
   shopifyMigration: {
-    title: 'Shopify Migration Services – Keep Your SEO | Perfictus',
+    title: 'Shopify Migration Services – SEO-Safe Migration | Perfictus',
     description:
-      'Migrate from WooCommerce, Magento, BigCommerce or Wix to Shopify with products, customers, orders and Google rankings intact. Free migration plan.',
+      'Shopify migration agency: move from WooCommerce, Magento, BigCommerce or Wix with products, customers and Google rankings intact. Free SEO migration plan.',
     path: '/shopify-migration',
   },
   shopifySeo: {
@@ -206,7 +206,7 @@ export function blogPostSeo(post: BlogPost): PageSeo {
         description: post.description,
         image: [image],
         datePublished: post.date,
-        dateModified: post.date,
+        dateModified: post.updated ?? post.date,
         articleSection: post.category,
         ...(post.about
           ? { about: { '@type': 'SoftwareApplication', name: post.about.name, url: post.about.url, ...(post.about.image ? { image: post.about.image } : {}), applicationCategory: 'BusinessApplication', operatingSystem: 'Shopify', publisher: { '@id': SITE.url + '/#organization' } } }

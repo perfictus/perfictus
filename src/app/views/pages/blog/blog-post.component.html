@@ -15,6 +15,7 @@
             <div class="pf-blog-meta pf-article-meta">
                 <span><i class="fa-regular fa-user"></i> {{ author }}</span>
                 <span><i class="fa-regular fa-calendar"></i> <time [attr.datetime]="post.date">{{ post.date | date: 'MMMM d, y' }}</time></span>
+                @if (post.updated) {<span><i class="fa-solid fa-rotate"></i> Updated <time [attr.datetime]="post.updated">{{ post.updated | date: 'MMMM d, y' }}</time></span>}
                 <span><i class="fa-regular fa-clock"></i> {{ minutes }} min read</span>
             </div>
             <div class="pf-article-banner">

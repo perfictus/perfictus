@@ -180,6 +180,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       paragraphs: [
         'A platform move is the riskiest moment for an online store. Lost URLs, missing redirects and broken product data can wipe out years of Google rankings overnight.',
         'Perfictus plans every migration around your traffic: we map every old URL, move your data, set up 301 redirects, and watch your rankings and sales after launch so problems are fixed in days, not months.',
+        'Every project is a full Shopify SEO migration, not just a data copy: we benchmark your rankings first, keep your titles, descriptions and content, and check Search Console until traffic has settled.',
       ],
       points: [
         'Products, variants, images and collections',
@@ -208,6 +209,8 @@ export const SERVICE_PAGES: ServicePage[] = [
       { q: 'Can you move my customers and order history?', a: 'Yes. We migrate customers, order history, products, variants, images, collections, reviews and blog posts. Customer passwords cannot be moved on any platform, so we set up a simple account activation email.' },
       { q: 'How long does a Shopify migration take?', a: 'Most migrations take 3–6 weeks, depending on the number of products, custom features and integrations. Your current store keeps running until the switch.' },
       { q: 'Will my store be offline during the move?', a: 'No. We build and test the new Shopify store in the background and switch the domain at a quiet time, usually with no noticeable downtime.' },
+      { q: 'Who can migrate my website to Shopify without losing SEO?', a: 'A Shopify Partner with migration and SEO experience. Perfictus is a Shopify Partner that handles the full SEO migration: benchmark, URL mapping, 301 redirects, titles and meta descriptions, launch checks and Search Console monitoring.' },
+      { q: 'Do you do a Shopify SEO migration audit before the move?', a: 'Yes. Every migration starts with an audit of the URLs and pages that earn your traffic and links, so nothing important is lost. You can request a free migration plan with your SEO risks, timeline and fixed price.' },
     ],
     audit: {
       title: 'Free',

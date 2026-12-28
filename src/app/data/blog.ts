@@ -23,6 +23,7 @@ export interface BlogPost {
   description: string;    // meta description (keep under ~160 characters)
   category: string;
   date: string;           // ISO date, e.g. 2026-11-18
+  updated?: string;       // ISO date of the last real update (shown on the page and to Google)
   icon: string;           // Font Awesome icon used on the banner
   banner: string;         // banner text: "Headline|Subline" (run: node scripts/make-blog-banners.mjs)
   excerpt: string;
@@ -611,58 +612,137 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'migrate-to-shopify-without-losing-seo',
-    banner: 'Migrate to Shopify|Keep your Google rankings',
-    title: 'Migrating to Shopify Without Losing SEO: A Step-by-Step Guide',
-    seoTitle: 'Migrate to Shopify Without Losing SEO: Step-by-Step',
+    banner: 'Shopify SEO Migration|Move without losing rankings',
+    title: 'Shopify SEO Migration: How to Move to Shopify Without Losing Rankings',
+    seoTitle: 'Shopify SEO Migration Checklist: Keep Your Rankings',
     description:
-      'Moving from WooCommerce, Magento or Wix to Shopify? Follow this step-by-step migration guide to keep your products, customers and Google rankings.',
+      'Will you lose SEO moving to Shopify? Not with a plan. This Shopify SEO migration checklist covers URL mapping, 301 redirects, data, launch and recovery.',
     category: 'Migration',
     date: '2026-10-06',
+    updated: '2026-12-28',
     icon: 'fa-solid fa-right-left',
     excerpt:
-      'Moving from WooCommerce, Magento or Wix to Shopify? Here is how to migrate products, customers and orders and keep your Google rankings.',
+      'Moving from WooCommerce, Magento, Wix or a custom platform? This step-by-step Shopify SEO migration checklist shows how to keep your Google rankings.',
     content: [
-      { p: 'Brands move to Shopify for reliability, speed, security and a huge app ecosystem. The biggest fear is losing the Google rankings you have built over years. With the right plan, you can migrate without a lasting drop in traffic.' },
-      { h2: 'Step 1: Benchmark before you move' },
+      { p: '**Short answer: you don’t have to lose SEO when you move to Shopify.** Rankings drop after a migration when old URLs break, content disappears or titles and descriptions are lost. If every old URL is redirected to its new Shopify page, your content and meta data are carried over and you check everything after launch, rankings usually settle within a few weeks.' },
+      { p: 'This guide is the checklist we use at Perfictus for Shopify SEO migrations from WooCommerce, Magento, BigCommerce, Wix and custom platforms. Follow it step by step, or [let our team handle the migration for you](/shopify-migration).' },
+
+      { h2: 'Why stores lose SEO when moving to Shopify' },
+      { p: 'Google ranks individual pages, not your whole website. When those pages move to new addresses and Google can’t find where they went, it treats them as gone. The most common causes are:' },
       { ul: [
-        'Export your top pages by traffic from Google Search Console and analytics.',
-        'Crawl your current site to list every URL, title and meta description.',
-        'Record current rankings for your most important keywords.',
+        '**Missing 301 redirects** from old URLs to new Shopify URLs. This is the cause of most traffic drops.',
+        '**Lost content:** detailed category and product text replaced by short or empty pages.',
+        '**Lost titles and meta descriptions** that were written for your best keywords.',
+        '**Broken internal links and images**, including image alt text.',
+        '**Changing everything at once:** platform, design, URLs, content and domain on the same day.',
       ] },
-      { h2: 'Step 2: Migrate your data' },
-      { p: 'Move **products, variants, images, collections, customers, orders, blog posts and pages**. Use Shopify’s import tools or a migration app, then check a sample of products by hand for missing images, variants or metafields.' },
-      { h2: 'Step 3: Map every old URL' },
-      { p: 'Shopify uses fixed URL patterns such as /products/, /collections/ and /pages/. Create a spreadsheet that maps each old URL to its new Shopify URL, then import the list into **URL redirects** so every old link returns a 301 redirect.' },
-      { tip: 'Redirects are the single most important step for SEO in a migration. Don’t launch without them.' },
+
+      { h2: 'What changes when you move to Shopify' },
+      { p: 'Shopify uses fixed URL patterns, so most of your addresses will change. You can choose the last part of each URL (the handle), but not the folder in front of it:' },
+      { ul: [
+        'Products: **/products/product-name**',
+        'Categories become collections: **/collections/collection-name**',
+        'Pages: **/pages/page-name**',
+        'Blog posts: **/blogs/blog-name/post-name**',
+      ] },
+      { p: 'The good news: Shopify creates your **sitemap.xml**, **robots.txt** and **canonical tags** automatically, serves every page over HTTPS, and is fast out of the box. Your job is to connect the old addresses to the new ones.' },
+      { tip: 'Keep the same handles where you can. If your old product URL ended in /blue-cotton-tee, use blue-cotton-tee as the Shopify handle too. It keeps URLs familiar and makes redirect mapping easier.' },
+
+      { h2: 'Step 1: Benchmark your SEO before you move' },
+      { p: 'You can only protect what you have measured. Before touching anything, record:' },
+      { ul: [
+        '**Top pages by traffic** from Google Search Console and Google Analytics (export at least the last 12 months).',
+        '**Every URL on your current site**, with its title, meta description and main heading, using a crawler.',
+        '**Pages other websites link to**, from the Links report in Search Console. These carry a lot of your authority.',
+        '**Rankings for your most important keywords**, so you can compare after launch.',
+      ] },
+
+      { h2: 'Step 2: Migrate your data (products, customers and content)' },
+      { p: 'Move everything that earns traffic or sales: **products, variants, images, collections, customers, order history, reviews, blog posts and pages**. Use Shopify’s CSV import, the Store Importer app or a dedicated migration tool, then check a sample by hand.' },
+      { ul: [
+        '**Products:** keep the full descriptions, all variants and every image with its **alt text**.',
+        '**Collections:** carry over the category description text, not just the product list.',
+        '**Customer accounts:** import names, emails, addresses and tags. Passwords can’t be moved between platforms on any system, so invite customers to activate their accounts or sign in with an email code.',
+        '**Order history:** import past orders so customers and your team still see them.',
+        '**Reviews:** move them with a reviews app that can import, so star ratings stay on product pages.',
+        '**Blog posts:** keep the same text, headings and images; they often bring a lot of search traffic.',
+      ] },
+
+      { h2: 'Step 3: Map every old URL to its new Shopify URL' },
+      { p: 'This is the most important step of any Shopify SEO migration. Build a spreadsheet with two columns: the old URL and the matching new Shopify URL.' },
+      { ol: [
+        'Start with your full crawl from Step 1 and add any URLs from Search Console that the crawl missed.',
+        'Match each old page to its **closest equivalent**: product to product, category to collection, article to article.',
+        'For pages that no longer exist, redirect to the most relevant collection or page, **not the home page**.',
+        'Import the list in Shopify admin under **URL redirects** (Content → Menus → View URL redirects) as a CSV with “Redirect from” and “Redirect to” columns.',
+      ] },
+      { tip: 'Every redirect should go straight to the final page in one hop. Chains (old URL → another old URL → new URL) slow Google down and waste authority.' },
+
       { h2: 'Step 4: Keep your on-page SEO' },
       { ul: [
-        'Carry over page titles, meta descriptions and headings for your top pages.',
-        'Keep valuable content; don’t replace detailed category text with a blank collection.',
-        'Recreate structured data, image alt text and internal links.',
+        'Copy the **title and meta description** of your important pages into each Shopify page’s “Search engine listing” section.',
+        'Keep the **main heading (H1)** and the body text of pages that rank.',
+        'Recreate **internal links** between related products, collections and articles.',
+        'Check your theme outputs **structured data** for products (price, availability, reviews) and breadcrumbs.',
+        'Test **page speed** on mobile; a slow theme or too many apps can undo the gains of a faster platform.',
       ] },
-      { h2: 'Step 5: Launch and monitor' },
-      { ol: [
-        'Point your domain to Shopify and confirm the primary domain.',
-        'Submit the new sitemap in Google Search Console.',
-        'Watch for crawl errors and 404s daily for the first two weeks.',
-        'Compare traffic and rankings with your benchmark.',
-      ] },
-      { h2: 'Migration mistakes to avoid' },
+
+      { h2: 'Step 5: Test before launch' },
       { ul: [
-        '**Launching without redirects**, the number one cause of lost traffic.',
-        '**Deleting old content** that was bringing in visitors.',
-        '**Changing everything at once:** design, URLs, content and domain on the same day.',
-        '**Forgetting images and alt text**, which matter for image search.',
-        '**Not testing on mobile** before going live.',
+        'Keep the new store **password-protected** until launch, so Google doesn’t index a half-built copy.',
+        'Test a sample of old URLs against your redirect list once the domain is connected (see Step 6).',
+        'Check products, collections, search, cart and checkout on mobile and desktop.',
+        'Make sure analytics and Search Console tracking are installed on the new store.',
       ] },
+
+      { h2: 'Step 6: Launch day checklist' },
+      { ol: [
+        'Connect your **existing domain** to Shopify and set it as the primary domain.',
+        '**Remove the store password** so Google can crawl the site.',
+        'Crawl your list of old URLs and confirm each one returns a **301 redirect** to the right page.',
+        'Submit your new **sitemap.xml** in Google Search Console and Bing Webmaster Tools.',
+        'Use **URL Inspection** in Search Console to request indexing for your most important pages.',
+      ] },
+
+      { h2: 'Step 7: Monitor and fix for the first 4–8 weeks' },
+      { ul: [
+        'Check the **Pages** report in Search Console for “Not found (404)” URLs and add redirects for any you missed.',
+        'Compare traffic, clicks and rankings against your benchmark every week.',
+        'Watch the pages that earned the most traffic before the move; fix those first if they drop.',
+        'Keep your old redirect list in place permanently. Don’t delete redirects later.',
+      ] },
+      { p: 'A small dip in the first weeks is common while Google processes the redirects. A well-planned migration usually recovers within a few weeks, and many stores grow afterwards thanks to faster pages.' },
+
+      { h2: 'Moving from Shopify Plus or selling in several countries' },
+      { p: 'If you sell in several countries or languages, for example across the GCC in Arabic and English, set up **Shopify Markets** with country or language folders. Shopify adds hreflang tags so each market’s pages show in the right country. Map the old language URLs to the matching new ones in your redirect list.' },
+
+      { h2: 'Shopify SEO migration mistakes to avoid' },
+      { ul: [
+        '**Launching without redirects**, or redirecting everything to the home page.',
+        '**Deleting old content** that was bringing in visitors.',
+        '**Leaving the store password on** after launch, which blocks Google.',
+        '**Changing domain and platform at the same time** unless you must.',
+        '**Forgetting images, alt text and blog posts.**',
+        '**Not checking Search Console** after launch, so lost pages go unnoticed.',
+      ] },
+
       { h2: 'Frequently asked questions' },
-      { h3: 'Will I lose my Google rankings when moving to Shopify?' },
-      { p: 'Some short-term movement is normal. With 301 redirects, preserved content and a fast new store, rankings usually recover within weeks and often improve.' },
-      { h3: 'Can I keep my existing domain?' },
+      { h3: 'Will I lose SEO if I move to Shopify?' },
+      { p: 'Not if the migration is planned properly. Rankings drop when old URLs break or content is lost. With a 301 redirect for every changed URL, your content and meta data carried over, and Search Console checks after launch, rankings usually recover within a few weeks.' },
+      { h3: 'How long does it take for rankings to recover after a Shopify migration?' },
+      { p: 'Most stores see rankings settle within 2 to 6 weeks, depending on the size of the site and how quickly Google re-crawls it. Submitting the new sitemap and requesting indexing for key pages helps.' },
+      { h3: 'Can I keep the same URLs on Shopify?' },
+      { p: 'Usually not exactly, because Shopify uses fixed folders like /products/ and /collections/. You can keep the same handle at the end of each URL and add 301 redirects from the old addresses.' },
+      { h3: 'How do I migrate product data and customer accounts without losing rankings?' },
+      { p: 'Import products with their full descriptions, images and alt text, keep the same handles where possible, and redirect every old product URL to its new one. Import customer details too; passwords can’t be moved, so customers activate their accounts or sign in with an email code. Customer data doesn’t affect rankings, but product and collection pages do.' },
+      { h3: 'Can I keep my domain when I move to Shopify?' },
       { p: 'Yes. You connect your existing domain to Shopify, so customers and search engines keep finding you at the same address.' },
-      { h3: 'Can customer passwords be migrated?' },
-      { p: 'Passwords can’t be copied between platforms for security reasons. Customer accounts can be imported and invited to activate them, or use Shopify’s customer accounts sign-in by email code.' },
-      { p: 'A small, short-term fluctuation is normal; a well-planned migration usually recovers quickly and then grows thanks to a faster store. Perfictus has migrated stores from WooCommerce, Magento, Wix and custom platforms with redirects and SEO handled end to end.' },
+      { h3: 'Do the same steps apply when moving away from Shopify?' },
+      { p: 'Yes. Whichever platform you move to, benchmark first, map every URL, add 301 redirects, keep your content and meta data, and monitor Search Console after launch.' },
+      { h3: 'Who can migrate my store to Shopify without losing SEO?' },
+      { p: 'A Shopify Partner with migration and SEO experience. Perfictus moves stores from WooCommerce, Magento, BigCommerce, Wix and custom platforms with full URL mapping, 301 redirects and post-launch monitoring. See our [Shopify migration service](/shopify-migration).' },
+
+      { p: 'Planning a move? Get a [free migration plan](/shopify-migration) with your SEO risks, timeline and a fixed price, read our [Shopify SEO guide](/blog/shopify-seo-guide-2026), or [contact us](/contact).' },
     ],
   },
   {

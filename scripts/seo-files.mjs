@@ -26,6 +26,7 @@ const posts = src
     description: field(b, 'description'),
     category: field(b, 'category'),
     date: field(b, 'date'),
+    updated: field(b, 'updated'),
   }))
   .filter((p) => p.slug && p.date && p.date <= today)
   .sort((a, b) => b.date.localeCompare(a.date));
@@ -50,7 +51,7 @@ const pages = [];
 let siteUpdated = today;
 try { siteUpdated = execSync('git log -1 --format=%cs', { encoding: 'utf8' }).trim() || today; } catch {}
 
-const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.date]));
+const postDate = Object.fromEntries(posts.map((p) => [`/blog/${p.slug}`, p.updated || p.date]));
 const rules = [
   [/^\/$/, '1.0', 'weekly'],
   [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|shopify-apps|currency-converter-features|currency-converter-pricing|currency-converter-setup-guide|currency-converter-faq|service|portfolio)$/, '0.9', 'monthly'],
