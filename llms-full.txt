@@ -22,6 +22,7 @@ High-converting Shopify and Shopify Plus stores, custom themes, apps and migrati
 
 Perfictus is a Shopify Partner agency. We design, build and grow Shopify stores that load fast, rank in Google and turn visitors into customers.
 Whether you are launching your first store, moving from WooCommerce, Magento or another platform, or scaling on Shopify Plus, one team handles design, development, SEO and launch.
+Starting a new ecommerce business? We set up your Shopify store from scratch, from the theme and products to payments, shipping and your domain, so you can launch in weeks and focus on selling.
 
 - Custom Shopify themes on Online Store 2.0
 - Shopify Plus, checkout and B2B setup
@@ -29,7 +30,7 @@ Whether you are launching your first store, moving from WooCommerce, Magento or 
 - Speed, Core Web Vitals and Shopify SEO
 
 ### Services
-- **Shopify Store Setup:** Complete store setup: theme, products, collections, payments, shipping, taxes, domains and apps, ready to sell from day one.
+- **Shopify Store Setup:** Complete store setup for new businesses: theme, products, collections, payments, shipping, taxes, domains and apps, ready to sell from day one.
 - **Custom Theme Development:** Pixel-perfect custom themes in Liquid with Online Store 2.0 sections and blocks, so your team can edit every page without code.
 - **Shopify Plus & Functions:** Checkout extensibility, Shopify Scripts to Shopify Functions migration, B2B, multiple markets and Shopify Flow automation for high-volume brands.
 - **Shopify Migration:** Move from WooCommerce, Magento, BigCommerce, Wix or custom platforms with products, customers, orders and 301 redirects intact.
@@ -51,11 +52,20 @@ Whether you are launching your first store, moving from WooCommerce, Magento or 
 Send us your store link. Within 48 hours we reply with a short, honest list of what is slowing your store down, hurting your Google rankings or losing sales, and how to fix it. No obligation.
 
 ### Frequently asked questions
+**Can you set up a new Shopify store for a new business?**
+Yes. We set up new Shopify stores from scratch for founders and new brands in any country: theme, products, payments, shipping, taxes, domain, apps and SEO basics, with training before launch.
+
+**Do I need a registered business before starting a Shopify store?**
+It depends on your country and payment provider. Many payment gateways ask for business or identity details before paying out. We check the requirements for your country during the free planning call.
+
 **How long does it take to build a Shopify store?**
 A store using a customised theme usually takes 2–4 weeks. A fully custom design with integrations or a migration usually takes 4–8 weeks, depending on the number of products and features.
 
 **Can you migrate my existing store to Shopify without losing SEO?**
 Yes. We move products, customers and orders, keep your URL structure where possible, add 301 redirects for every changed URL and check rankings after launch.
+
+**Can you build a custom Shopify app for my store?**
+Yes. We build custom Shopify apps for one store and public apps for the Shopify App Store, including ERP, 3PL and marketplace integrations, admin tools, Shopify Functions and checkout extensions. Our own app, Perfect Currency Converter, is live on the Shopify App Store.
 
 **Do you work with Shopify Plus?**
 Yes. We build and support Shopify Plus stores, including checkout extensibility, Shopify Functions, B2B, Shopify Markets and Shopify Flow automation.
@@ -745,6 +755,258 @@ Questions about privacy: **perfictus@gmail.com**
 
 
 # Guides
+
+## Custom Shopify App Development: A Guide for Store Owners
+URL: https://perfictus.com/blog/custom-shopify-app-development · Published: 2026-12-28 · Category: Shopify Development
+
+When the Shopify App Store doesn’t have what your business needs, a custom app can. Here is when to build one, how it works and what to plan for.
+
+**A custom Shopify app is software built for your store’s specific needs, such as connecting Shopify to your ERP or warehouse, automating work your team does by hand, or adding features no ready-made app offers.** If an existing app does the job well, use it. If not, a custom app can save time, cut monthly app fees and give you exactly the workflow you want.
+
+This guide explains when a custom app makes sense, what it can do, how development works and what to budget for. If you already know what you need, our team can [build your custom Shopify app](https://perfictus.com/shopify-development).
+
+### Custom apps vs public apps
+
+- **Public apps** are listed on the Shopify App Store and installed by many stores. They suit common needs like reviews, email or currency conversion.
+- **Custom apps** are built for one store or one company. They are not listed publicly and can work exactly the way your business does.
+- **Shopify Functions and extensions** are often part of an app: they change discounts, shipping, payments or checkout using Shopify’s own building blocks.
+
+We build both. Our own public app, [Perfect Currency Converter](https://perfictus.com/shopify-apps), is live on the Shopify App Store.
+
+### When do you need a custom Shopify app?
+
+- **Integrations:** sync orders, stock, prices and customers with your ERP, accounting software, warehouse (3PL), POS or marketplaces.
+- **Automation:** remove manual work like tagging orders, splitting shipments, creating invoices or updating stock from supplier files.
+- **Custom pricing and discounts:** tiered, bundle or customer-specific pricing that standard discounts can’t handle, using Shopify Functions.
+- **Checkout and order pages:** extra fields, delivery date pickers, upsells or messages using checkout UI extensions.
+- **B2B and wholesale:** custom approval flows, quotes, credit limits or company-specific catalogues.
+- **Admin tools:** dashboards, bulk editors or reports built for how your team works.
+- **Too many apps:** replace several paid apps with one app that does only what you need.
+
+> Tip: Before building, check the Shopify App Store and Shopify Flow. If an existing app or a Flow workflow covers 90% of your need, it is usually faster and cheaper.
+
+### What a custom Shopify app can do
+
+Custom apps use Shopify’s official APIs, so they can safely read and update almost everything in your store:
+
+- **Admin GraphQL API:** products, orders, customers, inventory, discounts and metafields.
+- **Webhooks:** react instantly when an order is placed, paid, fulfilled or refunded.
+- **Storefront API and theme app extensions:** add features to your storefront without editing theme code.
+- **Shopify Functions:** custom discounts, shipping, payment and cart rules that run inside Shopify.
+- **Checkout and customer account extensions:** add blocks to checkout, thank you and order status pages.
+- **Embedded admin pages:** your app’s screens appear inside Shopify admin, so your team doesn’t need another login.
+
+### How custom Shopify app development works
+
+1. **Discovery:** we map your current process, the systems involved and what the app must do.
+2. **Scope and quote:** a written specification with features, timeline and a fixed price.
+3. **Design:** screens and flows for your team, built with Shopify’s design system so they feel native.
+4. **Development:** built with Shopify CLI on a development store, using the latest API version.
+5. **Testing:** real orders and edge cases tested on a copy of your store before going live.
+6. **Launch:** installed on your store with monitoring and a handover guide.
+7. **Support:** updates when Shopify releases new API versions, plus improvements as your business grows.
+
+### How much does a custom Shopify app cost?
+
+Cost depends on scope. A small automation or a single Shopify Function is a modest project; a two-way ERP integration or a full public app is much larger. The main factors are:
+
+- The number of features and screens.
+- How many external systems the app connects to, and how good their APIs are.
+- Whether data syncs one way or both ways, and how often.
+- Hosting, monitoring and ongoing maintenance.
+
+A custom app often pays for itself by saving staff hours or replacing several monthly app subscriptions. See our [Shopify store cost guide](https://perfictus.com/blog/shopify-store-development-cost) for wider budgeting.
+
+### How long does it take?
+
+Simple apps and Shopify Functions usually take 1 to 3 weeks. Integrations with ERP or warehouse systems usually take 4 to 8 weeks, and public App Store apps take longer because they must pass Shopify’s app review.
+
+### Maintenance: what happens after launch
+
+Shopify releases a new API version every quarter, and older versions are retired over time. A well-built app is updated regularly so it keeps working. Plan for ongoing support, especially for integrations that run your daily orders.
+
+### How to choose a Shopify app developer
+
+- Look for a **Shopify Partner** with apps live on real stores or on the Shopify App Store.
+- Ask how they handle **API version updates**, security and data privacy.
+- Make sure **you own the code** and the app, or have a clear licence.
+- Get a **written scope and fixed quote** before work starts.
+
+More tips are in our guide on [how to choose a Shopify development agency](https://perfictus.com/blog/how-to-choose-shopify-development-agency).
+
+### Frequently asked questions
+
+#### What is the difference between a custom app and a public Shopify app?
+
+A public app is listed on the Shopify App Store for many stores to install. A custom app is built for one store or company, is not listed publicly, and works exactly the way that business needs.
+
+#### Do I need Shopify Plus for a custom app?
+
+No. Custom apps work on all Shopify plans. Some features, such as certain checkout customisations, are only available on Shopify Plus.
+
+#### Can a custom app connect Shopify to my ERP or warehouse?
+
+Yes. That is one of the most common uses. The app syncs orders, inventory, prices and fulfilment between Shopify and your other systems, often in real time using webhooks.
+
+#### Will a custom app slow down my store?
+
+Not if it is built well. Most custom app work runs in the background or inside Shopify admin, and storefront features use theme app extensions that load efficiently.
+
+#### Who owns the app and the code?
+
+Agree on this before you start. At Perfictus, custom apps built for your store are yours, with the code and documentation handed over.
+
+#### Can you publish our app on the Shopify App Store?
+
+Yes. We build public apps that meet Shopify’s App Store requirements and guide you through app review, as we did for our own Perfect Currency Converter app.
+
+Have an app idea or a process to automate? [Contact us](https://perfictus.com/contact) for a free consultation and a fixed quote, or see our [Shopify development services](https://perfictus.com/shopify-development).
+
+
+## How to Start a Shopify Store: A Step-by-Step Guide for New Businesses
+URL: https://perfictus.com/blog/how-to-start-a-shopify-store · Published: 2026-12-28 · Category: Shopify Development
+
+Everything you need to go from idea to your first order on Shopify: what to prepare, how to set up your store, and a launch checklist so nothing is missed.
+
+**To start a Shopify store, you choose what to sell, create a Shopify account, pick a theme, add your products, set up payments, shipping and taxes, connect a domain and test an order before launch.** Most new stores can go live in 2 to 4 weeks with a clear plan.
+
+This guide walks you through every step, whether you are launching your first brand, moving a shop from Instagram or a marketplace to your own website, or starting a new ecommerce business anywhere in the world. If you would rather have experts do it, our team can [set up your Shopify store for you](https://perfictus.com/shopify-development).
+
+### Why Shopify for a new online business?
+
+- **No coding needed:** you edit pages, products and menus in a visual editor.
+- **Everything in one place:** store, checkout, payments, orders, shipping and marketing tools.
+- **Sell anywhere:** online, on social media, on marketplaces and in person with Shopify POS.
+- **Grows with you:** start small and add apps, markets and Shopify Plus features later.
+- **Secure and fast:** hosting, SSL and security updates are included.
+
+### Step 1: Decide what you will sell and who will buy it
+
+Before you build anything, be clear about your product and your customer. A focused store converts far better than one that sells a little of everything.
+
+- **Your products:** your own products, handmade goods, digital downloads, print on demand or dropshipping.
+- **Your customer:** who they are, where they live and what problem your product solves for them.
+- **Your markets:** which countries you will ship to first. You can add more later.
+- **Your price:** cover product cost, shipping, payment fees and marketing, and still leave profit.
+
+> Tip: Test demand before you invest in stock: share your idea on social media, take pre-orders or start with a small first batch.
+
+### Step 2: Prepare your business basics
+
+Rules differ by country, so check what applies where you live and where you sell. Typically you will need:
+
+- **A business name** and a matching domain name (for example yourbrand.com).
+- **Business or identity details** for your payment provider, which many gateways ask for before paying out.
+- **A bank account** to receive payouts.
+- **Tax registration** if your country or your customers’ countries require it.
+- **A logo, brand colours** and good product photos.
+
+### Step 3: Create your Shopify account and choose a plan
+
+Sign up at Shopify, enter your store name and start with the free trial. Choose a plan once your store is ready to launch. Most new businesses start on a standard plan and upgrade when sales grow; plan prices differ by country, so check the current prices on Shopify’s pricing page. Our [Shopify store cost guide](https://perfictus.com/blog/shopify-store-development-cost) explains the full budget, including apps and design.
+
+### Step 4: Choose and customise your theme
+
+Your theme controls how your store looks. Start with a free or premium Online Store 2.0 theme, then customise it to your brand.
+
+- Pick a theme made for your type and number of products.
+- Add your logo, colours and fonts.
+- Build a clear **home page**: what you sell, why customers should trust you, and your best products.
+- Design for **mobile first**; most shoppers will visit on their phones.
+
+### Step 5: Add your products and collections
+
+- **Product titles** that say what the product is, in the words customers search for.
+- **Descriptions** that explain benefits, sizes, materials and care, not just features.
+- **Clear photos** from several angles, with alt text describing each image.
+- **Variants** for sizes and colours, with prices and stock levels.
+- **Collections** to group products, such as “New arrivals”, “Men” or “Gifts”.
+
+### Step 6: Create your key pages and policies
+
+New stores need to earn trust quickly. Add an **About** page with your story, a **Contact** page, an **FAQ**, and clear **shipping, returns, privacy and terms** policies. Shopify can generate policy templates; edit them so they match how you actually work.
+
+### Step 7: Set up payments
+
+Shopify Payments is the simplest option in the countries where it is available. Elsewhere, connect a supported third-party gateway for your region, and add wallets like PayPal, Apple Pay or Google Pay where possible. Offer the payment methods your customers already use, including cash on delivery in markets where shoppers expect it.
+
+### Step 8: Set up shipping and taxes
+
+- Create **shipping zones** for the countries you sell to, with flat, free or calculated rates.
+- Set clear **delivery times** and show them on product pages.
+- Turn on **tax collection** where you are registered, and check how prices are shown (with or without tax).
+- Selling abroad? Show prices in local currency so international shoppers buy with confidence. See our guide to [showing local currency prices on Shopify](https://perfictus.com/blog/show-local-currency-prices-shopify).
+
+### Step 9: Connect your domain and add essential apps
+
+Buy a domain through Shopify or connect one you already own. Then add only the apps you really need, such as reviews, email marketing and live chat. Too many apps slow your store down.
+
+### Step 10: Set up SEO and analytics
+
+- Write a unique **title and meta description** for your home page, collections and products.
+- Connect **Google Analytics** and **Google Search Console**, and submit your sitemap.
+- Set up **Google and Meta sales channels** if you plan to advertise or appear in Google Shopping.
+
+Our [Shopify SEO guide](https://perfictus.com/blog/shopify-seo-guide-2026) covers this in depth.
+
+### Step 11: Test everything before launch
+
+Place test orders with a real card or test mode, check order emails, try the store on several phones, and make sure shipping rates and taxes are correct. Ask a friend to buy something and tell you where they got stuck.
+
+### Shopify store launch checklist
+
+1. Products, prices, stock and photos checked.
+2. About, Contact, FAQ and all policy pages published.
+3. Payments, shipping rates and taxes tested with a real order.
+4. Domain connected and set as primary.
+5. Titles, meta descriptions, Google Analytics and Search Console set up.
+6. Store password removed and your plan selected.
+7. Launch announcement ready for social media, email and friends.
+
+### Step 12: Get your first sales
+
+- Tell your network first: friends, family, social media followers and local communities.
+- Post your products on Instagram, TikTok, Facebook and Pinterest with links to your store.
+- Collect emails with a welcome discount and send a launch email.
+- Ask your first customers for reviews; they build trust for everyone after them.
+- Start small paid ads only once your store converts visitors into buyers.
+
+### Should you build the store yourself or hire an expert?
+
+**Do it yourself** if you have a small catalogue, a simple setup and time to learn. **Hire a Shopify expert** if you want a custom design, have many products, sell in several countries, need integrations, or simply want to launch faster without mistakes. Our guide on [how to choose a Shopify development agency](https://perfictus.com/blog/how-to-choose-shopify-development-agency) explains what to look for.
+
+### Frequently asked questions
+
+#### How long does it take to start a Shopify store?
+
+A simple store can be ready in a few days. A professional store with a customised theme, products, payments and testing usually takes 2 to 4 weeks.
+
+#### How much does it cost to start a Shopify store?
+
+You pay a monthly Shopify plan, plus optional costs for a theme, apps, a domain and design help. See our [Shopify store cost guide](https://perfictus.com/blog/shopify-store-development-cost) for typical budgets.
+
+#### Do I need a registered business to start a Shopify store?
+
+Not always to build the store, but many payment providers ask for business or identity details before paying out, and tax rules depend on your country. Check local requirements before you launch.
+
+#### Can I start a Shopify store without inventory?
+
+Yes. You can sell with dropshipping, print on demand or digital products, so you don’t hold stock yourself. Margins are usually lower, so choose suppliers carefully.
+
+#### Do I need coding skills to use Shopify?
+
+No. You can build and run a Shopify store without code. Developers help when you want a custom design, special features or integrations.
+
+#### Can I sell internationally from day one?
+
+Yes. Shopify Markets lets you sell to several countries with local currencies, languages and shipping rates. Start with the countries you can ship to reliably and expand from there.
+
+#### Can someone set up my Shopify store for me?
+
+Yes. Perfictus is a Shopify Partner that sets up new Shopify stores for founders in any country, from theme and products to payments, shipping, domain and launch. See our [Shopify store setup service](https://perfictus.com/shopify-development).
+
+Ready to start? Get a [free launch plan](https://perfictus.com/contact) for your new store, or see what our [Shopify development](https://perfictus.com/shopify-development) team can build for you.
+
 
 ## Shopify Currency Converter Without Shopify Payments: What Works
 URL: https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments · Published: 2026-12-24 · Category: Global Selling

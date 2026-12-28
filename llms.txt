@@ -40,6 +40,8 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
 - [About](https://perfictus.com/about) · [Careers](https://perfictus.com/careers) · [Contact](https://perfictus.com/contact)
 
 ## Blog
+- [Custom Shopify App Development: A Guide for Store Owners](https://perfictus.com/blog/custom-shopify-app-development): Do you need a custom Shopify app? Learn when to build one, custom vs public apps, what they can do, the development process, costs, timelines and maintenance.
+- [How to Start a Shopify Store: A Step-by-Step Guide for New Businesses](https://perfictus.com/blog/how-to-start-a-shopify-store): Starting an online business? Learn how to start a Shopify store step by step: products, plan, theme, payments, shipping, domain, launch checklist and first sales.
 - [Shopify Currency Converter Without Shopify Payments: What Works](https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments): Can’t use Shopify Payments? You can still show shoppers estimated prices in their currency on Shopify. What works, what doesn’t, and how to set it up honestly.
 - [Automatic Currency by Location on Shopify: How It Works](https://perfictus.com/blog/automatic-currency-by-location-shopify): Show each shopper their local currency on their first visit to your Shopify store. How geolocation currency switching works, how to set it up, and good practice.
 - [How to Show Prices in Local Currency on Shopify (Meet Perfect Currency Converter)](https://perfictus.com/blog/show-local-currency-prices-shopify): Show international shoppers prices in their own currency on Shopify. How local currency works with Shopify Markets, and how our new app Perfect Currency Converter helps.

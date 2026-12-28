@@ -131,9 +131,11 @@
   </url>
   <url>
     <loc>https://perfictus.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/custom-shopify-app-development.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-start-a-shopify-store.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/automatic-currency-by-location-shopify.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/show-local-currency-prices-shopify.jpg</image:loc></image:image>
@@ -159,14 +161,34 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://perfictus.com/blog/custom-shopify-app-development</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/custom-shopify-app-development.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-start-a-shopify-store.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/automatic-currency-by-location-shopify.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://perfictus.com/blog/how-to-start-a-shopify-store</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-start-a-shopify-store.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/automatic-currency-by-location-shopify.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/show-local-currency-prices-shopify.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://perfictus.com/blog/migrate-to-shopify-without-losing-seo</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/automatic-currency-by-location-shopify.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/custom-shopify-app-development.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-start-a-shopify-store.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/automatic-currency-by-location-shopify</loc>
@@ -316,7 +338,7 @@
     <image:image><image:loc>https://perfictus.com/assets/img/blog/launch-shopify-store-kuwait-gcc.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/migrate-to-shopify-without-losing-seo.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/custom-shopify-app-development.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/blog/shopify-vs-shopify-plus-2026</loc>
@@ -324,9 +346,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-vs-shopify-plus-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/custom-shopify-app-development.jpg</image:loc></image:image>
+    <image:image><image:loc>https://perfictus.com/assets/img/blog/how-to-start-a-shopify-store.jpg</image:loc></image:image>
     <image:image><image:loc>https://perfictus.com/assets/img/blog/shopify-currency-converter-without-shopify-payments.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/automatic-currency-by-location-shopify.jpg</image:loc></image:image>
-    <image:image><image:loc>https://perfictus.com/assets/img/blog/show-local-currency-prices-shopify.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://perfictus.com/about</loc>

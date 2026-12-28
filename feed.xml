@@ -6,7 +6,23 @@
     <atom:link href="https://perfictus.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Shopify development, Shopify SEO, e-commerce growth and mobile app guides from the Perfictus team.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Custom Shopify App Development: A Guide for Store Owners</title>
+      <link>https://perfictus.com/blog/custom-shopify-app-development</link>
+      <guid isPermaLink="true">https://perfictus.com/blog/custom-shopify-app-development</guid>
+      <description>Do you need a custom Shopify app? Learn when to build one, custom vs public apps, what they can do, the development process, costs, timelines and maintenance.</description>
+      <category>Shopify Development</category>
+      <pubDate>Mon, 28 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Start a Shopify Store: A Step-by-Step Guide for New Businesses</title>
+      <link>https://perfictus.com/blog/how-to-start-a-shopify-store</link>
+      <guid isPermaLink="true">https://perfictus.com/blog/how-to-start-a-shopify-store</guid>
+      <description>Starting an online business? Learn how to start a Shopify store step by step: products, plan, theme, payments, shipping, domain, launch checklist and first sales.</description>
+      <category>Shopify Development</category>
+      <pubDate>Mon, 28 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Shopify Currency Converter Without Shopify Payments: What Works</title>
       <link>https://perfictus.com/blog/shopify-currency-converter-without-shopify-payments</link>
