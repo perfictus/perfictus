@@ -1,5 +1,6 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Component, PLATFORM_ID, inject, signal } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
 import { AbstractControl, FormBuilder, ReactiveFormsModule, ValidationErrors, Validators } from '@angular/forms';
 import { AsYouType, CountryCode, getCountries, getCountryCallingCode, parsePhoneNumberFromString } from 'libphonenumber-js';
 import { CONTACT, CONTACT_FORM, SERVICES } from '../../../../../data/site-content';
@@ -68,6 +69,8 @@ export class ContactFormComponent {
       const guess = TZ_COUNTRY[tz] ?? (tz.startsWith('America/') ? 'US' : undefined);
       if (guess) this.form.controls.country.setValue(guess);
     }
+    // Links like /contact?service=new-store pre-select the service.
+    if (inject(ActivatedRoute).snapshot.queryParamMap.get('service') === 'new-store') this.form.controls.service.setValue('New Shopify Store Setup');
   }
 
   get dial() {

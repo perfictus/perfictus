@@ -18,6 +18,8 @@ export interface ServicePage {
   packages?: { title: string; time: string; desc: string; points: string[]; featured?: boolean }[];
   // optional free-audit call to action shown before the FAQ
   audit?: { title: string; highlight: string; text: string; points: string[]; button: string };
+  // Optional section for founders starting a brand-new store
+  launch?: { eyebrow: string; title: string; highlight: string; text: string; items: { icon: string; title: string; desc: string }[]; guide: { title: string; link: string }; button: string };
   // optional links to guides on the blog
   guides?: { title: string; link: string }[];
   // countries for the Service schema (defaults to every market we serve)
@@ -46,6 +48,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       paragraphs: [
         'Perfictus is a Shopify Partner agency. We design, build and grow Shopify stores that load fast, rank in Google and turn visitors into customers.',
         'Whether you are launching your first store, moving from WooCommerce, Magento or another platform, or scaling on Shopify Plus, one team handles design, development, SEO and launch.',
+        'Starting a new ecommerce business? We set up your Shopify store from scratch, from the theme and products to payments, shipping and your domain, so you can launch in weeks and focus on selling.',
       ],
       points: [
         'Custom Shopify themes on Online Store 2.0',
@@ -55,11 +58,11 @@ export const SERVICE_PAGES: ServicePage[] = [
       ],
     },
     offers: [
-      { icon: 'fa-brands fa-shopify', title: 'Shopify Store Setup', desc: 'Complete store setup: theme, products, collections, payments, shipping, taxes, domains and apps, ready to sell from day one.' },
+      { icon: 'fa-brands fa-shopify', title: 'Shopify Store Setup', desc: 'Complete store setup for new businesses: theme, products, collections, payments, shipping, taxes, domains and apps, ready to sell from day one.', link: '/blog/how-to-start-a-shopify-store' },
       { icon: 'fa-solid fa-palette', title: 'Custom Theme Development', desc: 'Pixel-perfect custom themes in Liquid with Online Store 2.0 sections and blocks, so your team can edit every page without code.' },
       { icon: 'fa-solid fa-crown', title: 'Shopify Plus & Functions', desc: 'Checkout extensibility, Shopify Scripts to Shopify Functions migration, B2B, multiple markets and Shopify Flow automation for high-volume brands.', link: '/shopify-scripts-to-functions-migration' },
       { icon: 'fa-solid fa-right-left', title: 'Shopify Migration', desc: 'Move from WooCommerce, Magento, BigCommerce, Wix or custom platforms with products, customers, orders and 301 redirects intact.', link: '/shopify-migration' },
-      { icon: 'fa-solid fa-puzzle-piece', title: 'Custom Shopify Apps', desc: 'Private and public Shopify apps, Admin and Storefront GraphQL API integrations, ERP, 3PL and marketplace connections.' },
+      { icon: 'fa-solid fa-puzzle-piece', title: 'Custom Shopify Apps', desc: 'Private and public Shopify apps, Admin and Storefront GraphQL API integrations, ERP, 3PL and marketplace connections.', link: '/blog/custom-shopify-app-development' },
       { icon: 'fa-solid fa-gauge-high', title: 'Shopify SEO & Speed', desc: 'Technical Shopify SEO, structured data, Core Web Vitals and conversion rate optimisation to grow organic revenue.', link: '/shopify-seo-services' },
     ],
     process: [
@@ -69,9 +72,26 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'Launch & Grow', desc: 'Go live with SEO and analytics in place, then keep improving with data, CRO and marketing.' },
     ],
     work: 'projects',
+    launch: {
+      eyebrow: 'Starting a New Business?',
+      title: 'Launch Your New',
+      highlight: 'Shopify Store',
+      text: 'Have a product idea or a new brand but no store yet? We set up everything for you and hand over a store that is ready to take orders, with training so you can run it yourself. Founders in any country are welcome.',
+      items: [
+        { icon: 'fa-solid fa-lightbulb', title: 'Plan', desc: 'A free call to plan your store: what you sell, where you sell, which Shopify plan, payments and apps you need.' },
+        { icon: 'fa-solid fa-palette', title: 'Brand & Design', desc: 'A theme customised to your brand, with a home page, product pages, About and Contact pages that build trust.' },
+        { icon: 'fa-solid fa-box-open', title: 'Products & Payments', desc: 'Products, photos, collections, payment gateways, shipping rates, taxes and store policies set up correctly.' },
+        { icon: 'fa-solid fa-rocket', title: 'Launch & Training', desc: 'Domain connected, SEO basics, Google Analytics, test orders and a training video before you go live.' },
+      ],
+      guide: { title: 'Read our guide: how to start a Shopify store', link: '/blog/how-to-start-a-shopify-store' },
+      button: 'Get a Free Launch Plan',
+    },
     faqs: [
+      { q: 'Can you set up a new Shopify store for a new business?', a: 'Yes. We set up new Shopify stores from scratch for founders and new brands in any country: theme, products, payments, shipping, taxes, domain, apps and SEO basics, with training before launch.' },
+      { q: 'Do I need a registered business before starting a Shopify store?', a: 'It depends on your country and payment provider. Many payment gateways ask for business or identity details before paying out. We check the requirements for your country during the free planning call.' },
       { q: 'How long does it take to build a Shopify store?', a: 'A store using a customised theme usually takes 2–4 weeks. A fully custom design with integrations or a migration usually takes 4–8 weeks, depending on the number of products and features.' },
       { q: 'Can you migrate my existing store to Shopify without losing SEO?', a: 'Yes. We move products, customers and orders, keep your URL structure where possible, add 301 redirects for every changed URL and check rankings after launch.' },
+      { q: 'Can you build a custom Shopify app for my store?', a: 'Yes. We build custom Shopify apps for one store and public apps for the Shopify App Store, including ERP, 3PL and marketplace integrations, admin tools, Shopify Functions and checkout extensions. Our own app, Perfect Currency Converter, is live on the Shopify App Store.' },
       { q: 'Do you work with Shopify Plus?', a: 'Yes. We build and support Shopify Plus stores, including checkout extensibility, Shopify Functions, B2B, Shopify Markets and Shopify Flow automation.' },
       { q: 'Do you build Shopify stores for Kuwait and the GCC?', a: 'Yes. We set up Arabic and English storefronts, local currencies, GCC payment gateways and shipping, as well as stores for India, the UK and the USA.' },
       { q: 'How much does a Shopify store cost?', a: 'It depends on the design, number of products, apps and integrations. After a free 30-minute call we send a fixed, written quote within 24 hours, with no hidden costs and no hourly billing surprises.' },
@@ -105,7 +125,9 @@ export const SERVICE_PAGES: ServicePage[] = [
       button: 'Request My Free Audit',
     },
     guides: [
+      { title: 'How to start a Shopify store', link: '/blog/how-to-start-a-shopify-store' },
       { title: 'How much does a Shopify store cost?', link: '/blog/shopify-store-development-cost' },
+      { title: 'Custom Shopify app development guide', link: '/blog/custom-shopify-app-development' },
       { title: 'Migrate to Shopify without losing SEO', link: '/blog/migrate-to-shopify-without-losing-seo' },
       { title: 'Shopify speed and Core Web Vitals', link: '/blog/shopify-speed-optimization-core-web-vitals' },
       { title: 'Launching a Shopify store in Kuwait and the GCC', link: '/blog/launch-shopify-store-kuwait-gcc' },

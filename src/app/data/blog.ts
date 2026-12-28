@@ -800,6 +800,242 @@ const ALL_BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
+    slug: 'custom-shopify-app-development',
+    banner: 'Custom Shopify App Development|When you need one & how it works',
+    title: 'Custom Shopify App Development: A Guide for Store Owners',
+    seoTitle: 'Custom Shopify App Development: Process & Costs',
+    description:
+      'Do you need a custom Shopify app? Learn when to build one, custom vs public apps, what they can do, the development process, costs, timelines and maintenance.',
+    category: 'Shopify Development',
+    date: '2026-12-28',
+    icon: 'fa-solid fa-puzzle-piece',
+    excerpt:
+      'When the Shopify App Store doesn’t have what your business needs, a custom app can. Here is when to build one, how it works and what to plan for.',
+    content: [
+      { p: '**A custom Shopify app is software built for your store’s specific needs, such as connecting Shopify to your ERP or warehouse, automating work your team does by hand, or adding features no ready-made app offers.** If an existing app does the job well, use it. If not, a custom app can save time, cut monthly app fees and give you exactly the workflow you want.' },
+      { p: 'This guide explains when a custom app makes sense, what it can do, how development works and what to budget for. If you already know what you need, our team can [build your custom Shopify app](/shopify-development).' },
+
+      { h2: 'Custom apps vs public apps' },
+      { ul: [
+        '**Public apps** are listed on the Shopify App Store and installed by many stores. They suit common needs like reviews, email or currency conversion.',
+        '**Custom apps** are built for one store or one company. They are not listed publicly and can work exactly the way your business does.',
+        '**Shopify Functions and extensions** are often part of an app: they change discounts, shipping, payments or checkout using Shopify’s own building blocks.',
+      ] },
+      { p: 'We build both. Our own public app, [Perfect Currency Converter](/shopify-apps), is live on the Shopify App Store.' },
+
+      { h2: 'When do you need a custom Shopify app?' },
+      { ul: [
+        '**Integrations:** sync orders, stock, prices and customers with your ERP, accounting software, warehouse (3PL), POS or marketplaces.',
+        '**Automation:** remove manual work like tagging orders, splitting shipments, creating invoices or updating stock from supplier files.',
+        '**Custom pricing and discounts:** tiered, bundle or customer-specific pricing that standard discounts can’t handle, using Shopify Functions.',
+        '**Checkout and order pages:** extra fields, delivery date pickers, upsells or messages using checkout UI extensions.',
+        '**B2B and wholesale:** custom approval flows, quotes, credit limits or company-specific catalogues.',
+        '**Admin tools:** dashboards, bulk editors or reports built for how your team works.',
+        '**Too many apps:** replace several paid apps with one app that does only what you need.',
+      ] },
+      { tip: 'Before building, check the Shopify App Store and Shopify Flow. If an existing app or a Flow workflow covers 90% of your need, it is usually faster and cheaper.' },
+
+      { h2: 'What a custom Shopify app can do' },
+      { p: 'Custom apps use Shopify’s official APIs, so they can safely read and update almost everything in your store:' },
+      { ul: [
+        '**Admin GraphQL API:** products, orders, customers, inventory, discounts and metafields.',
+        '**Webhooks:** react instantly when an order is placed, paid, fulfilled or refunded.',
+        '**Storefront API and theme app extensions:** add features to your storefront without editing theme code.',
+        '**Shopify Functions:** custom discounts, shipping, payment and cart rules that run inside Shopify.',
+        '**Checkout and customer account extensions:** add blocks to checkout, thank you and order status pages.',
+        '**Embedded admin pages:** your app’s screens appear inside Shopify admin, so your team doesn’t need another login.',
+      ] },
+
+      { h2: 'How custom Shopify app development works' },
+      { ol: [
+        '**Discovery:** we map your current process, the systems involved and what the app must do.',
+        '**Scope and quote:** a written specification with features, timeline and a fixed price.',
+        '**Design:** screens and flows for your team, built with Shopify’s design system so they feel native.',
+        '**Development:** built with Shopify CLI on a development store, using the latest API version.',
+        '**Testing:** real orders and edge cases tested on a copy of your store before going live.',
+        '**Launch:** installed on your store with monitoring and a handover guide.',
+        '**Support:** updates when Shopify releases new API versions, plus improvements as your business grows.',
+      ] },
+
+      { h2: 'How much does a custom Shopify app cost?' },
+      { p: 'Cost depends on scope. A small automation or a single Shopify Function is a modest project; a two-way ERP integration or a full public app is much larger. The main factors are:' },
+      { ul: [
+        'The number of features and screens.',
+        'How many external systems the app connects to, and how good their APIs are.',
+        'Whether data syncs one way or both ways, and how often.',
+        'Hosting, monitoring and ongoing maintenance.',
+      ] },
+      { p: 'A custom app often pays for itself by saving staff hours or replacing several monthly app subscriptions. See our [Shopify store cost guide](/blog/shopify-store-development-cost) for wider budgeting.' },
+
+      { h2: 'How long does it take?' },
+      { p: 'Simple apps and Shopify Functions usually take 1 to 3 weeks. Integrations with ERP or warehouse systems usually take 4 to 8 weeks, and public App Store apps take longer because they must pass Shopify’s app review.' },
+
+      { h2: 'Maintenance: what happens after launch' },
+      { p: 'Shopify releases a new API version every quarter, and older versions are retired over time. A well-built app is updated regularly so it keeps working. Plan for ongoing support, especially for integrations that run your daily orders.' },
+
+      { h2: 'How to choose a Shopify app developer' },
+      { ul: [
+        'Look for a **Shopify Partner** with apps live on real stores or on the Shopify App Store.',
+        'Ask how they handle **API version updates**, security and data privacy.',
+        'Make sure **you own the code** and the app, or have a clear licence.',
+        'Get a **written scope and fixed quote** before work starts.',
+      ] },
+      { p: 'More tips are in our guide on [how to choose a Shopify development agency](/blog/how-to-choose-shopify-development-agency).' },
+
+      { h2: 'Frequently asked questions' },
+      { h3: 'What is the difference between a custom app and a public Shopify app?' },
+      { p: 'A public app is listed on the Shopify App Store for many stores to install. A custom app is built for one store or company, is not listed publicly, and works exactly the way that business needs.' },
+      { h3: 'Do I need Shopify Plus for a custom app?' },
+      { p: 'No. Custom apps work on all Shopify plans. Some features, such as certain checkout customisations, are only available on Shopify Plus.' },
+      { h3: 'Can a custom app connect Shopify to my ERP or warehouse?' },
+      { p: 'Yes. That is one of the most common uses. The app syncs orders, inventory, prices and fulfilment between Shopify and your other systems, often in real time using webhooks.' },
+      { h3: 'Will a custom app slow down my store?' },
+      { p: 'Not if it is built well. Most custom app work runs in the background or inside Shopify admin, and storefront features use theme app extensions that load efficiently.' },
+      { h3: 'Who owns the app and the code?' },
+      { p: 'Agree on this before you start. At Perfictus, custom apps built for your store are yours, with the code and documentation handed over.' },
+      { h3: 'Can you publish our app on the Shopify App Store?' },
+      { p: 'Yes. We build public apps that meet Shopify’s App Store requirements and guide you through app review, as we did for our own Perfect Currency Converter app.' },
+
+      { p: 'Have an app idea or a process to automate? [Contact us](/contact) for a free consultation and a fixed quote, or see our [Shopify development services](/shopify-development).' },
+    ],
+  },
+  {
+    slug: 'how-to-start-a-shopify-store',
+    banner: 'How to Start a Shopify Store|Step-by-step for new businesses',
+    title: 'How to Start a Shopify Store: A Step-by-Step Guide for New Businesses',
+    seoTitle: 'How to Start a Shopify Store: Step-by-Step Guide',
+    description:
+      'Starting an online business? Learn how to start a Shopify store step by step: products, plan, theme, payments, shipping, domain, launch checklist and first sales.',
+    category: 'Shopify Development',
+    date: '2026-12-28',
+    icon: 'fa-solid fa-rocket',
+    excerpt:
+      'Everything you need to go from idea to your first order on Shopify: what to prepare, how to set up your store, and a launch checklist so nothing is missed.',
+    content: [
+      { p: '**To start a Shopify store, you choose what to sell, create a Shopify account, pick a theme, add your products, set up payments, shipping and taxes, connect a domain and test an order before launch.** Most new stores can go live in 2 to 4 weeks with a clear plan.' },
+      { p: 'This guide walks you through every step, whether you are launching your first brand, moving a shop from Instagram or a marketplace to your own website, or starting a new ecommerce business anywhere in the world. If you would rather have experts do it, our team can [set up your Shopify store for you](/shopify-development).' },
+
+      { h2: 'Why Shopify for a new online business?' },
+      { ul: [
+        '**No coding needed:** you edit pages, products and menus in a visual editor.',
+        '**Everything in one place:** store, checkout, payments, orders, shipping and marketing tools.',
+        '**Sell anywhere:** online, on social media, on marketplaces and in person with Shopify POS.',
+        '**Grows with you:** start small and add apps, markets and Shopify Plus features later.',
+        '**Secure and fast:** hosting, SSL and security updates are included.',
+      ] },
+
+      { h2: 'Step 1: Decide what you will sell and who will buy it' },
+      { p: 'Before you build anything, be clear about your product and your customer. A focused store converts far better than one that sells a little of everything.' },
+      { ul: [
+        '**Your products:** your own products, handmade goods, digital downloads, print on demand or dropshipping.',
+        '**Your customer:** who they are, where they live and what problem your product solves for them.',
+        '**Your markets:** which countries you will ship to first. You can add more later.',
+        '**Your price:** cover product cost, shipping, payment fees and marketing, and still leave profit.',
+      ] },
+      { tip: 'Test demand before you invest in stock: share your idea on social media, take pre-orders or start with a small first batch.' },
+
+      { h2: 'Step 2: Prepare your business basics' },
+      { p: 'Rules differ by country, so check what applies where you live and where you sell. Typically you will need:' },
+      { ul: [
+        '**A business name** and a matching domain name (for example yourbrand.com).',
+        '**Business or identity details** for your payment provider, which many gateways ask for before paying out.',
+        '**A bank account** to receive payouts.',
+        '**Tax registration** if your country or your customers’ countries require it.',
+        '**A logo, brand colours** and good product photos.',
+      ] },
+
+      { h2: 'Step 3: Create your Shopify account and choose a plan' },
+      { p: 'Sign up at Shopify, enter your store name and start with the free trial. Choose a plan once your store is ready to launch. Most new businesses start on a standard plan and upgrade when sales grow; plan prices differ by country, so check the current prices on Shopify’s pricing page. Our [Shopify store cost guide](/blog/shopify-store-development-cost) explains the full budget, including apps and design.' },
+
+      { h2: 'Step 4: Choose and customise your theme' },
+      { p: 'Your theme controls how your store looks. Start with a free or premium Online Store 2.0 theme, then customise it to your brand.' },
+      { ul: [
+        'Pick a theme made for your type and number of products.',
+        'Add your logo, colours and fonts.',
+        'Build a clear **home page**: what you sell, why customers should trust you, and your best products.',
+        'Design for **mobile first**; most shoppers will visit on their phones.',
+      ] },
+
+      { h2: 'Step 5: Add your products and collections' },
+      { ul: [
+        '**Product titles** that say what the product is, in the words customers search for.',
+        '**Descriptions** that explain benefits, sizes, materials and care, not just features.',
+        '**Clear photos** from several angles, with alt text describing each image.',
+        '**Variants** for sizes and colours, with prices and stock levels.',
+        '**Collections** to group products, such as “New arrivals”, “Men” or “Gifts”.',
+      ] },
+
+      { h2: 'Step 6: Create your key pages and policies' },
+      { p: 'New stores need to earn trust quickly. Add an **About** page with your story, a **Contact** page, an **FAQ**, and clear **shipping, returns, privacy and terms** policies. Shopify can generate policy templates; edit them so they match how you actually work.' },
+
+      { h2: 'Step 7: Set up payments' },
+      { p: 'Shopify Payments is the simplest option in the countries where it is available. Elsewhere, connect a supported third-party gateway for your region, and add wallets like PayPal, Apple Pay or Google Pay where possible. Offer the payment methods your customers already use, including cash on delivery in markets where shoppers expect it.' },
+
+      { h2: 'Step 8: Set up shipping and taxes' },
+      { ul: [
+        'Create **shipping zones** for the countries you sell to, with flat, free or calculated rates.',
+        'Set clear **delivery times** and show them on product pages.',
+        'Turn on **tax collection** where you are registered, and check how prices are shown (with or without tax).',
+        'Selling abroad? Show prices in local currency so international shoppers buy with confidence. See our guide to [showing local currency prices on Shopify](/blog/show-local-currency-prices-shopify).',
+      ] },
+
+      { h2: 'Step 9: Connect your domain and add essential apps' },
+      { p: 'Buy a domain through Shopify or connect one you already own. Then add only the apps you really need, such as reviews, email marketing and live chat. Too many apps slow your store down.' },
+
+      { h2: 'Step 10: Set up SEO and analytics' },
+      { ul: [
+        'Write a unique **title and meta description** for your home page, collections and products.',
+        'Connect **Google Analytics** and **Google Search Console**, and submit your sitemap.',
+        'Set up **Google and Meta sales channels** if you plan to advertise or appear in Google Shopping.',
+      ] },
+      { p: 'Our [Shopify SEO guide](/blog/shopify-seo-guide-2026) covers this in depth.' },
+
+      { h2: 'Step 11: Test everything before launch' },
+      { p: 'Place test orders with a real card or test mode, check order emails, try the store on several phones, and make sure shipping rates and taxes are correct. Ask a friend to buy something and tell you where they got stuck.' },
+
+      { h2: 'Shopify store launch checklist' },
+      { ol: [
+        'Products, prices, stock and photos checked.',
+        'About, Contact, FAQ and all policy pages published.',
+        'Payments, shipping rates and taxes tested with a real order.',
+        'Domain connected and set as primary.',
+        'Titles, meta descriptions, Google Analytics and Search Console set up.',
+        'Store password removed and your plan selected.',
+        'Launch announcement ready for social media, email and friends.',
+      ] },
+
+      { h2: 'Step 12: Get your first sales' },
+      { ul: [
+        'Tell your network first: friends, family, social media followers and local communities.',
+        'Post your products on Instagram, TikTok, Facebook and Pinterest with links to your store.',
+        'Collect emails with a welcome discount and send a launch email.',
+        'Ask your first customers for reviews; they build trust for everyone after them.',
+        'Start small paid ads only once your store converts visitors into buyers.',
+      ] },
+
+      { h2: 'Should you build the store yourself or hire an expert?' },
+      { p: '**Do it yourself** if you have a small catalogue, a simple setup and time to learn. **Hire a Shopify expert** if you want a custom design, have many products, sell in several countries, need integrations, or simply want to launch faster without mistakes. Our guide on [how to choose a Shopify development agency](/blog/how-to-choose-shopify-development-agency) explains what to look for.' },
+
+      { h2: 'Frequently asked questions' },
+      { h3: 'How long does it take to start a Shopify store?' },
+      { p: 'A simple store can be ready in a few days. A professional store with a customised theme, products, payments and testing usually takes 2 to 4 weeks.' },
+      { h3: 'How much does it cost to start a Shopify store?' },
+      { p: 'You pay a monthly Shopify plan, plus optional costs for a theme, apps, a domain and design help. See our [Shopify store cost guide](/blog/shopify-store-development-cost) for typical budgets.' },
+      { h3: 'Do I need a registered business to start a Shopify store?' },
+      { p: 'Not always to build the store, but many payment providers ask for business or identity details before paying out, and tax rules depend on your country. Check local requirements before you launch.' },
+      { h3: 'Can I start a Shopify store without inventory?' },
+      { p: 'Yes. You can sell with dropshipping, print on demand or digital products, so you don’t hold stock yourself. Margins are usually lower, so choose suppliers carefully.' },
+      { h3: 'Do I need coding skills to use Shopify?' },
+      { p: 'No. You can build and run a Shopify store without code. Developers help when you want a custom design, special features or integrations.' },
+      { h3: 'Can I sell internationally from day one?' },
+      { p: 'Yes. Shopify Markets lets you sell to several countries with local currencies, languages and shipping rates. Start with the countries you can ship to reliably and expand from there.' },
+      { h3: 'Can someone set up my Shopify store for me?' },
+      { p: 'Yes. Perfictus is a Shopify Partner that sets up new Shopify stores for founders in any country, from theme and products to payments, shipping, domain and launch. See our [Shopify store setup service](/shopify-development).' },
+
+      { p: 'Ready to start? Get a [free launch plan](/contact) for your new store, or see what our [Shopify development](/shopify-development) team can build for you.' },
+    ],
+  },
+  {
     slug: 'shopify-store-development-cost',
     banner: 'What a Shopify Store Costs|Plans, apps & development',
     title: 'How Much Does a Shopify Store Cost? A Complete Pricing Guide',

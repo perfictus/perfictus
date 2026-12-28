@@ -60,7 +60,7 @@ export const CONSULTATION = {
 export const CONTACT_FORM = {
   endpoint: 'https://script.google.com/macros/s/AKfycbwmdCBjNL7boflgTGOWwQCUDewxRLHwVRfu3BDd11eJ1WDFSxDoR85Tar6Vt79Mz1oX/exec',
   topCountries: ['KW', 'IN', 'AE', 'SA', 'QA', 'BH', 'OM', 'GB', 'US'],
-  extraServices: ['Other'],
+  extraServices: ['New Shopify Store Setup', 'Other'],
 };
 
 // Google Analytics 4 (property "perfictus.com" in perfictus@gmail.com).

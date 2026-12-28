@@ -84,9 +84,9 @@ export const SEO = {
     path: '/careers',
   },
   shopify: {
-    title: 'Shopify Development Services – Shopify Experts | Perfictus',
+    title: 'Shopify Development & Store Setup Services | Perfictus',
     description:
-      'Shopify development agency for custom Shopify & Shopify Plus stores, themes, apps, migrations and Shopify SEO. Serving Kuwait, the GCC, India, the UK and the USA.',
+      'Shopify development agency: new Shopify store setup, custom themes, Shopify Plus, apps, migrations and SEO for businesses worldwide. Free launch plan.',
     path: '/shopify-development',
   },
   shopifyScripts: {
