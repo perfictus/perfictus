@@ -1,0 +1,133 @@
+<ng-template #text let-ps>@for (part of ps; track $index) {@if (part.link?.startsWith('https://')) {<a [href]="part.link" target="_blank" rel="noopener">{{ part.text }}</a>} @else if (part.link) {<a [routerLink]="part.link">{{ part.text }}</a>} @else if (part.bold) {<strong>{{ part.text }}</strong>} @else {<span>{{ part.text }}</span>}}</ng-template>
+
+<div class="pf-docs">
+    <div class="container">
+        <nav class="pf-crumbs pf-docs-crumbs" aria-label="Breadcrumb">
+            <a routerLink="/">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a routerLink="/shopify-apps">Shopify Apps</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            @if (current) {
+            <a [routerLink]="base">{{ app.name }} docs</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>{{ current.page.title }}</span>
+            } @else {
+            <span>{{ app.name }} docs</span>
+            }
+        </nav>
+
+        <div class="pf-docs-layout">
+            <aside class="pf-docs-nav" aria-label="Documentation">
+                <a class="pf-docs-nav-home" [routerLink]="base" [class.is-active]="!current">
+                    <img src="assets/img/shopify-apps/perfect-currency-converter.png" width="28" height="28" alt="">
+                    <span>{{ app.name }}</span>
+                </a>
+                @for (section of sections; track section.slug) {
+                <details open>
+                    <summary>{{ section.title }}</summary>
+                    <ul>
+                        @for (page of section.pages; track page.slug) {
+                        @let link = pagePath(section.slug, page.slug);
+                        <li><a [routerLink]="link" [class.is-active]="link === path" [attr.aria-current]="link === path ? 'page' : null">{{ page.title }}</a></li>
+                        }
+                    </ul>
+                </details>
+                }
+            </aside>
+
+            <article class="pf-docs-main">
+                @if (current) {
+                <span class="pf-docs-section">{{ current.section.title }}</span>
+                <h1>{{ current.page.title }}</h1>
+                <p class="pf-docs-lead">{{ current.page.description }}</p>
+
+                @for (block of blocks; track $index) {
+                @switch (block.kind) {
+                @case ('table') {
+                <div class="pf-app-table">
+                    <table>
+                        <thead><tr>@for (h of asTable(block).head; track $index) {<th scope="col">{{ h }}</th>}</tr></thead>
+                        <tbody>
+                            @for (row of asTable(block).rows; track $index) {
+                            <tr>
+                                @for (cell of row; track $index) {
+                                @if ($first) {<th scope="row"><ng-container *ngTemplateOutlet="text; context: { $implicit: cell }" /></th>}
+                                @else {<td><ng-container *ngTemplateOutlet="text; context: { $implicit: cell }" /></td>}
+                                }
+                            </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+                }
+                @case ('h2') {<h2 [id]="asText(block).id"><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h2>}
+                @case ('h3') {<h3><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h3>}
+                @case ('p') {<p><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>}
+                @case ('tip') {
+                <aside class="pf-docs-callout pf-docs-callout--tip"><i class="fa-solid fa-lightbulb"></i>
+                    <p><strong>Tip: </strong><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>
+                </aside>
+                }
+                @case ('note') {
+                <aside class="pf-docs-callout"><i class="fa-solid fa-circle-info"></i>
+                    <p><strong>Note: </strong><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>
+                </aside>
+                }
+                @case ('elite') {
+                <aside class="pf-docs-callout pf-docs-callout--elite"><i class="fa-solid fa-crown"></i>
+                    <p><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>
+                </aside>
+                }
+                @case ('ul') {
+                <ul>@for (item of asText(block).items; track $index) {<li><ng-container *ngTemplateOutlet="text; context: { $implicit: item }" /></li>}</ul>
+                }
+                @case ('ol') {
+                <ol class="pf-docs-steps">@for (item of asText(block).items; track $index) {<li><ng-container *ngTemplateOutlet="text; context: { $implicit: item }" /></li>}</ol>
+                }
+                }
+                }
+                } @else {
+                <span class="pf-docs-section">Documentation</span>
+                <h1>{{ app.name }} docs</h1>
+                <p class="pf-docs-lead">Step-by-step help for every page and setting in {{ app.name }}, the Shopify app that shows every shopper prices in their own currency. New here? Start with the quick start guide.</p>
+                <div class="pf-docs-cards">
+                    @for (section of sections; track section.slug) {
+                    <div class="pf-docs-card">
+                        <h2>{{ section.title }}</h2>
+                        <ul>
+                            @for (page of section.pages; track page.slug) {
+                            <li><a [routerLink]="pagePath(section.slug, page.slug)">{{ page.title }}</a></li>
+                            }
+                        </ul>
+                    </div>
+                    }
+                </div>
+                }
+
+                <nav class="pf-docs-pager" aria-label="Previous and next pages">
+                    @if (prev) {<a class="is-prev" [routerLink]="prev.path"><small>Previous</small><span>« {{ prev.page.title }}</span></a>} @else {<span></span>}
+                    @if (next) {<a class="is-next" [routerLink]="next.path"><small>Next</small><span>{{ next.page.title }} »</span></a>}
+                </nav>
+
+                <div class="pf-docs-help">
+                    <div>
+                        <h2>Still need help?</h2>
+                        <p>Use the chat inside the app, or contact us. A real person answers, and we can set the app up for you.</p>
+                    </div>
+                    <a routerLink="/contact" class="pf-btn pf-btn--ghost">Contact us</a>
+                    <a [href]="app.listing" target="_blank" rel="noopener" class="pf-btn"><i class="fa-brands fa-shopify"></i> Install free</a>
+                </div>
+                <p class="pf-docs-updated">Updated {{ updated }}</p>
+            </article>
+
+            @if (toc.length) {
+            <aside class="pf-docs-toc" aria-label="On this page">
+                <p>On this page</p>
+                <ul>
+                    @for (h of toc; track h.id) {<li><a [routerLink]="[]" [fragment]="h.id">{{ tocText(h) }}</a></li>}
+                </ul>
+            </aside>
+            }
+        </div>
+    </div>
+</div>

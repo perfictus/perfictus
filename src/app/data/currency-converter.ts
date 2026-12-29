@@ -280,9 +280,14 @@ export const APP_PAGES: AppPage[] = [
 ];
 
 // Links shown on every app page and on /shopify-apps.
+const pageLinks = APP_PAGES.map((p) => ({ title: p.name, link: P(p.slug) }));
+const setupIndex = APP_PAGES.findIndex((p) => p.slug === S.setup) + 1;
 export const APP_LINKS = [
   { title: 'Overview', link: '/shopify-apps' },
-  ...APP_PAGES.map((p) => ({ title: p.name, link: P(p.slug) })),
+  ...pageLinks.slice(0, setupIndex),
+  // the documentation (data in currency-converter-docs.ts)
+  { title: 'Docs', link: '/docs/currency-converter' },
+  ...pageLinks.slice(setupIndex),
 ];
 
 // Guides (blog posts) about the app.

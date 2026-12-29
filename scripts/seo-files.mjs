@@ -56,6 +56,7 @@ const rules = [
   [/^\/$/, '1.0', 'weekly'],
   [/^\/(shopify-development|shopify-scripts-to-functions-migration|shopify-migration|shopify-seo-services|shopify-speed-optimization|shopify-conversion-optimization|shopify-development-uk|shopify-development-usa|shopify-development-kuwait|mobile-app-development|shopify-apps|currency-converter-features|currency-converter-pricing|currency-converter-setup-guide|currency-converter-faq|service|portfolio)$/, '0.9', 'monthly'],
   [/^\/(contact|blog\/)$/, '0.8', 'weekly'],
+  [/^\/docs\//, '0.8', 'monthly'],
   [/^\/blog\//, '0.7', 'monthly'],
   [/^\/(about|client-reviews|careers)$/, '0.6', 'monthly'],
   [/./, '0.3', 'yearly'],
@@ -159,6 +160,7 @@ Full text of every service page and guide: ${SITE}/llms-full.txt
   - [Pricing](${SITE}/currency-converter-pricing): the free Basic plan and Elite.
   - [Setup guide](${SITE}/currency-converter-setup-guide): add a currency switcher to Shopify step by step.
   - [FAQ](${SITE}/currency-converter-faq): paying in local currency, Shopify Payments, Shopify Markets, exchange rates, themes and speed.
+  - [Documentation](${SITE}/docs/currency-converter/): step-by-step help for every page and setting in the app, from the quick start guide to troubleshooting.
   - [Changelog](${SITE}/currency-converter-changelog) · [Privacy policy](${SITE}/currency-converter-privacy-policy)
   - Demo video: https://www.youtube.com/watch?v=IzJxiGLEjY4
 

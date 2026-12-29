@@ -2,6 +2,7 @@ import { BLOG_AUTHOR, BlogPost } from './blog';
 import { ServicePage } from './service-pages';
 import { LegalPage } from './legal';
 import { SHOPIFY_APPS } from './shopify-apps';
+import { DOCS_BASE, DOCS_UPDATED, DocPage, DocSection } from './currency-converter-docs';
 import { APP_PAGES, APP_PAGE_SLUGS, AppPage, CURRENCY_APP, CURRENCY_FAQS, CURRENCY_PLANS, CURRENCY_SETUP_STEPS } from './currency-converter';
 
 // Search-engine text for each page: <title>, meta description and the canonical path.
@@ -401,4 +402,50 @@ export function shopifyAppsSeo(): PageSeo {
 // SEO for a legal page (Privacy, Cookies, Terms, Modern Slavery).
 export function legalPageSeo(page: LegalPage): PageSeo {
   return { title: page.seoTitle, description: page.description, path: '/' + page.slug, crumb: page.name };
+}
+
+// Perfect Currency Converter docs: the docs home, or one page (TechArticle).
+export function docsSeo(doc?: { section: DocSection; page: DocPage; path: string }): PageSeo {
+  const home = `${DOCS_BASE}/`;
+  const crumbs = [
+    { name: 'Home', item: SITE.url + '/' },
+    { name: 'Shopify Apps', item: SITE.url + '/shopify-apps' },
+    { name: `${CURRENCY_APP.name} docs`, item: SITE.url + home },
+    ...(doc ? [{ name: doc.page.title, item: SITE.url + doc.path }] : []),
+  ];
+  const breadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, ...c })),
+  };
+  if (!doc) {
+    return {
+      title: `${CURRENCY_APP.name} Docs and Help Center | Perfictus`,
+      description: `Documentation for ${CURRENCY_APP.name}: setup, currencies, Shopify Markets, the currency switcher, geolocation, analytics and plans.`,
+      path: home,
+      image: `${SITE.url}/${CURRENCY_APP.image}`,
+      schema: [breadcrumb],
+    };
+  }
+  return {
+    title: doc.page.seoTitle,
+    description: doc.page.description,
+    path: doc.path,
+    image: `${SITE.url}/${CURRENCY_APP.image}`,
+    type: 'article',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'TechArticle',
+        headline: doc.page.title,
+        description: doc.page.description,
+        url: SITE.url + doc.path,
+        dateModified: DOCS_UPDATED,
+        articleSection: doc.section.title,
+        about: { '@id': CURRENCY_APP_ID },
+        publisher: { '@type': 'Organization', name: 'Perfictus', url: SITE.url },
+      },
+      breadcrumb,
+    ],
+  };
 }
