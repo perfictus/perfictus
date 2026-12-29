@@ -60,6 +60,12 @@
                     </table>
                 </div>
                 }
+                @case ('img') {
+                <figure class="pf-docs-shot">
+                    <img [src]="asImg(block).src" [width]="asImg(block).width" [height]="asImg(block).height" [alt]="asImg(block).alt" loading="lazy" decoding="async">
+                    <figcaption>{{ asImg(block).alt }}</figcaption>
+                </figure>
+                }
                 @case ('h2') {<h2 [id]="asText(block).id"><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h2>}
                 @case ('h3') {<h3><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></h3>}
                 @case ('p') {<p><ng-container *ngTemplateOutlet="text; context: { $implicit: asText(block).parts }" /></p>}

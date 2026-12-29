@@ -3,7 +3,8 @@
 // geo-currency-converter: app/routes/app.*.tsx and app/lib/plans.ts).
 import { AppBlock, CURRENCY_APP } from './currency-converter';
 
-export type DocBlock = AppBlock | { note: string } | { elite: string };
+export interface DocImage { src: string; width: number; height: number; alt: string }
+export type DocBlock = AppBlock | { note: string } | { elite: string } | { img: DocImage };
 
 export interface DocPage {
   slug: string;          // last part of the URL
@@ -20,7 +21,7 @@ export interface DocSection {
 }
 
 export const DOCS_BASE = '/docs/currency-converter';
-export const DOCS_UPDATED = '2026-12-29';
+export const DOCS_UPDATED = '2026-12-30';
 
 const A = CURRENCY_APP;
 const D = DOCS_BASE;
@@ -139,6 +140,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Dashboard Overview | Perfect Currency Converter Docs',
         description: 'What the Perfect Currency Converter Dashboard shows: app status, store overview, currency switches and setup progress.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/dashboard.jpg', width: 997, height: 460, alt: 'The Dashboard: your plan and whether the app, geolocation, switcher and app embed are on.' } },
           { p: 'The **Dashboard** is the first page you see when you open the app. It tells you what is running and what still needs setting up.' },
           { h2: 'Status' },
           { table: {
@@ -175,6 +177,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Currency Settings | Perfect Currency Converter Docs',
         description: 'Add, show, hide and delete currencies in Perfect Currency Converter, create Shopify markets for them and set display formats.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/currency-settings.jpg', width: 992, height: 580, alt: 'Currency settings: your store currency and the currencies shoppers can choose.' } },
           { p: 'Open **Currency Management → Currency settings**. The table lists every currency in your switcher. Your store currency is pinned first and can\'t be removed.' },
           { h2: 'Add a currency' },
           { ol: [
@@ -199,6 +202,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Shopify Markets in the App | Perfect Currency Converter',
         description: 'Create Shopify markets and catalogs, turn markets on and off, and use price rounding from Perfect Currency Converter.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/shopify-markets.jpg', width: 992, height: 550, alt: 'The Shopify Markets tab: your markets, their currencies and catalogs.' } },
           { p: 'Open **Currency Management → Shopify Markets** to see your markets and manage them without leaving the app. Changes are saved in Shopify straight away.' },
           { h2: 'What you see for each market' },
           { ul: [
@@ -230,6 +234,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Country Pricing per Product | Perfect Currency Converter',
         description: 'Set your own product prices for each country or market with catalogs in Perfect Currency Converter.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/country-pricing.jpg', width: 992, height: 580, alt: 'Country pricing: set your own price for each product in a market.' } },
           { elite: ELITE },
           { p: 'Country pricing lets you set a fixed price per product for a market, instead of a converted price. For example, sell a product for €25.00 in Europe whatever the exchange rate.' },
           { h2: 'Set prices' },
@@ -250,6 +255,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Exchange Rates and Rounding | Perfect Currency Converter',
         description: 'Exchange-rate updates, margins, rounding and custom Shopify Markets rates in Perfect Currency Converter.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/exchange-rates.jpg', width: 992, height: 585, alt: 'Exchange rates: the rate provider, update interval, adjustment and rounding.' } },
           { elite: ELITE },
           { h2: 'Display-only exchange rates' },
           { p: 'For currencies shown with exchange rates, the app gets rates from ExchangeRate-API. On **Currency Management → Exchange rates** you can set:' },
@@ -276,6 +282,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Automatic Currency by Location | Perfect Currency Converter',
         description: 'Switch each shopper to their local currency automatically by location, and show a welcome popup, with Perfect Currency Converter.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/geolocation.jpg', width: 997, height: 560, alt: 'Geolocation: automatic currency by location and the welcome popup.' } },
           { elite: ELITE },
           { h2: 'Turn on automatic currency' },
           { ol: [
@@ -297,6 +304,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Currency Switcher Placement | Perfect Currency Converter',
         description: 'Choose where the Perfect Currency Converter switcher appears on your Shopify store, and what it shows.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/currency-switcher.jpg', width: 992, height: 505, alt: 'Currency switcher: app embed status and where the switcher appears.' } },
           { p: 'Open **Storefront → Currency switcher**.' },
           { h2: 'Placement' },
           { table: {
@@ -324,6 +332,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Switcher Design and Colors | Perfect Currency Converter',
         description: 'Change the Perfect Currency Converter switcher labels, shape, colors and font to match your Shopify theme.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/design.jpg', width: 992, height: 435, alt: 'Design & appearance: switcher labels, shape and colors, with a live preview.' } },
           { elite: ELITE },
           { p: 'Open **Storefront → Design & appearance**. The **Preview** shows your changes as you make them.' },
           { h2: 'Switcher labels' },
@@ -346,6 +355,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Currency Analytics | Perfect Currency Converter Docs',
         description: 'Conversion rate by currency and country, currency switches and a revenue snapshot in Perfect Currency Converter Analytics.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/analytics.jpg', width: 665, height: 280, alt: 'Analytics: how often shoppers switched currency, and how.' } },
           { elite: ELITE },
           { p: '**Analytics** shows how international shoppers use your store and the switcher.' },
           { h2: 'Conversion overview' },
@@ -369,6 +379,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'General Settings | Perfect Currency Converter Docs',
         description: 'Turn Perfect Currency Converter on or off, choose the pricing mode and how currency switching refreshes the page.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/settings.jpg', width: 997, height: 580, alt: 'Settings: turn the app on or off, pricing mode and what happens on a switch.' } },
           { p: 'Open **Settings** in the app menu.' },
           { h2: 'General settings' },
           { ul: [
@@ -392,6 +403,7 @@ export const DOC_SECTIONS: DocSection[] = [
         seoTitle: 'Plans and Billing | Perfect Currency Converter Docs',
         description: 'Basic and Elite plans in Perfect Currency Converter, the free trial, development stores and how to change plan.',
         content: [
+          { img: { src: 'assets/img/docs/currency-converter/plans-and-billing.jpg', width: 997, height: 460, alt: 'Plan & Billing: the Basic and Elite plans.' } },
           { table: {
             head: ['', 'Basic', 'Elite'],
             rows: [

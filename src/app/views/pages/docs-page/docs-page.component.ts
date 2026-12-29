@@ -2,13 +2,14 @@ import { NgTemplateOutlet } from '@angular/common';
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { CURRENCY_APP } from '../../../data/currency-converter';
-import { DOCS_BASE, DOCS_UPDATED, DOC_PAGES, DOC_SECTIONS, DocBlock } from '../../../data/currency-converter-docs';
+import { DOCS_BASE, DOCS_UPDATED, DOC_PAGES, DOC_SECTIONS, DocBlock, DocImage } from '../../../data/currency-converter-docs';
 import { TextPart, ViewBlock, parts, toViewBlock } from '../blog/blog-utils';
 
 type DocViewBlock =
   | (ViewBlock & { id?: string })
   | { kind: 'table'; head: string[]; rows: TextPart[][][] }
-  | { kind: 'note' | 'elite'; parts: TextPart[] };
+  | { kind: 'note' | 'elite'; parts: TextPart[] }
+  | ({ kind: 'img' } & DocImage);
 
 // "How to activate it" -> "how-to-activate-it"
 export const anchor = (text: string) =>
@@ -36,6 +37,7 @@ export class DocsPageComponent {
 
   blocks: DocViewBlock[] = (this.current?.page.content ?? []).map((b: DocBlock): DocViewBlock => {
     if ('table' in b) return { kind: 'table', head: b.table.head, rows: b.table.rows.map((r) => r.map(parts)) };
+    if ('img' in b) return { kind: 'img', ...b.img };
     if ('note' in b) return { kind: 'note', parts: parts(b.note) };
     if ('elite' in b) return { kind: 'elite', parts: parts(b.elite) };
     const view = toViewBlock(b);
@@ -45,6 +47,9 @@ export class DocsPageComponent {
 
   asTable(b: DocViewBlock) {
     return b as Extract<DocViewBlock, { kind: 'table' }>;
+  }
+  asImg(b: DocViewBlock) {
+    return b as Extract<DocViewBlock, { kind: 'img' }>;
   }
   asText(b: DocViewBlock) {
     return b as ViewBlock & { id?: string };

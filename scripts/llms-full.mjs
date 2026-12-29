@@ -92,7 +92,7 @@ const appPages = APP_PAGES.map((p) => [
 ].join('\n'));
 
 const docBlock = (b) =>
-  'note' in b ? `Note: ${md(b.note)}` : 'elite' in b ? md(b.elite) : appBlock(b);
+  'img' in b ? `![${b.img.alt}](${SITE}/${b.img.src})` : 'note' in b ? `Note: ${md(b.note)}` : 'elite' in b ? md(b.elite) : appBlock(b);
 const docPages = DOC_PAGES.map(({ section, page, path }) => [
   `## Perfect Currency Converter docs: ${section.title} › ${page.title}`,
   `URL: ${SITE}${path}`,
