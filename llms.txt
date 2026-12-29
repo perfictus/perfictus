@@ -31,6 +31,7 @@ Full text of every service page and guide: https://perfictus.com/llms-full.txt
   - [Pricing](https://perfictus.com/currency-converter-pricing): the free Basic plan and Elite.
   - [Setup guide](https://perfictus.com/currency-converter-setup-guide): add a currency switcher to Shopify step by step.
   - [FAQ](https://perfictus.com/currency-converter-faq): paying in local currency, Shopify Payments, Shopify Markets, exchange rates, themes and speed.
+  - [Documentation](https://perfictus.com/docs/currency-converter/): step-by-step help for every page and setting in the app, from the quick start guide to troubleshooting.
   - [Changelog](https://perfictus.com/currency-converter-changelog) · [Privacy policy](https://perfictus.com/currency-converter-privacy-policy)
   - Demo video: https://www.youtube.com/watch?v=IzJxiGLEjY4
 
