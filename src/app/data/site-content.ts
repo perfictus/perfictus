@@ -26,6 +26,7 @@ export const CONTACT = {
   socials: [
     { name: 'Instagram', icon: 'fa-brands fa-instagram', logo: 'assets/img/social/instagram.svg', href: 'https://www.instagram.com/perfictus_solutions' },
     { name: 'LinkedIn', icon: 'fa-brands fa-linkedin-in', logo: 'assets/img/social/linkedin.svg', href: 'https://www.linkedin.com/company/perfictus/' },
+    { name: 'YouTube', icon: 'fa-brands fa-youtube', logo: 'assets/img/social/youtube.svg', href: 'https://www.youtube.com/@Perfictus' },
   ],
 };
 
