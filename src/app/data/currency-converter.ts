@@ -257,7 +257,7 @@ export const APP_PAGES: AppPage[] = [
       { h2: 'Service providers' },
       { ul: [
         '**Hostinger** hosts the app and its database on a server in the United States. Data is sent over encrypted connections.',
-        '**Resend** sends the app’s emails to store owners from info@perfictus.com. Only the store owner’s email address, the store name and the email itself are shared with Resend.',
+        '**Resend** sends the app’s emails to store owners from onboarding@perfictus.com. Only the store owner’s email address, the store name and the email itself are shared with Resend.',
         '**ExchangeRate-API** provides daily exchange rates. Only a currency code is sent; no store or shopper data.',
         '**tawk.to** powers the support chat inside the app. If you use it, your store name and domain and the messages you send are shared with tawk.to so we can help you.',
       ] },
