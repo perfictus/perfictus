@@ -871,6 +871,8 @@ URL: https://perfictus.com/docs/currency-converter/dashboard/overview
 
 What the Perfect Currency Converter Dashboard shows: app status, store overview, currency switches and setup progress.
 
+![The Dashboard: your plan and whether the app, geolocation, switcher and app embed are on.](https://perfictus.com/assets/img/docs/currency-converter/dashboard.jpg)
+
 The **Dashboard** is the first page you see when you open the app. It tells you what is running and what still needs setting up.
 
 ### Status
@@ -903,6 +905,8 @@ URL: https://perfictus.com/docs/currency-converter/currency-management/currency-
 
 Add, show, hide and delete currencies in Perfect Currency Converter, create Shopify markets for them and set display formats.
 
+![Currency settings: your store currency and the currencies shoppers can choose.](https://perfictus.com/assets/img/docs/currency-converter/currency-settings.jpg)
+
 Open **Currency Management → Currency settings**. The table lists every currency in your switcher. Your store currency is pinned first and can't be removed.
 
 ### Add a currency
@@ -934,6 +938,8 @@ Deleting a currency also deletes the Shopify markets for its countries. Worldwid
 URL: https://perfictus.com/docs/currency-converter/currency-management/shopify-markets
 
 Create Shopify markets and catalogs, turn markets on and off, and use price rounding from Perfect Currency Converter.
+
+![The Shopify Markets tab: your markets, their currencies and catalogs.](https://perfictus.com/assets/img/docs/currency-converter/shopify-markets.jpg)
 
 Open **Currency Management → Shopify Markets** to see your markets and manage them without leaving the app. Changes are saved in Shopify straight away.
 
@@ -970,6 +976,8 @@ URL: https://perfictus.com/docs/currency-converter/currency-management/country-p
 
 Set your own product prices for each country or market with catalogs in Perfect Currency Converter.
 
+![Country pricing: set your own price for each product in a market.](https://perfictus.com/assets/img/docs/currency-converter/country-pricing.jpg)
+
 This feature is on the **Elite** plan. Development stores get every Elite feature free. See [Plans and billing](https://perfictus.com/docs/currency-converter/plans/plans-and-billing).
 
 Country pricing lets you set a fixed price per product for a market, instead of a converted price. For example, sell a product for €25.00 in Europe whatever the exchange rate.
@@ -991,6 +999,8 @@ Note: The app warns you when a catalog uses a different currency from its market
 URL: https://perfictus.com/docs/currency-converter/currency-management/exchange-rates
 
 Exchange-rate updates, margins, rounding and custom Shopify Markets rates in Perfect Currency Converter.
+
+![Exchange rates: the rate provider, update interval, adjustment and rounding.](https://perfictus.com/assets/img/docs/currency-converter/exchange-rates.jpg)
 
 This feature is on the **Elite** plan. Development stores get every Elite feature free. See [Plans and billing](https://perfictus.com/docs/currency-converter/plans/plans-and-billing).
 
@@ -1016,6 +1026,8 @@ URL: https://perfictus.com/docs/currency-converter/storefront/geolocation
 
 Switch each shopper to their local currency automatically by location, and show a welcome popup, with Perfect Currency Converter.
 
+![Geolocation: automatic currency by location and the welcome popup.](https://perfictus.com/assets/img/docs/currency-converter/geolocation.jpg)
+
 This feature is on the **Elite** plan. Development stores get every Elite feature free. See [Plans and billing](https://perfictus.com/docs/currency-converter/plans/plans-and-billing).
 
 ### Turn on automatic currency
@@ -1040,6 +1052,8 @@ Turn on **Show the welcome popup** to tell international shoppers their currency
 URL: https://perfictus.com/docs/currency-converter/storefront/currency-switcher
 
 Choose where the Perfect Currency Converter switcher appears on your Shopify store, and what it shows.
+
+![Currency switcher: app embed status and where the switcher appears.](https://perfictus.com/assets/img/docs/currency-converter/currency-switcher.jpg)
 
 Open **Storefront → Currency switcher**.
 
@@ -1069,6 +1083,8 @@ URL: https://perfictus.com/docs/currency-converter/storefront/design-and-appeara
 
 Change the Perfect Currency Converter switcher labels, shape, colors and font to match your Shopify theme.
 
+![Design & appearance: switcher labels, shape and colors, with a live preview.](https://perfictus.com/assets/img/docs/currency-converter/design.jpg)
+
 This feature is on the **Elite** plan. Development stores get every Elite feature free. See [Plans and billing](https://perfictus.com/docs/currency-converter/plans/plans-and-billing).
 
 Open **Storefront → Design & appearance**. The **Preview** shows your changes as you make them.
@@ -1090,6 +1106,8 @@ Set the **Button background**, **Button text**, **Dropdown background** and **Dr
 URL: https://perfictus.com/docs/currency-converter/analytics/overview
 
 Conversion rate by currency and country, currency switches and a revenue snapshot in Perfect Currency Converter Analytics.
+
+![Analytics: how often shoppers switched currency, and how.](https://perfictus.com/assets/img/docs/currency-converter/analytics.jpg)
 
 This feature is on the **Elite** plan. Development stores get every Elite feature free. See [Plans and billing](https://perfictus.com/docs/currency-converter/plans/plans-and-billing).
 
@@ -1115,6 +1133,8 @@ URL: https://perfictus.com/docs/currency-converter/settings/general-settings
 
 Turn Perfect Currency Converter on or off, choose the pricing mode and how currency switching refreshes the page.
 
+![Settings: turn the app on or off, pricing mode and what happens on a switch.](https://perfictus.com/assets/img/docs/currency-converter/settings.jpg)
+
 Open **Settings** in the app menu.
 
 ### General settings
@@ -1132,6 +1152,8 @@ Delete all of your store's currency switch data at any time. Records are also de
 URL: https://perfictus.com/docs/currency-converter/plans/plans-and-billing
 
 Basic and Elite plans in Perfect Currency Converter, the free trial, development stores and how to change plan.
+
+![Plan & Billing: the Basic and Elite plans.](https://perfictus.com/assets/img/docs/currency-converter/plans-and-billing.jpg)
 
 |  | Basic | Elite |
 | --- | --- | --- |
